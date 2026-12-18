@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "pack": "GTNH 2.9.2",
+  "gregtech": "5.09.54.277",
+  "source": "Atlas Bridge 0.5.1",
+  "sourceCommit": "8c5167f6c260a2ac8dff63cd0df0dee37e232d0c",
+  "reviewOnly": true,
+  "recipes": 183036,
+  "materials": 77523,
+  "maps": 173,
+  "namePairs": 201276,
+  "block": 512,
+  "nameBlock": 768,
+  "blocksPerDirectory": 16,
+  "nameDirectory": "names/directory.jsonl",
+  "languageCoverage": "Original labels only; incomplete",
+  "scope": "Registered GregTech recipe maps; separate crafting/furnace survey not supplied",
+  "nbt": "Original identity hash; not full NBT",
+  "externalReference": {
+    "repository": "DaCurse/gtnh-recipe-browser",
+    "commit": "3786e46526a14ba255f2865c01366b18af6c484e",
+    "manifest": "public/data/2.9.2-v7-r07a69d535c26/pack-manifest.json",
+    "status": "reference only; not merged or validated against local client"
+  },
+  "example": {"recipeId":59742,"materialId":33234,"nei":"electrolyzer #6 matched by user"}
+}
