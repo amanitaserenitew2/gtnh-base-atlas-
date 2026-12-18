@@ -1,0 +1,51 @@
+{
+  "sourceBase": "https://github.com/GTNewHorizons/GT5-Unofficial/blob/40600863d6bf33b584f176ebc4a83904b11ef6b9/src/main/java/",
+  "registration": "gregtech/loaders/preload/LoaderMetaTileEntities.java",
+  "enum": "gregtech/api/enums/MetaTileEntityIDs.java",
+  "pipeRegistration": "gregtech/loaders/preload/LoaderMetaPipeEntities.java",
+  "coverRegistration": "gregtech/common/items/MetaGeneratedItem01.java",
+  "coverIds": "gregtech/common/items/IDMetaItem01.java",
+  "machineRules": {
+    "builder": "gregtech/common/tileentities/machines/basic/MTEBasicMachineWithRecipeBuilder.java#L81-L117",
+    "energy": "gregtech/api/metatileentity/implementations/MTEBasicMachine.java#L376-L388",
+    "fluidCapacity": "gregtech/api/metatileentity/implementations/MTEBasicMachine.java#L1781-L1790",
+    "fluidSlots": "gregtech/api/metatileentity/implementations/MTEBasicMachineWithRecipe.java#L564-L578",
+    "overclock": "gregtech/api/util/OverclockCalculator.java"
+  },
+  "transportRules": {
+    "wire": "gregtech/loaders/preload/LoaderMetaPipeEntities.java#L857-L1124",
+    "fluid": "gregtech/loaders/preload/LoaderMetaPipeEntities.java#L1125-L1288",
+    "fluidTooltip": "gregtech/api/metatileentity/implementations/MTEFluidPipe.java#L941-L945",
+    "item": "gregtech/loaders/preload/LoaderMetaPipeEntities.java#L1289-L1515",
+    "itemCapacity": "gregtech/api/metatileentity/implementations/MTEItemPipe.java#L513-L521",
+    "pump": "gregtech/common/covers/CoverPump.java#L24-L57",
+    "conveyor": "gregtech/common/covers/CoverConveyor.java#L19-L48",
+    "tank": "gregtech/common/tileentities/storage/MTEDigitalTankBase.java#L67-L78"
+  },
+  "fuelRules": {
+    "generator": "gregtech/api/metatileentity/implementations/MTEBasicGenerator.java#L162-L305",
+    "steam": "gregtech/common/tileentities/generators/MTESteamTurbine.java#L64-L98",
+    "boiler": "gregtech/common/tileentities/boilers/MTEBoiler.java#L354-L375",
+    "largeBoiler": "gregtech/common/tileentities/machines/multi/MTELargeBoilerBase.java#L214-L267",
+    "largeTurbine": "gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbineBase.java",
+    "fuelLoader": "gregtech/loaders/load/FuelLoader.java",
+    "fuelRecipeMapIds": [
+      42,
+      53,
+      74,
+      84,
+      92,
+      123,
+      143,
+      145,
+      146,
+      155,
+      157
+    ]
+  },
+  "external": {
+    "browser": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26",
+    "guide": "recipe-api/v1/crafting/README.md",
+    "note": "Original versioned tooltips and recipe lookup; not bulk mirrored."
+  }
+}

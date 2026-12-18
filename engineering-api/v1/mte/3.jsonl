@@ -1,0 +1,256 @@
+null
+null
+{"id":770,"enum":"Energy_Buffer_1by1_ULV","status":"enum-only","enumLine":519}
+{"id":771,"enum":"Energy_Buffer_1by1_LV","status":"enum-only","enumLine":520}
+{"id":772,"enum":"Energy_Buffer_1by1_MV","status":"enum-only","enumLine":521}
+{"id":773,"enum":"Energy_Buffer_1by1_HV","status":"enum-only","enumLine":522}
+{"id":774,"enum":"Energy_Buffer_1by1_EV","status":"enum-only","enumLine":523}
+{"id":775,"enum":"Energy_Buffer_1by1_IV","status":"enum-only","enumLine":524}
+{"id":776,"enum":"Energy_Buffer_1by1_LuV","status":"enum-only","enumLine":525}
+{"id":777,"enum":"Energy_Buffer_1by1_ZPM","status":"enum-only","enumLine":526}
+{"id":778,"enum":"Energy_Buffer_1by1_UV","status":"enum-only","enumLine":527}
+{"id":779,"enum":"Energy_Buffer_1by1_MAX","status":"enum-only","enumLine":528}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":790,"enum":"Industrial_Centrifuge","status":"enum-only","enumLine":529,"recipeMaps":[100],"internalName":"industrialcentrifuge.controller.tier.single","labels":["Промышленная центрифуга","Industrial Centrifuge"]}
+{"id":791,"enum":"Industrial_CokeOven","status":"enum-only","enumLine":530,"recipeMaps":[81],"internalName":"industrialcokeoven.controller.tier.single","labels":["Промышленная коксовая печь","Industrial Coke Oven"]}
+{"id":792,"enum":"Industrial_PlatePress","status":"enum-only","enumLine":531,"recipeMaps":[95,125],"internalName":"industrialplatepress.controller.tier.single","labels":["Промышленный материальный пресс","Industrial Material Press"]}
+{"id":793,"enum":"Rocket_Engine_EV","status":"enum-only","enumLine":532,"recipeMaps":[143],"internalName":"advancedgenerator.rocketfuel.tier.01","labels":["Базовый ракетный двигатель","Basic Rocket Engine"]}
+{"id":794,"enum":"Rocket_Engine_IV","status":"enum-only","enumLine":533,"recipeMaps":[143],"internalName":"advancedgenerator.rocketfuel.tier.02","labels":["Продвинутый ракетный двигатель","Advanced Rocket Engine"]}
+{"id":795,"enum":"Rocket_Engine_LuV","status":"enum-only","enumLine":534,"recipeMaps":[143],"internalName":"advancedgenerator.rocketfuel.tier.03","labels":["Турбо ракетный двигатель","Turbo Rocket Engine"]}
+{"id":796,"enum":"Industrial_Electrolyzer","status":"enum-only","enumLine":535,"recipeMaps":[102],"internalName":"industrialelectrolyzer.controller.tier.single","labels":["Промышленный электролизёр","Industrial Electrolyzer"]}
+{"id":797,"enum":"Industrial_MacerationStack","status":"enum-only","enumLine":536,"recipeMaps":[91],"internalName":"industrialmacerator.controller.tier.single","labels":["Промышленный дробитель","Industrial Maceration Stack"]}
+{"id":798,"enum":"Industrial_WireFactory","status":"enum-only","enumLine":537,"recipeMaps":[166],"internalName":"industrialwiremill.controller.tier.single","labels":["Промышленная фабрика проводов","Industrial Wire Factory"]}
+{"id":799,"enum":"Industrial_MassFab","status":"enum-only","enumLine":538,"recipeMaps":[94,171],"internalName":"industrialmassfab.controller.tier.single","labels":["ЦПУ генератора материи","Matter Fabrication CPU"]}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":810,"enum":"Industrial_AlloyBlastSmelter","status":"enum-only","enumLine":539,"recipeMaps":[18],"internalName":"industrialsalloyamelter.controller.tier.single","labels":["Сплавоплавильная доменная печь","Alloy Blast Smelter"]}
+{"id":811,"enum":"Industrial_Mixer","status":"enum-only","enumLine":540,"recipeMaps":[103],"internalName":"industrialmixer.controller.tier.single","labels":["Промышленный миксер","Industrial Mixing Machine"]}
+{"id":812,"enum":"PowerSubStation","status":"enum-only","enumLine":541}
+{"id":813,"enum":"GT_Dehydrator_EV","status":"enum-only","enumLine":542,"recipeMaps":[32],"internalName":"advancedmachine.dehydrator.tier.01","labels":["Химический дегидратор I","Chemical Dehydrator I"]}
+{"id":814,"enum":"GT_Dehydrator_IV","status":"enum-only","enumLine":543,"recipeMaps":[32],"internalName":"advancedmachine.dehydrator.tier.02","labels":["Химический дегидратор II","Chemical Dehydrator II"]}
+{"id":815,"enum":"GT_Dehydrator_LuV","status":"enum-only","enumLine":544,"recipeMaps":[32],"internalName":"advancedmachine.dehydrator.tier.03","labels":["Химический дегидратор III","Chemical Dehydrator III"]}
+{"id":816,"enum":"GT_Dehydrator_ZPM","status":"enum-only","enumLine":545,"recipeMaps":[32],"internalName":"advancedmachine.dehydrator.tier.04","labels":["Химический дегидратор IV","Chemical Dehydrator IV"]}
+{"id":817,"enum":"GTFluidTank_ULV","status":"enum-only","enumLine":546}
+{"id":818,"enum":"GTFluidTank_LV","status":"enum-only","enumLine":547}
+{"id":819,"enum":"GTFluidTank_MV","status":"enum-only","enumLine":548}
+{"id":820,"enum":"GTFluidTank_HV","status":"enum-only","enumLine":549}
+null
+null
+null
+null
+null
+null
+null
+{"id":828,"enum":"COMET_Cyclotron","status":"enum-only","enumLine":550,"recipeMaps":[41],"internalName":"cyclotron.tier.single","labels":["КОМЕТА - Компактный циклотрон","COMET - Compact Cyclotron"]}
+{"id":829,"enum":"Industrial_FishingPond","status":"enum-only","enumLine":551,"recipeMaps":[60],"internalName":"industrial.fishpond.controller.tier.single","labels":["Рыболовная станция Чжухай","Zhuhai Fishing Port"]}
+{"id":830,"enum":"Geothermal_Engine_EV","status":"enum-only","enumLine":552,"recipeMaps":[157],"internalName":"advancedgenerator.geothermalfuel.tier.01","labels":["Базовый геотермальный двигатель","Basic Geothermal Engine"]}
+{"id":831,"enum":"Geothermal_Engine_IV","status":"enum-only","enumLine":553,"recipeMaps":[157],"internalName":"advancedgenerator.geothermalfuel.tier.02","labels":["Турбо геотермальный двигатель","Turbo Geothermal Engine"]}
+{"id":832,"enum":"Geothermal_Engine_LuV","status":"enum-only","enumLine":554,"recipeMaps":[157],"internalName":"advancedgenerator.geothermalfuel.tier.03","labels":["Вулканический геотермальный двигатель","Vulcan Geothermal Engine"]}
+{"id":833,"enum":"GT4_Tesseract_Generator","status":"enum-only","enumLine":555}
+{"id":834,"enum":"GT4_Tesseract_Terminal","status":"enum-only","enumLine":556}
+{"id":835,"enum":"Industrial_FuelRefinery","status":"enum-only","enumLine":557,"recipeMaps":[61],"internalName":"industrialrefinery.controller.tier.single","labels":["Завод по переработке реакторного топлива","Reactor Fuel Processing Plant"]}
+{"id":836,"enum":"Industrial_TreeFarm","status":"enum-only","enumLine":558,"recipeMaps":[159],"internalName":"treefarm.controller.tier.single","labels":["Симулятор роста деревьев","Tree Growth Simulator"]}
+{"id":837,"enum":"Generator_SemiFluid_LV","status":"enum-only","enumLine":559,"recipeMaps":[146],"internalName":"basicgenerator.semifluid.tier.01","labels":["Базовый полужидкостный генератор","Basic Semifluid Generator"]}
+{"id":838,"enum":"Generator_SemiFluid_MV","status":"enum-only","enumLine":560,"recipeMaps":[146],"internalName":"basicgenerator.semifluid.tier.02","labels":["Продвинутый полужидкостный генератор","Advanced Semifluid Generator"]}
+{"id":839,"enum":"Generator_SemiFluid_HV","status":"enum-only","enumLine":561,"recipeMaps":[146],"internalName":"basicgenerator.semifluid.tier.03","labels":["Турбо полужидкостный генератор","Turbo Semifluid Generator"]}
+{"id":840,"enum":"Industrial_Sifter","status":"enum-only","enumLine":562,"recipeMaps":[147],"internalName":"industrialsifter.controller.tier.single","labels":["Большой просеиватель","Large Sifter"]}
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":849,"enum":"Industrial_ThermalCentrifuge","status":"enum-only","enumLine":563,"recipeMaps":[156],"internalName":"industrialthermalcentrifuge.controller.tier.single","labels":["Промышленная термальная центрифуга","Large Thermal Refinery"]}
+{"id":850,"enum":"Industrial_WashPlant","status":"enum-only","enumLine":564,"recipeMaps":[31,119,148],"internalName":"industrialwashplant.controller.tier.single","labels":["Рудопромывочная машина","Ore Washing Plant"]}
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":859,"enum":"Industrial_Extruder","status":"enum-only","enumLine":565,"recipeMaps":[54],"internalName":"industrialextruder.controller.tier.single","labels":["Промышленный экструдер","Industrial Extrusion Machine"]}
+null
+{"id":861,"enum":"Hatch_Air_Intake","status":"enum-only","enumLine":566}
+{"id":862,"enum":"Industrial_Arc_Furnace","status":"enum-only","enumLine":567,"recipeMaps":[20],"internalName":"industrialarcfurnace.controller.tier.single","labels":["Промышленная дуговая печь","Industrial Arc Furnace"]}
+{"id":863,"enum":"Industrial_Solar_Tower","status":"enum-only","enumLine":568,"recipeMaps":[151],"internalName":"solartower.controller.tier.single","labels":["Солнечная башня","Solar Tower"]}
+{"id":864,"enum":"Solar_Tower_Reflector","status":"enum-only","enumLine":569}
+{"id":865,"enum":"Large_Steam_Turbine","status":"enum-only","enumLine":570}
+{"id":866,"enum":"Large_HPSteam_Turbine","status":"enum-only","enumLine":571}
+null
+null
+{"id":869,"enum":"RTG","status":"enum-only","enumLine":572,"recipeMaps":[16],"internalName":"basicgenerator.rtg.tier.01","labels":["Радиоизотопный термоэлектрический генератор","Radioisotope Thermoelectric Generator"]}
+null
+null
+null
+null
+null
+{"id":875,"enum":"GT4_Thermal_Boiler","status":"enum-only","enumLine":573,"recipeMaps":[155],"internalName":"gtplusplus.thermal.boiler","labels":["Тепловой бойлер","Thermal Boiler"]}
+{"id":876,"enum":"GT4_Multi_Crafter","status":"enum-only","enumLine":574,"recipeMaps":[22],"internalName":"gtplusplus.autocrafter.multi","labels":["Крупномасштабный авто-сборщик v1.01","Large Scale Auto-Assembler v1.01"]}
+{"id":877,"enum":"Transformer_HA_LV_ULV","status":"enum-only","enumLine":575}
+{"id":878,"enum":"Transformer_HA_MV_LV","status":"enum-only","enumLine":576}
+{"id":879,"enum":"Transformer_HA_HV_MV","status":"enum-only","enumLine":577}
+{"id":880,"enum":"Transformer_HA_EV_HV","status":"enum-only","enumLine":578}
+{"id":881,"enum":"Transformer_HA_IV_EV","status":"enum-only","enumLine":579}
+{"id":882,"enum":"Transformer_HA_LuV_IV","status":"enum-only","enumLine":580}
+{"id":883,"enum":"Transformer_HA_ZPM_LuV","status":"enum-only","enumLine":581}
+{"id":884,"enum":"Transformer_HA_UV_ZPM","status":"enum-only","enumLine":582}
+{"id":885,"enum":"Transformer_HA_MAX_UV","status":"enum-only","enumLine":583}
+{"id":886,"enum":"Hatch_Input_Battery_MV","status":"enum-only","enumLine":584}
+{"id":887,"enum":"Hatch_Input_Battery_EV","status":"enum-only","enumLine":585}
+{"id":888,"enum":"Hatch_Output_Battery_MV","status":"enum-only","enumLine":586}
+{"id":889,"enum":"Hatch_Output_Battery_EV","status":"enum-only","enumLine":587}
+{"id":890,"enum":"Charger_LV","status":"enum-only","enumLine":588}
+{"id":891,"enum":"Charger_MV","status":"enum-only","enumLine":589}
+{"id":892,"enum":"Charger_HV","status":"enum-only","enumLine":590}
+{"id":893,"enum":"Charger_EV","status":"enum-only","enumLine":591}
+{"id":894,"enum":"Charger_IV","status":"enum-only","enumLine":592}
+{"id":895,"enum":"Charger_LuV","status":"enum-only","enumLine":593}
+{"id":896,"enum":"Charger_ZPM","status":"enum-only","enumLine":594}
+{"id":897,"enum":"Charger_UV","status":"enum-only","enumLine":595}
+{"id":898,"enum":"Charger_UHV","status":"enum-only","enumLine":596}
+{"id":899,"enum":"Hatch_Buffer_Dynamo_ULV","status":"enum-only","enumLine":597}
+{"id":900,"enum":"Hatch_Buffer_Dynamo_LV","status":"enum-only","enumLine":598}
+{"id":901,"enum":"Hatch_Buffer_Dynamo_MV","status":"enum-only","enumLine":599}
+{"id":902,"enum":"Hatch_Buffer_Dynamo_HV","status":"enum-only","enumLine":600}
+{"id":903,"enum":"Hatch_Buffer_Dynamo_EV","status":"enum-only","enumLine":601}
+{"id":904,"enum":"Hatch_Buffer_Dynamo_IV","status":"enum-only","enumLine":602}
+{"id":905,"enum":"Hatch_Buffer_Dynamo_LuV","status":"enum-only","enumLine":603}
+{"id":906,"enum":"Hatch_Buffer_Dynamo_ZPM","status":"enum-only","enumLine":604}
+{"id":907,"enum":"Hatch_Buffer_Dynamo_UV","status":"enum-only","enumLine":605}
+{"id":908,"enum":"Hatch_Buffer_Dynamo_MAX","status":"enum-only","enumLine":606}
+null
+{"id":910,"enum":"Industrial_Cryogenic_Freezer","status":"enum-only","enumLine":607,"recipeMaps":[164],"internalName":"multimachine.adv.industrialfreezer","labels":["Криогенный морозильник","Cryogenic Freezer"]}
+{"id":911,"enum":"GT_Dehydrator_MV","status":"enum-only","enumLine":608,"recipeMaps":[32],"internalName":"machine.dehydrator.tier.00","labels":["Базовый дегидратор I","Basic Dehydrator I"]}
+{"id":912,"enum":"GT_Dehydrator_HV","status":"enum-only","enumLine":609,"recipeMaps":[32],"internalName":"machine.dehydrator.tier.01","labels":["Базовый дегидратор II","Basic Dehydrator II"]}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":942,"enum":"Amazon_Warehouse_Controller","status":"enum-only","enumLine":610,"recipeMaps":[120,160],"internalName":"amazonprime.controller.tier.single","labels":["Складское депо Amazon","Amazon Warehousing Depot"]}
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":951,"enum":"Pollution_Creator","status":"enum-only","enumLine":611}
+null
+null
+null
+null
+{"id":956,"enum":"Thaumcraft_Researcher","status":"enum-only","enumLine":612}
+null
+null
+null
+null
+null
+null
+{"id":963,"enum":"Machine_Adv_BlastFurnace","status":"enum-only","enumLine":613,"recipeMaps":[25],"internalName":"multimachine.adv.blastfurnace","labels":["Вулканус","Volcanus"]}
+{"id":964,"enum":"Machine_Adv_ImplosionCompressor","status":"enum-only","enumLine":614,"recipeMaps":[79],"internalName":"multimachine.adv.implosioncompressor","labels":["Плотность^2","Density^2"]}
+{"id":965,"enum":"FusionComputer_UV2","status":"enum-only","enumLine":615,"recipeMaps":[73],"internalName":"fusioncomputer.tier.09","labels":["Компьютер термоядерного реактора Mk-IV","FusionTech Mk-IV"]}
+null
+{"id":967,"enum":"Hatch_Input_Cryotheum","status":"enum-only","enumLine":616}
+{"id":968,"enum":"Hatch_Input_Pyrotheum","status":"enum-only","enumLine":617}
+null
+null
+null
+null
+null
+null
+{"id":975,"enum":"FusionComputer_UV3","status":"enum-only","enumLine":618,"recipeMaps":[73],"internalName":"fusioncomputer.tier.10","labels":["Компьютер термоядерного реактора Mk-V","FusionTech Mk-V"]}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":992,"enum":"Industrial_CuttingFactoryController","status":"enum-only","enumLine":619,"recipeMaps":[40],"internalName":"industrialcuttingmachine.controller.tier.01","labels":["Промышленный режущий станок","Industrial Cutting Factory"]}
+{"id":993,"enum":"Generator_SemiFluid_EV","status":"enum-only","enumLine":620,"recipeMaps":[146],"internalName":"basicgenerator.semifluid.tier.04","labels":["Турбо полужидкостный генератор II","Turbo Semifluid Generator II"]}
+{"id":994,"enum":"Generator_SemiFluid_IV","status":"enum-only","enumLine":621,"recipeMaps":[146],"internalName":"basicgenerator.semifluid.tier.05","labels":["Турбо полужидкостный генератор III","Turbo Semifluid Generator III"]}
+{"id":995,"enum":"Controller_Vacuum_Furnace","status":"enum-only","enumLine":622,"recipeMaps":[101,163],"internalName":"multimachine.adv.vacuumfurnace","labels":["Утупу-Танури","Utupu-Tanuri"]}
+{"id":996,"enum":"Controller_RocketEngine","status":"enum-only","enumLine":623,"recipeMaps":[143],"internalName":"gtpp.multimachine.rocketengine","labels":["Двигатель Rocketdyne F-1A","Rocketdyne F-1A Engine"]}
+{"id":997,"enum":"AlgaeFarm_Controller","status":"enum-only","enumLine":624,"recipeMaps":[17],"internalName":"algaefarm.controller.tier.single","labels":["Ферма водорослей","Algae Farm"]}
+{"id":998,"enum":"ChemicalPlant_Controller","status":"enum-only","enumLine":625,"recipeMaps":[63],"internalName":"chemicalplant.controller.tier.single","labels":["Химический завод ExxonMobil","ExxonMobil Chemical Plant"]}
+null
+{"id":1000,"enum":"EBF_CONTROLLER","status":"source-derived","enumLine":626,"registrationLine":343,"class":"gregtech/common/tileentities/machines/multi/MTEElectricBlastFurnace.java","internalName":"multimachine.blastfurnace","name":"Electric Blast Furnace","kind":"multiblock","dimensionsXYZ":[3,4,3],"controller":"front bottom center","heatingCoils":16,"heatProofCasingCountRange":[0,12],"requiredHatches":{"energy":"1+","maintenance":1,"muffler":1,"inputAny":"1+","outputAny":"1+"},"notes":"Read structure definition for exact placement; coil heat and voltage determine recipe eligibility and overclock. Source tooltip lines 124–149.","recipeMaps":[25],"labels":["Электрическая доменная печь","Electric Blast Furnace"]}
+{"id":1001,"enum":"IMPLOSION_COMPRESSOR_CONTROLLER","status":"source-derived","enumLine":627,"registrationLine":346,"class":"gregtech/common/tileentities/machines/multi/MTEImplosionCompressor.java","internalName":"multimachine.implosioncompressor","name":"Implosion Compressor","kind":"multiblock","tooltipDimensionsXYZ":[3,3,3],"tooltipStructureLine":113,"tooltipLine":107,"recipeMaps":[79],"labels":["Имплозионный компрессор","Implosion Compressor"]}
+{"id":1002,"enum":"VACUUM_FREEZER_CONTROLLER","status":"source-derived","enumLine":628,"registrationLine":351,"class":"gregtech/common/tileentities/machines/multi/MTEVacuumFreezer.java","internalName":"multimachine.vacuumfreezer","name":"Vacuum Freezer","kind":"multiblock","tooltipDimensionsXYZ":[3,3,3],"tooltipStructureLine":111,"tooltipLine":107,"recipeMaps":[164],"labels":["Вакуумный морозильник","Vacuum Freezer"]}
+{"id":1003,"enum":"MULTI_SMELTER_CONTROLLER","status":"registration-source","enumLine":629,"registrationLine":354,"class":"gregtech/common/tileentities/machines/multi/MTEMultiFurnace.java","internalName":"multimachine.multifurnace","name":"Multi Smelter","recipeMaps":[72],"labels":["Мультипечь","Multi Smelter"]}
+{"id":1004,"enum":"DTPF_CONTROLLER","status":"registration-source","enumLine":630,"registrationLine":357,"class":"gregtech/common/tileentities/machines/multi/MTEPlasmaForge.java","internalName":"multimachine.plasmaforge","name":"Dimensionally Transcendent Plasma Forge","recipeMaps":[122],"labels":["Пространственно-трансцендентная плазменная кузница","Dimensionally Transcendent Plasma Forge"]}
+null
+{"id":1006,"enum":"TRANSCENDENT_PLASMA_MIXER_CONTROLLER","status":"registration-source","enumLine":631,"registrationLine":473,"class":"gregtech/common/tileentities/machines/multi/MTETranscendentPlasmaMixer.java","internalName":"multimachine.transcendentplasmamixer","name":"Transcendent Plasma Mixer","recipeMaps":[158],"labels":["Трансцендентный плазма миксер","Transcendent Plasma Mixer"]}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":1020,"enum":"LARGE_BRONZE_BOILER_CONTROLLER","status":"registration-source","enumLine":632,"registrationLine":413,"class":"gregtech/common/tileentities/machines/multi/MTELargeBoilerBronzeLegacy.java","internalName":"multimachine.boiler.bronze","name":"Large Bronze Boiler","recipeMaps":[84],"labels":["Большой бронзовый бойлер","Large Bronze Boiler"]}
+{"id":1021,"enum":"LARGE_STEEL_BOILER_CONTROLLER","status":"registration-source","enumLine":633,"registrationLine":418,"class":"gregtech/common/tileentities/machines/multi/MTELargeBoilerSteelLegacy.java","internalName":"multimachine.boiler.steel","name":"Large Steel Boiler","recipeMaps":[84],"labels":["Большой стальной бойлер","Large Steel Boiler"]}
+{"id":1022,"enum":"LARGE_TITANIUM_BOILER_CONTROLLER","status":"registration-source","enumLine":634,"registrationLine":423,"class":"gregtech/common/tileentities/machines/multi/MTELargeBoilerTitaniumLegacy.java","internalName":"multimachine.boiler.titanium","name":"Large Titanium Boiler","recipeMaps":[84],"labels":["Большой титановый бойлер","Large Titanium Boiler"]}
+{"id":1023,"enum":"LARGE_TUNGSTENSTEEL_BOILER_CONTROLLER","status":"registration-source","enumLine":635,"registrationLine":428,"class":"gregtech/common/tileentities/machines/multi/MTELargeBoilerTungstenSteelLegacy.java","internalName":"multimachine.boiler.tungstensteel","name":"Large Tungstensteel Boiler","recipeMaps":[84],"labels":["Большой бойлер из вольфрамовой стали","Large Tungstensteel Boiler"]}

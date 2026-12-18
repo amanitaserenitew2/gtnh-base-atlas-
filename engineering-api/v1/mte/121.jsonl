@@ -1,0 +1,256 @@
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":30995,"enum":"PipeIncoloy903","status":"enum-only","enumLine":1955}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":31017,"enum":"SimpleDustWasher_MV","status":"enum-only","enumLine":1956,"recipeMaps":[148],"internalName":"simplewasher.01.tier.02","labels":["Простая промывочная машина II","Simple Washer II"]}
+{"id":31018,"enum":"SimpleDustWasher_EV","status":"enum-only","enumLine":1957,"recipeMaps":[148],"internalName":"simplewasher.01.tier.03","labels":["Простая промывочная машина IV","Simple Washer IV"]}
+{"id":31019,"enum":"SimpleDustWasher_LuV","status":"enum-only","enumLine":1958,"recipeMaps":[148],"internalName":"simplewasher.01.tier.04","labels":["Простая промывочная машина VI","Simple Washer VI"]}
+{"id":31020,"enum":"SimpleDustWasher_UV","status":"enum-only","enumLine":1959,"recipeMaps":[148],"internalName":"simplewasher.01.tier.05","labels":["Простая промывочная машина VIII","Simple Washer VIII"]}
+{"id":31021,"enum":"Machine_Adv_DistillationTower","status":"enum-only","enumLine":1960,"recipeMaps":[43,44],"internalName":"multimachine.adv.distillationtower","labels":["Данготе Дистиллус","Dangote Distillus"]}
+null
+{"id":31023,"enum":"Industrial_AlloySmelter","status":"enum-only","enumLine":1961,"recipeMaps":[19],"internalName":"industrialalloysmelter.controller.tier.single","labels":["Промышленная плавильная печь Zyngen","Zyngen"]}
+null
+{"id":31025,"enum":"Hatch_Input_TurbineHousing","status":"enum-only","enumLine":1962}
+{"id":31026,"enum":"Controller_LargeSemifluidGenerator","status":"enum-only","enumLine":1963,"recipeMaps":[146],"internalName":"gtpp.multimachine.semifluidgenerator","labels":["Большая полужидкостная горелка","Large Semifluid Burner"]}
+{"id":31027,"enum":"Controller_IsaMill","status":"enum-only","enumLine":1964,"recipeMaps":[118],"internalName":"gtpp.multimachine.isamill","labels":["IsaMill шлифовальная установка","IsaMill Grinding Machine"]}
+{"id":31028,"enum":"Controller_Flotation_Cell","status":"enum-only","enumLine":1965,"recipeMaps":[62],"internalName":"gtpp.multimachine.flotationcell","labels":["Регулятор флотационной камеры","Flotation Cell Regulator"]}
+{"id":31029,"enum":"Bus_Milling_Balls","status":"enum-only","enumLine":1966}
+{"id":31030,"enum":"Bus_Catalysts","status":"enum-only","enumLine":1967}
+{"id":31031,"enum":"ReactorProcessingUnit_IV","status":"enum-only","enumLine":1968,"recipeMaps":[139],"internalName":"rpu.tier.01","labels":["Реакторное процессорное устройство I","Reactor Processing Unit I"]}
+{"id":31032,"enum":"ReactorProcessingUnit_ZPM","status":"enum-only","enumLine":1969,"recipeMaps":[139],"internalName":"rpu.tier.02","labels":["Реакторное процессорное устройство II","Reactor Processing Unit II"]}
+{"id":31033,"enum":"ColdTrap_IV","status":"enum-only","enumLine":1970,"recipeMaps":[36],"internalName":"coldtrap.tier.01","labels":["Холодная ловушка I","Cold Trap I"]}
+{"id":31034,"enum":"ColdTrap_ZPM","status":"enum-only","enumLine":1971,"recipeMaps":[36],"internalName":"coldtrap.tier.02","labels":["Холодная ловушка II","Cold Trap II"]}
+{"id":31035,"enum":"Controller_Sparge_Tower","status":"enum-only","enumLine":1972,"recipeMaps":[90],"internalName":"sparge.controller.single","labels":["Контроллер барботажной башни","Sparge Tower Controller"]}
+null
+null
+null
+{"id":31039,"enum":"Hatch_Input_Debug_Steam","status":"enum-only","enumLine":1973}
+{"id":31040,"enum":"Hatch_Input_Steam","status":"enum-only","enumLine":1974}
+{"id":31041,"enum":"Controller_SteamMaceratorMulti","status":"enum-only","enumLine":1975,"recipeMaps":[91],"internalName":"gtpp.multimachine.steam.macerator","labels":["Паровой дробитель","Steam Grinder"]}
+null
+null
+null
+null
+{"id":31046,"enum":"Hatch_Input_Bus_Steam","status":"enum-only","enumLine":1976}
+{"id":31047,"enum":"Hatch_Output_Bus_Steam","status":"enum-only","enumLine":1977}
+null
+null
+{"id":31050,"enum":"Controller_ElementalDuplicator","status":"enum-only","enumLine":1978,"recipeMaps":[140],"internalName":"gtpp.multimachine.replicator","labels":["Элементальный дубликатор","Elemental Duplicator"]}
+{"id":31051,"enum":"Hatch_Input_Elemental_Duplicator","status":"enum-only","enumLine":1979}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":31065,"enum":"Controller_IndustrialRockBreaker","status":"enum-only","enumLine":1980,"recipeMaps":[99],"internalName":"industrialrockcrusher.controller.tier.single","labels":["Болдарнатор","Boldarnator"]}
+{"id":31066,"enum":"GT_Chisel_LV","status":"enum-only","enumLine":1981}
+{"id":31067,"enum":"GT_Chisel_MV","status":"enum-only","enumLine":1982}
+{"id":31068,"enum":"GT_Chisel_HV","status":"enum-only","enumLine":1983}
+{"id":31069,"enum":"Controller_IndustrialAutoChisel","status":"enum-only","enumLine":1984}
+{"id":31070,"enum":"Hatch_Air_Intake_Extreme","status":"enum-only","enumLine":1985}
+{"id":31071,"enum":"Hatch_Reservoir","status":"enum-only","enumLine":1986}
+{"id":31072,"enum":"Controller_MolecularTransformer","status":"enum-only","enumLine":1987,"recipeMaps":[98],"internalName":"moleculartransformer.controller.tier.single","labels":["Молекулярный преобразователь","Molecular Transformer"]}
+{"id":31073,"enum":"Large_Gas_Turbine","status":"enum-only","enumLine":1988,"recipeMaps":[74],"internalName":"multimachine.largergasturbine","labels":["XL Турбогазовая турбина","XL Turbo Gas Turbine"]}
+{"id":31074,"enum":"Large_Plasma_Turbine","status":"enum-only","enumLine":1989,"recipeMaps":[123],"internalName":"multimachine.largerplasmaturbine","labels":["XL Турбоплазменная турбина","XL Turbo Plasma Turbine"]}
+{"id":31075,"enum":"Controller_IndustrialForgeHammer","status":"enum-only","enumLine":1990,"recipeMaps":[75],"internalName":"industrialhammer.controller.tier.single","labels":["Промышленный кузнечный молот","Industrial Sledgehammer"]}
+{"id":31076,"enum":"Large_SCSteam_Turbine","status":"enum-only","enumLine":1991}
+{"id":31077,"enum":"Controller_IndustrialFluidHeater","status":"enum-only","enumLine":1992,"recipeMaps":[65],"internalName":"industrialfluidheater.controller.tier.single","labels":["Термическая нагревательная установка","Thermic Heating Device"]}
+{"id":31078,"enum":"Controller_SteamCompressorMulti","status":"enum-only","enumLine":1993,"recipeMaps":[37],"internalName":"gtpp.multimachine.steam.compressor","labels":["Паровая давилка","Steam Squasher"]}
+{"id":31079,"enum":"XL_HeatExchanger","status":"enum-only","enumLine":1994}
+{"id":31080,"enum":"Controller_SteamCentrifugeMulti","status":"enum-only","enumLine":1995,"recipeMaps":[30],"internalName":"gtpp.multimachine.steam.centrifuge","labels":["Паровой сепаратор","Steam Separator"]}
+null
+{"id":31082,"enum":"Controller_SteamWasherMulti","status":"enum-only","enumLine":1996,"recipeMaps":[119,148],"internalName":"gtpp.multimachine.steam.washer","labels":["Паровой очиститель","Steam Purifier"]}
+{"id":31083,"enum":"Controller_SteamForgeHammer","status":"enum-only","enumLine":1997,"recipeMaps":[75],"internalName":"gtpp.multimachine.steam.forge.hammer","labels":["Паровой кузнечный молот","Steam Presser"]}
+{"id":31084,"enum":"Controller_SteamMixerMulti","status":"enum-only","enumLine":1998,"recipeMaps":[103],"internalName":"gtpp.multimachine.steam.mixer","labels":["Паровой блендер","Steam Blender"]}
+{"id":31085,"enum":"WaterPump","status":"enum-only","enumLine":1999}
+{"id":31086,"enum":"Controller_SteamAlloySmelterMulti","status":"enum-only","enumLine":2000,"recipeMaps":[19],"internalName":"gtpp.multimachine.steam.alloysmelter","labels":["Паровая плавильня","Steam Fuser"]}
+{"id":31087,"enum":"Controller_SteamFurnaceMulti","status":"enum-only","enumLine":2001,"recipeMaps":[45,46,72],"internalName":"gtpp.multimachine.steam.furnace","labels":["Паровой горн","Steam Hearth"]}
+{"id":31088,"enum":"LARGE_NEUTRALIZATION_ENGINE_CONTROLLER","status":"registration-source","enumLine":2002,"registrationLine":684,"class":"gregtech/common/tileentities/machines/multi/MTELargeNeutralizationEngine.java","internalName":"multimachine.large-neutralization-engine","name":"Large Neutralization Engine","recipeMaps":[1],"labels":["Большой нейтрализационный генератор","Large Neutralization Engine"]}
+null
+null
+{"id":31091,"enum":"GT4_Electric_Auto_Workbench_LV","status":"enum-only","enumLine":2003}
+{"id":31092,"enum":"GT4_Electric_Auto_Workbench_MV","status":"enum-only","enumLine":2004}
+{"id":31093,"enum":"GT4_Electric_Auto_Workbench_HV","status":"enum-only","enumLine":2005}
+{"id":31094,"enum":"GT4_Electric_Auto_Workbench_EV","status":"enum-only","enumLine":2006}
+{"id":31095,"enum":"GT4_Electric_Auto_Workbench_IV","status":"enum-only","enumLine":2007}
+{"id":31096,"enum":"GT4_Electric_Auto_Workbench_LuV","status":"enum-only","enumLine":2008}
+{"id":31097,"enum":"GT4_Electric_Auto_Workbench_ZPM","status":"enum-only","enumLine":2009}
+{"id":31098,"enum":"GT4_Electric_Auto_Workbench_UV","status":"enum-only","enumLine":2010}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":31111,"enum":"GT4_Crop_Harvester_LV_retired","status":"enum-only","enumLine":2012}
+{"id":31112,"enum":"GT4_Crop_Harvester_MV_retired","status":"enum-only","enumLine":2014}
+{"id":31113,"enum":"GT4_Crop_Harvester_HV_retired","status":"enum-only","enumLine":2016}
+{"id":31114,"enum":"GT4_Crop_Harvester_EV_retired","status":"enum-only","enumLine":2018}
+{"id":31115,"enum":"GT4_Crop_Harvester_IV_retired","status":"enum-only","enumLine":2020}
+{"id":31116,"enum":"GT4_Crop_Harvester_LuV_retired","status":"enum-only","enumLine":2022}
+{"id":31117,"enum":"GT4_Crop_Harvester_ZPM_retired","status":"enum-only","enumLine":2024}
+{"id":31118,"enum":"GT4_Crop_Harvester_UV_retired","status":"enum-only","enumLine":2026}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":31150,"enum":"Mega_AlloyBlastSmelter","status":"enum-only","enumLine":2027,"recipeMaps":[18],"internalName":"industrialsalloyamelter.controller.tier.mega","labels":["Мега сплавоплавильная доменная печь","Mega Alloy Blast Smelter"]}
+{"id":31151,"enum":"QuantumForceTransformer","status":"enum-only","enumLine":2028,"recipeMaps":[138],"internalName":"quantumforcetransformer.controller.tier.single","labels":["Квантовый силовой преобразователь","Quantum Force Transformer"]}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null

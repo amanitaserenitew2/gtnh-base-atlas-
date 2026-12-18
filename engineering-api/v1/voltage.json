@@ -1,0 +1,102 @@
+{
+  "source": "https://github.com/GTNewHorizons/GT5-Unofficial/blob/40600863d6bf33b584f176ebc4a83904b11ef6b9/src/main/java/gregtech/api/enums/GTValues.java#L92-L150",
+  "values": [
+    {
+      "tier": 0,
+      "name": "ULV",
+      "voltage": 8,
+      "practicalRecipeVoltage": 7
+    },
+    {
+      "tier": 1,
+      "name": "LV",
+      "voltage": 32,
+      "practicalRecipeVoltage": 30
+    },
+    {
+      "tier": 2,
+      "name": "MV",
+      "voltage": 128,
+      "practicalRecipeVoltage": 120
+    },
+    {
+      "tier": 3,
+      "name": "HV",
+      "voltage": 512,
+      "practicalRecipeVoltage": 480
+    },
+    {
+      "tier": 4,
+      "name": "EV",
+      "voltage": 2048,
+      "practicalRecipeVoltage": 1920
+    },
+    {
+      "tier": 5,
+      "name": "IV",
+      "voltage": 8192,
+      "practicalRecipeVoltage": 7680
+    },
+    {
+      "tier": 6,
+      "name": "LuV",
+      "voltage": 32768,
+      "practicalRecipeVoltage": 30720
+    },
+    {
+      "tier": 7,
+      "name": "ZPM",
+      "voltage": 131072,
+      "practicalRecipeVoltage": 122880
+    },
+    {
+      "tier": 8,
+      "name": "UV",
+      "voltage": 524288,
+      "practicalRecipeVoltage": 491520
+    },
+    {
+      "tier": 9,
+      "name": "UHV",
+      "voltage": 2097152,
+      "practicalRecipeVoltage": 1966080
+    },
+    {
+      "tier": 10,
+      "name": "UEV",
+      "voltage": 8388608,
+      "practicalRecipeVoltage": 7864320
+    },
+    {
+      "tier": 11,
+      "name": "UIV",
+      "voltage": 33554432,
+      "practicalRecipeVoltage": 31457280
+    },
+    {
+      "tier": 12,
+      "name": "UMV",
+      "voltage": 134217728,
+      "practicalRecipeVoltage": 125829120
+    },
+    {
+      "tier": 13,
+      "name": "UXV",
+      "voltage": 536870912,
+      "practicalRecipeVoltage": 503316480
+    },
+    {
+      "tier": 14,
+      "name": "MAX",
+      "voltage": 2147483640,
+      "practicalRecipeVoltage": 2013265912
+    },
+    {
+      "tier": 15,
+      "name": "MAX+",
+      "voltage": 8589934592,
+      "practicalRecipeVoltage": 8053063680,
+      "note": "Sentinel/error tier, not a normal technology tier"
+    }
+  ]
+}

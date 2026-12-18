@@ -1,0 +1,256 @@
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":15410,"enum":"EyeofHarmony","status":"enum-only","enumLine":1717,"recipeMaps":[55],"internalName":"multimachine.em.eye_of_harmony","labels":["Око гармонии","Eye of Harmony"]}
+{"id":15411,"enum":"ForgeoftheGods","status":"enum-only","enumLine":1718,"recipeMaps":[161],"internalName":"multimachine.em.forge_of_gods","labels":["Кузница Богов","Forge of the Gods"]}
+{"id":15412,"enum":"HelioflarePowerForge","status":"enum-only","enumLine":1719,"recipeMaps":[25,72],"internalName":"multimachine.em.smelting_module","labels":["Гелиовспывшковая кузня","Helioflare Power Forge"]}
+{"id":15413,"enum":"HeliofluxMeltingCore","status":"enum-only","enumLine":1720,"recipeMaps":[69],"internalName":"multimachine.em.molten_module","labels":["Гелиопоточное плавильное ядро","Helioflux Melting Core"]}
+{"id":15414,"enum":"HeliothermalPlasmaFabricator","status":"enum-only","enumLine":1721,"recipeMaps":[70],"internalName":"multimachine.em.plasma_module","labels":["Гелиотермальный производитель плазмы","Heliothermal Plasma Fabricator"]}
+{"id":15415,"enum":"HeliofusionExoticizer","status":"enum-only","enumLine":1722,"recipeMaps":[68],"internalName":"multimachine.em.exotic_module","labels":["Экзопроизводитель гелиопотока","Heliofusion Exoticizer"]}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":15430,"enum":"UncertaintyResolver","status":"enum-only","enumLine":1723}
+{"id":15431,"enum":"UncertaintyResolverX","status":"enum-only","enumLine":1724}
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":15440,"enum":"OpticalSlaveConnector","status":"enum-only","enumLine":1725}
+{"id":15441,"enum":"OpticalMasterConnector","status":"enum-only","enumLine":1726}
+{"id":15442,"enum":"AssemblylineSlaveConnector","status":"enum-only","enumLine":1727}
+{"id":15443,"enum":"DataBankMasterConnector","status":"enum-only","enumLine":1728}
+{"id":15444,"enum":"CloudComputationServerHatch","status":"enum-only","enumLine":1729}
+{"id":15445,"enum":"CloudComputationClientHatch","status":"enum-only","enumLine":1730}
+{"id":15446,"enum":"WirelessAssemblylineSlaveConnector","status":"enum-only","enumLine":1731}
+{"id":15447,"enum":"WirelessDataBankMasterConnector","status":"enum-only","enumLine":1732}
+null
+null
+{"id":15450,"enum":"ComputerRack","status":"enum-only","enumLine":1733}
+{"id":15451,"enum":"ObjectHolder","status":"enum-only","enumLine":1734}
+{"id":15452,"enum":"CapacitorHatch","status":"enum-only","enumLine":1735}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":15465,"enum":"LaserVacuumPipe","status":"enum-only","enumLine":1736}
+{"id":15466,"enum":"LaserVacuumMirror","status":"enum-only","enumLine":1737}
+null
+null
+null
+{"id":15470,"enum":"OpticalFiberCable","status":"enum-only","enumLine":1738}
+null
+{"id":15472,"enum":"LaserVacuumPipeCasing","status":"enum-only","enumLine":1739}
+{"id":15473,"enum":"OpticalFiberCableCasing","status":"enum-only","enumLine":1740}
+null
+{"id":15475,"enum":"BoseEinsteinCondensatePipe","status":"enum-only","enumLine":1741}
+{"id":15476,"enum":"BoseEinsteinCondensateHatch","status":"enum-only","enumLine":1742}
+{"id":15477,"enum":"BoseEinsteinCondensatePipeBlock","status":"enum-only","enumLine":1743}
+{"id":15478,"enum":"TestFactoryPipe","status":"enum-only","enumLine":1744}
+{"id":15479,"enum":"TestFactoryHatch","status":"enum-only","enumLine":1745}
+{"id":15480,"enum":"Ownerdetector","status":"enum-only","enumLine":1746}
+{"id":15481,"enum":"LineOfSightConnectorHatch","status":"enum-only","enumLine":1747}
+null
+null
+null
+{"id":15485,"enum":"InsaneBuckConverter","status":"enum-only","enumLine":1748}
+{"id":15486,"enum":"LudicrousBuckConverter","status":"enum-only","enumLine":1749}
+{"id":15487,"enum":"ZPMVoltageBuckConverter","status":"enum-only","enumLine":1750}
+{"id":15488,"enum":"UltimatePowerBuckConverter","status":"enum-only","enumLine":1751}
+{"id":15489,"enum":"HighlyUltimateBuckConverter","status":"enum-only","enumLine":1752}
+{"id":15490,"enum":"ExtremelyUltimateBuckConverter","status":"enum-only","enumLine":1753}
+{"id":15491,"enum":"InsanelyUltimateBuckConverter","status":"enum-only","enumLine":1754}
+{"id":15492,"enum":"MegaUltimateBuckConverter","status":"enum-only","enumLine":1755}
+{"id":15493,"enum":"ExtendedMegaUltimateBuckConverter","status":"enum-only","enumLine":1756}
+null
+{"id":15495,"enum":"DebugPollutionGenerator","status":"enum-only","enumLine":1757}
+{"id":15496,"enum":"DebugDataHatch","status":"enum-only","enumLine":1758}
+{"id":15497,"enum":"AutoTapingMaintenanceHatch","status":"enum-only","enumLine":1759}
+{"id":15498,"enum":"DebugPowerGenerator","status":"enum-only","enumLine":1760}
+{"id":15499,"enum":"DebugDataAccessHatch","status":"enum-only","enumLine":1761}
+{"id":15500,"enum":"UXV256AWirelessEnergyHatch","status":"enum-only","enumLine":1762}
+{"id":15501,"enum":"UXV1024AWirelessEnergyHatch","status":"enum-only","enumLine":1763}
+{"id":15502,"enum":"UXV4096AWirelessEnergyHatch","status":"enum-only","enumLine":1764}
+{"id":15503,"enum":"UXV16384AWirelessEnergyHatch","status":"enum-only","enumLine":1765}
+{"id":15504,"enum":"UXV65536AWirelessEnergyHatch","status":"enum-only","enumLine":1766}
+{"id":15505,"enum":"UXV262144AWirelessEnergyHatch","status":"enum-only","enumLine":1767}
+{"id":15506,"enum":"UXV1048576AWirelessEnergyHatch","status":"enum-only","enumLine":1768}
+null
+null
+null
+{"id":15510,"enum":"UncertaintyResolution","status":"enum-only","enumLine":1769}
+{"id":15511,"enum":"IndustrialWireMill","status":"registration-source","enumLine":1770,"registrationLine":768,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialWireMill.java","internalName":"industrialwiremill.controller.tier.single","name":"Industrial Wire Factory","recipeMaps":[166],"labels":["Промышленная фабрика проводов","Industrial Wire Factory"]}
+{"id":15512,"enum":"IndustrialCentrifuge","status":"registration-source","enumLine":1771,"registrationLine":807,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialCentrifuge.java","internalName":"industrialcentrifuge.controller.tier.single","name":"Industrial Centrifuge","recipeMaps":[100],"labels":["Промышленная центрифуга","Industrial Centrifuge"]}
+{"id":15513,"enum":"IndustrialPackager","status":"registration-source","enumLine":1772,"registrationLine":801,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialPackager.java","internalName":"amazonprime.controller.tier.single","name":"Amazon Warehousing Depot","recipeMaps":[120,160],"labels":["Складское депо Amazon","Amazon Warehousing Depot"]}
+{"id":15514,"enum":"IndustrialElectrolyzer","status":"registration-source","enumLine":1773,"registrationLine":829,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialElectrolyzer.java","internalName":"industrialelectrolyzer.controller.tier.single","name":"Industrial Electrolyzer","recipeMaps":[102],"labels":["Промышленный электролизёр","Industrial Electrolyzer"]}
+{"id":15515,"enum":"MegaChemicalReactor","status":"source-derived","enumLine":1774,"registrationLine":888,"class":"gregtech/common/tileentities/machines/multi/MTEMegaChemicalReactor.java","internalName":"multimachine.mega-chemical-reactor","name":"Mega Chemical Reactor","kind":"multiblock","tooltipDimensionsXYZ":[5,5,9],"tooltipStructureLine":111,"tooltipLine":104,"recipeMaps":[85],"labels":["Мега химический реактор","Mega Chemical Reactor"]}
+{"id":15516,"enum":"MegaDistillationTower","status":"registration-source","enumLine":1775,"registrationLine":1025,"class":"gregtech/common/tileentities/machines/multi/MTEMegaDistillationTower.java","internalName":"multimachine.mega_distillation_tower","name":"Mega Distillation Tower","tooltipLine":607,"recipeMaps":[43,44],"labels":["Мега ректификационная колонна","Mega Distillation Tower"]}
+{"id":15517,"enum":"ExothermicHearth","status":"registration-source","enumLine":1776,"registrationLine":1021,"class":"gregtech/common/tileentities/machines/multi/MTEExothermicHearth.java","internalName":"multimachine.exothermichearth","name":"Exothermic Hearth","recipeMaps":[25],"labels":["Экзотермический горн","Exothermic Hearth"]}
+{"id":15518,"enum":"EndothermicFridge","status":"registration-source","enumLine":1777,"registrationLine":1017,"class":"gregtech/common/tileentities/machines/multi/MTEEndothermicFridge.java","internalName":"multimachine.endothermichfridge","name":"Endothermic Fridge","recipeMaps":[164],"labels":["Эндотермический холодильник","Endothermic Fridge"]}
+{"id":15519,"enum":"SteamTurbineXL","status":"registration-source","enumLine":1778,"registrationLine":912,"class":"gregtech/common/tileentities/machines/multi/xlturbines/MTEXLTurbineSteam.java","internalName":"multimachine.largerturbine","name":"XL Turbo Steam Turbine"}
+{"id":15520,"enum":"HPSteamTurbineXL","status":"registration-source","enumLine":1779,"registrationLine":915,"class":"gregtech/common/tileentities/machines/multi/xlturbines/MTEXLTurbineHPSteam.java","internalName":"multimachine.largerhpturbine","name":"XL Turbo HP Steam Turbine"}
+{"id":15521,"enum":"SCSteamTurbineXL","status":"registration-source","enumLine":1780,"registrationLine":918,"class":"gregtech/common/tileentities/machines/multi/xlturbines/MTEXLTurbineSCSteam.java","internalName":"multimachine.largerscturbine","name":"XL Turbo SC Steam Turbine"}
+{"id":15522,"enum":"GasTurbineXL","status":"registration-source","enumLine":1781,"registrationLine":921,"class":"gregtech/common/tileentities/machines/multi/xlturbines/MTEXLTurbineGas.java","internalName":"multimachine.largergasturbine","name":"XL Turbo Gas Turbine","recipeMaps":[74],"labels":["XL Турбогазовая турбина","XL Turbo Gas Turbine"]}
+{"id":15523,"enum":"PlasmaTurbineXL","status":"registration-source","enumLine":1782,"registrationLine":924,"class":"gregtech/common/tileentities/machines/multi/xlturbines/MTEXLTurbinePlasma.java","internalName":"multimachine.largerplasmaturbine","name":"XL Turbo Plasma Turbine","recipeMaps":[123],"labels":["XL Турбоплазменная турбина","XL Turbo Plasma Turbine"]}
+{"id":15524,"enum":"SteamTurbine","status":"source-derived","enumLine":1783,"registrationLine":856,"class":"gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbineSteam.java","internalName":"multimachine.largeturbine","name":"Large Steam Turbine","kind":"multiblock","tooltipDimensionsXYZ":[3,3,6],"tooltipStructureLine":86,"tooltipLine":82}
+{"id":15525,"enum":"HPSteamTurbine","status":"source-derived","enumLine":1784,"registrationLine":860,"class":"gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbineHPSteam.java","internalName":"multimachine.largehpturbine","name":"Large HP Steam Turbine","kind":"multiblock","tooltipDimensionsXYZ":[3,3,6],"tooltipStructureLine":84,"tooltipLine":80}
+{"id":15526,"enum":"SCSteamTurbine","status":"registration-source","enumLine":1785,"registrationLine":864,"class":"gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbineSCSteam.java","internalName":"SupercriticalSteamTurbine","name":"Large Supercritical Steam Turbine"}
+{"id":15527,"enum":"GasTurbine","status":"source-derived","enumLine":1786,"registrationLine":870,"class":"gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbineGas.java","internalName":"multimachine.largegasturbine","name":"Large Gas Turbine","kind":"multiblock","tooltipDimensionsXYZ":[3,3,6],"tooltipStructureLine":89,"tooltipLine":84,"recipeMaps":[74],"labels":["Большая газовая турбина","Large Gas Turbine"]}
+{"id":15528,"enum":"PlasmaTurbine","status":"source-derived","enumLine":1787,"registrationLine":874,"class":"gregtech/common/tileentities/machines/multi/turbines/MTELargeTurbinePlasma.java","internalName":"multimachine.largeplasmaturbine","name":"Large Plasma Turbine","kind":"multiblock","tooltipDimensionsXYZ":[3,3,6],"tooltipStructureLine":86,"tooltipLine":82,"recipeMaps":[123],"labels":["Большая плазменная турбина","Large Plasma Turbine"]}
+{"id":15529,"enum":"BronzeBoilerLarge","status":"source-derived","enumLine":1788,"registrationLine":838,"class":"gregtech/common/tileentities/machines/multi/MTELargeBoilerBronze.java","internalName":"multimachine.boiler.bronze","name":"Large Bronze Boiler","recipeMaps":[84],"labels":["Большой бронзовый бойлер","Large Bronze Boiler"],"kind":"multiblock-boiler","tooltipDimensionsXYZ":[5,6,3],"nominalSteamMBPerSecond":19200,"nominalSuperheatedSteamMBPerSecond":6400,"baseEUtParameter":480,"standardCasingCountRange":[20,28],"fireboxCountRange":[5,15],"pipeCasings":4,"requiredHatches":{"maintenance":1,"muffler":1,"inputHatch":"1+","outputHatch":"1+","inputBus":"0+"},"structureBase":"gregtech/common/tileentities/machines/multi/MTELargeBoilerBase.java#L214-L267","notes":"Tooltip nominal output. Actual throttling, heat, fuel and superheated availability depend on runtime; read subclass and base."}
+{"id":15530,"enum":"SteelBoilerLarge","status":"source-derived","enumLine":1789,"registrationLine":842,"class":"gregtech/common/tileentities/machines/multi/MTELargeBoilerSteel.java","internalName":"multimachine.boiler.steel","name":"Large Steel Boiler","recipeMaps":[84],"labels":["Большой стальной бойлер","Large Steel Boiler"],"kind":"multiblock-boiler","tooltipDimensionsXYZ":[5,6,3],"nominalSteamMBPerSecond":48000,"nominalSuperheatedSteamMBPerSecond":16000,"baseEUtParameter":1200,"standardCasingCountRange":[20,28],"fireboxCountRange":[5,15],"pipeCasings":4,"requiredHatches":{"maintenance":1,"muffler":1,"inputHatch":"1+","outputHatch":"1+","inputBus":"0+"},"structureBase":"gregtech/common/tileentities/machines/multi/MTELargeBoilerBase.java#L214-L267","notes":"Tooltip nominal output. Actual throttling, heat, fuel and superheated availability depend on runtime; read subclass and base."}
+{"id":15531,"enum":"TitaniumBoilerLarge","status":"source-derived","enumLine":1790,"registrationLine":846,"class":"gregtech/common/tileentities/machines/multi/MTELargeBoilerTitanium.java","internalName":"multimachine.boiler.titanium","name":"Large Titanium Boiler","recipeMaps":[84],"labels":["Большой титановый бойлер","Large Titanium Boiler"],"kind":"multiblock-boiler","tooltipDimensionsXYZ":[5,6,3],"nominalSteamMBPerSecond":192000,"nominalSuperheatedSteamMBPerSecond":64000,"baseEUtParameter":4800,"standardCasingCountRange":[20,28],"fireboxCountRange":[5,15],"pipeCasings":4,"requiredHatches":{"maintenance":1,"muffler":1,"inputHatch":"1+","outputHatch":"1+","inputBus":"0+"},"structureBase":"gregtech/common/tileentities/machines/multi/MTELargeBoilerBase.java#L214-L267","notes":"Tooltip nominal output. Actual throttling, heat, fuel and superheated availability depend on runtime; read subclass and base."}
+{"id":15532,"enum":"TungstensteelBoilerLarge","status":"source-derived","enumLine":1791,"registrationLine":850,"class":"gregtech/common/tileentities/machines/multi/MTELargeBoilerTungstenSteel.java","internalName":"multimachine.boiler.tungstensteel","name":"Large Tungstensteel Boiler","recipeMaps":[84],"labels":["Большой бойлер из вольфрамовой стали","Large Tungstensteel Boiler"],"kind":"multiblock-boiler","tooltipDimensionsXYZ":[5,6,3],"nominalSteamMBPerSecond":768000,"nominalSuperheatedSteamMBPerSecond":256000,"baseEUtParameter":19200,"standardCasingCountRange":[20,28],"fireboxCountRange":[5,15],"pipeCasings":4,"requiredHatches":{"maintenance":1,"muffler":1,"inputHatch":"1+","outputHatch":"1+","inputBus":"0+"},"structureBase":"gregtech/common/tileentities/machines/multi/MTELargeBoilerBase.java#L214-L267","notes":"Tooltip nominal output. Actual throttling, heat, fuel and superheated availability depend on runtime; read subclass and base."}
+{"id":15533,"enum":"LargeCombustionEngine","status":"registration-source","enumLine":1792,"registrationLine":993,"class":"gregtech/common/tileentities/machines/multi/MTELargeCombustionEngine.java","internalName":"multimachine.dieselengine","name":"Large Combustion Engine","recipeMaps":[42],"labels":["Большой двигатель сгорания","Large Combustion Engine"]}
+{"id":15534,"enum":"ExtremeCombustionEngine","status":"registration-source","enumLine":1793,"registrationLine":999,"class":"gregtech/common/tileentities/machines/multi/MTEExtremeCombustionEngine.java","internalName":"multimachine.extremedieselengine","name":"Extreme Combustion Engine","recipeMaps":[53],"labels":["Экстремальный двигатель сгорания","Extreme Combustion Engine"]}
+{"id":15535,"enum":"UniversalChemicalFuelEngine","status":"registration-source","enumLine":1794,"registrationLine":961,"class":"gregtech/common/tileentities/machines/multi/MTEUniversalChemicalFuelEngine.java","internalName":"UniversalChemicalFuelEngine","name":"Universal Chemical Fuel Engine","recipeMaps":[42,74,143],"labels":["Универсальный двигатель на химическом топливе","Universal Chemical Fuel Engine"]}
+{"id":15536,"enum":"NaquadahFuelRefinery","status":"registration-source","enumLine":1795,"registrationLine":798,"class":"gregtech/common/tileentities/machines/multi/MTENaquadahFuelRefinery.java","internalName":"FRF","name":"Naquadah Fuel Refinery","recipeMaps":[12],"labels":["Наквадаховый топливный завод","Naquadah Fuel Refinery"]}
+{"id":15537,"enum":"LargeNaquadahReactor","status":"registration-source","enumLine":1796,"registrationLine":958,"class":"gregtech/common/tileentities/machines/multi/MTELargeNaquadahReactor.java","internalName":"NaG","name":"Large Naquadah Reactor","recipeMaps":[13],"labels":["Большой наквадаховый реактор","Large Naquadah Reactor"]}
+{"id":15538,"enum":"LargeThermalRefinery","status":"registration-source","enumLine":1797,"registrationLine":774,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialThermalCentrifuge.java","internalName":"industrialthermalcentrifuge.controller.tier.single","name":"Large Thermal Refinery","recipeMaps":[156],"labels":["Промышленная термальная центрифуга","Large Thermal Refinery"]}
+{"id":15539,"enum":"MacerationStack","status":"registration-source","enumLine":1798,"registrationLine":882,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialMacerator.java","internalName":"industrialmacerator.controller.tier.single","name":"Industrial Maceration Stack","recipeMaps":[91],"labels":["Промышленный дробитель","Industrial Maceration Stack"]}
+{"id":15540,"enum":"IndustrialCuttingMachine","status":"registration-source","enumLine":1799,"registrationLine":894,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialCuttingMachine.java","internalName":"industrialcuttingmachine.controller.tier.01","name":"Industrial Cutting Factory","recipeMaps":[40],"labels":["Промышленный режущий станок","Industrial Cutting Factory"]}
+{"id":15541,"enum":"TreeGrowSimulator","status":"registration-source","enumLine":1800,"registrationLine":984,"class":"gregtech/common/tileentities/machines/multi/MTETreeFarm.java","internalName":"treefarm.controller.tier.single","name":"Tree Growth Simulator","recipeMaps":[159],"labels":["Симулятор роста деревьев","Tree Growth Simulator"]}
+{"id":15542,"enum":"LargeSifter","status":"registration-source","enumLine":1801,"registrationLine":790,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialSifter.java","internalName":"industrialsifter.controller.tier.single","name":"Large Sifter","recipeMaps":[147],"labels":["Большой просеиватель","Large Sifter"]}
+{"id":15543,"enum":"IndustrialCokeOven","status":"registration-source","enumLine":1802,"registrationLine":1011,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialCokeOven.java","internalName":"industrialcokeoven.controller.tier.single","name":"Industrial Coke Oven","tooltipLine":106,"recipeMaps":[81],"labels":["Промышленная коксовая печь","Industrial Coke Oven"]}
+{"id":15544,"enum":"FishingPort","status":"registration-source","enumLine":1803,"registrationLine":940,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialFishingPond.java","internalName":"industrial.fishpond.controller.tier.single","name":"Zhuhai - Fishing Port","recipeMaps":[60],"labels":["Рыболовная станция Чжухай","Zhuhai Fishing Port"]}
+{"id":15545,"enum":"AlgaeFarm","status":"registration-source","enumLine":1804,"registrationLine":835,"class":"gregtech/common/tileentities/machines/multi/MTEAlgaePond.java","internalName":"algaefarm.controller.tier.single","name":"Algae Farm","recipeMaps":[17],"labels":["Ферма водорослей","Algae Farm"]}
+{"id":15546,"enum":"PyrolyzeOven","status":"registration-source","enumLine":1805,"registrationLine":928,"class":"gregtech/common/tileentities/machines/multi/MTEPyrolyseOven.java","internalName":"multimachine.pyro","name":"Pyrolyse Oven","recipeMaps":[136],"labels":["Пиролизная печь","Pyrolyse Oven"]}
+{"id":15547,"enum":"AdvancedImplosionCompressor","status":"registration-source","enumLine":1806,"registrationLine":952,"class":"gregtech/common/tileentities/machines/multi/MTEAdvImplosionCompressor.java","internalName":"multimachine.adv.implosioncompressor","name":"Density^2","recipeMaps":[79],"labels":["Плотность^2","Density^2"]}
+{"id":15548,"enum":"IndustrialArcFurnace","status":"registration-source","enumLine":1807,"registrationLine":1005,"class":"kubatech/tileentity/gregtech/multiblock/MTEIndustrialArcFurnace.java","internalName":"industrialarcfurnace.controller.tier.single","name":"Industrial Arc Furnace","recipeMaps":[20,25,72],"labels":["Промышленная дуговая печь","Industrial Arc Furnace"]}
+{"id":15549,"enum":"IndustrialExtruder","status":"registration-source","enumLine":1808,"registrationLine":946,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialExtruder.java","internalName":"industrialextruder.controller.tier.single","name":"Industrial Extrusion Machine","recipeMaps":[54],"labels":["Промышленный экструдер","Industrial Extrusion Machine"]}
+{"id":15550,"enum":"OreWashingPlant","status":"registration-source","enumLine":1809,"registrationLine":813,"class":"gregtech/common/tileentities/machines/multi/MTEOreWashingPlant.java","internalName":"orewashingplant.controller.tier.single","name":"Ore Washing Plant","recipeMaps":[119,148],"labels":["Рудопромывочная машина","Ore Washing Plant"]}
+{"id":15551,"enum":"IndustrialChemicalBath","status":"registration-source","enumLine":1810,"registrationLine":817,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialChemicalBath.java","internalName":"industrialchembath.controller.tier.single","name":"Industrial Chemical Bath","recipeMaps":[31],"labels":["Промышленная химическая ванна","Industrial Chemical Bath"]}
+{"id":15552,"enum":"IndustrialFormingPress","status":"registration-source","enumLine":1811,"registrationLine":900,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialFormingPress.java","internalName":"industrialformingpress.controller.tier.single","name":"Industrial Forming Press","recipeMaps":[125],"labels":["Промышленный формовочный пресс","Industrial Forming Press"]}
+{"id":15553,"enum":"IndustrialBendingMachine","status":"registration-source","enumLine":1812,"registrationLine":906,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialBendingMachine.java","internalName":"industrialbender.controller.tier.single","name":"Industrial Bending Machine","recipeMaps":[95],"labels":["Промышленный гибочный станок","Industrial Bending Machine"]}
+{"id":15554,"enum":"IndustrialPrinter","status":"registration-source","enumLine":1813,"registrationLine":780,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialChisel.java","internalName":"multimachine.adv.chisel","name":"Industrial 3D Copying Machine","recipeMaps":[80],"labels":["Промышленный 3D копировальный механизм","Industrial 3D Copying Machine"]}
+{"id":15555,"enum":"IndustrialForgeHammer","status":"registration-source","enumLine":1814,"registrationLine":784,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialForgeHammer.java","internalName":"industrialhammer.controller.tier.single","name":"Industrial Sledgehammer","recipeMaps":[75],"labels":["Промышленный кузнечный молот","Industrial Sledgehammer"]}
+{"id":15556,"enum":"Boldarnator","status":"registration-source","enumLine":1815,"registrationLine":967,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialRockBreaker.java","internalName":"industrialrockcrusher.controller.tier.single","name":"Boldarnator","recipeMaps":[99],"labels":["Болдарнатор","Boldarnator"]}
+{"id":15557,"enum":"ThermalBoiler","status":"source-derived","enumLine":1816,"registrationLine":937,"class":"gregtech/common/tileentities/machines/multi/MTEThermalBoiler.java","internalName":"gtplusplus.thermal.boiler","name":"Thermal Boiler","kind":"multiblock","tooltipDimensionsXYZ":[5,5,5],"tooltipStructureLine":263,"tooltipLine":257,"recipeMaps":[155],"labels":["Тепловой бойлер","Thermal Boiler"]}
+{"id":15558,"enum":"MolecularTransformer","status":"registration-source","enumLine":1817,"registrationLine":931,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialMolecularTransformer.java","internalName":"moleculartransformer.controller.tier.single","name":"Molecular Transformer","recipeMaps":[98],"labels":["Молекулярный преобразователь","Molecular Transformer"]}
+{"id":15559,"enum":"PlanetarySiphon","status":"enum-only","enumLine":1818}
+{"id":15560,"enum":"FlotationCell","status":"registration-source","enumLine":1819,"registrationLine":878,"class":"gregtech/common/tileentities/machines/multi/MTEFrothFlotationCell.java","internalName":"gtpp.multimachine.flotationcell","name":"Flotation Cell Regulator","recipeMaps":[62],"labels":["Регулятор флотационной камеры","Flotation Cell Regulator"]}
+{"id":15561,"enum":"SteamGrinder","status":"enum-only","enumLine":1820}
+{"id":15562,"enum":"SteamSquasher","status":"enum-only","enumLine":1821}
+{"id":15563,"enum":"ElectricImplosionCompressor","status":"registration-source","enumLine":1822,"registrationLine":988,"class":"gregtech/common/tileentities/machines/multi/MTEElectricImplosionCompressor.java","internalName":"ElectricImplosionCompressor","name":"Electric Implosion Compressor","recipeMaps":[47],"labels":["Электрический имплозионный компрессор","Electric Implosion Compressor"]}
+{"id":15564,"enum":"IntegratedOreFactory","status":"registration-source","enumLine":1823,"registrationLine":980,"class":"gregtech/common/tileentities/machines/multi/MTEIntegratedOreFactory.java","internalName":"multimachine.oreprocessor","name":"Integrated Ore Factory"}
+{"id":15565,"enum":"CryogenicFreezer","status":"registration-source","enumLine":1824,"registrationLine":794,"class":"gregtech/common/tileentities/machines/multi/MTECryogenicFreezer.java","internalName":"multimachine.adv.industrialfreezer","name":"Cryogenic Freezer","recipeMaps":[164],"labels":["Криогенный морозильник","Cryogenic Freezer"]}
+{"id":15566,"enum":"IndustrialMixer","status":"registration-source","enumLine":1825,"registrationLine":823,"class":"gregtech/common/tileentities/machines/multi/MTEIndustrialMixer.java","internalName":"industrialmixer.controller.tier.single","name":"Industrial Mixing Machine","recipeMaps":[103],"labels":["Промышленный миксер","Industrial Mixing Machine"]}
+{"id":15567,"enum":"InfiniteFluidDrillingRig","status":"registration-source","enumLine":1826,"registrationLine":971,"class":"gregtech/common/tileentities/machines/multi/MTEOilDrillInfinite.java","internalName":"multimachine.oildrillinfinite","name":"Infinite Fluid Drilling Rig"}
+{"id":15568,"enum":"DroneCentre","status":"registration-source","enumLine":1827,"registrationLine":977,"class":"gregtech/common/tileentities/machines/multi/drone/MTEDroneCentre.java","internalName":"multimachine_DroneCentre","name":"Drone Centre"}
+{"id":15569,"enum":"MegaOilCracker","status":"registration-source","enumLine":1828,"registrationLine":1031,"class":"gregtech/common/tileentities/machines/multi/MTEMegaOilCracker.java","internalName":"multimachine.mega_oil_cracker","name":"Mega Oil Cracker","recipeMaps":[38],"labels":["Мега установка крекинга нефти","Mega Oil Cracker"]}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null

@@ -1,0 +1,256 @@
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":1033,"enum":"SPINMATRON_CONTROLLER","status":"registration-source","enumLine":636,"registrationLine":647,"class":"gregtech/common/tileentities/machines/multi/MTESpinmatron.java","internalName":"multimachine.spinmatron","name":"Spinmatron-2737","recipeMaps":[100],"labels":["Спинматрон-2737","Spinmatron-2737"]}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":1110,"enum":"COMBUSTION_GENERATOR_LV","status":"source-derived","enumLine":637,"registrationLine":9086,"class":"gregtech/common/tileentities/generators/MTEDieselGenerator.java","internalName":"basicgenerator.diesel.tier.01","name":"Basic Combustion Generator","kind":"generator","tier":1,"voltageOutputWhenEnabled":32,"efficiencyPercent":95,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java","recipeMaps":[42],"labels":["Базовый генератор внутреннего сгорания","Basic Combustion Generator"]}
+{"id":1111,"enum":"COMBUSTION_GENERATOR_MV","status":"source-derived","enumLine":638,"registrationLine":9093,"class":"gregtech/common/tileentities/generators/MTEDieselGenerator.java","internalName":"basicgenerator.diesel.tier.02","name":"Advanced Combustion Generator","kind":"generator","tier":2,"voltageOutputWhenEnabled":128,"efficiencyPercent":90,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java","recipeMaps":[42],"labels":["Продвинутый генератор внутреннего сгорания","Advanced Combustion Generator"]}
+{"id":1112,"enum":"COMBUSTION_GENERATOR_HV","status":"source-derived","enumLine":639,"registrationLine":9100,"class":"gregtech/common/tileentities/generators/MTEDieselGenerator.java","internalName":"basicgenerator.diesel.tier.03","name":"Turbo Combustion Generator","kind":"generator","tier":3,"voltageOutputWhenEnabled":512,"efficiencyPercent":85,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java","recipeMaps":[42],"labels":["Турбо генератор внутреннего сгорания","Turbo Combustion Generator"]}
+{"id":1113,"enum":"DieselGeneratorEV","status":"enum-only","enumLine":640,"recipeMaps":[42],"internalName":"basicgenerator.diesel.tier.04","labels":["Генератор внутреннего сгорания с турбонаддувом","Turbo Supercharging Combustion Generator"]}
+{"id":1114,"enum":"DieselGeneratorIV","status":"enum-only","enumLine":641,"recipeMaps":[42],"internalName":"basicgenerator.diesel.tier.05","labels":["Совершенный генератор внутреннего сгорания","Ultimate Chemical Energy Releaser"]}
+{"id":1115,"enum":"GAS_TURBINE_LV","status":"source-derived","enumLine":642,"registrationLine":9110,"class":"gregtech/common/tileentities/generators/MTEGasTurbine.java","internalName":"basicgenerator.gasturbine.tier.01","name":"Basic Gas Turbine","kind":"generator","tier":1,"voltageOutputWhenEnabled":32,"efficiencyPercent":95,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java","recipeMaps":[74],"labels":["Базовая газовая турбина","Basic Gas Turbine"]}
+{"id":1116,"enum":"GAS_TURBINE_MV","status":"source-derived","enumLine":643,"registrationLine":9113,"class":"gregtech/common/tileentities/generators/MTEGasTurbine.java","internalName":"basicgenerator.gasturbine.tier.02","name":"Advanced Gas Turbine","kind":"generator","tier":2,"voltageOutputWhenEnabled":128,"efficiencyPercent":90,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java","recipeMaps":[74],"labels":["Продвинутая газовая турбина","Advanced Gas Turbine"]}
+{"id":1117,"enum":"GAS_TURBINE_HV","status":"source-derived","enumLine":644,"registrationLine":9116,"class":"gregtech/common/tileentities/generators/MTEGasTurbine.java","internalName":"basicgenerator.gasturbine.tier.03","name":"Turbo Gas Turbine","kind":"generator","tier":3,"voltageOutputWhenEnabled":512,"efficiencyPercent":85,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java","recipeMaps":[74],"labels":["Турбогазовая турбина","Turbo Gas Turbine"]}
+{"id":1118,"enum":"GAS_TURBINE_EV","status":"source-derived","enumLine":645,"registrationLine":9119,"class":"gregtech/common/tileentities/generators/MTEGasTurbine.java","internalName":"basicgenerator.gasturbine.tier.04","name":"Turbo Gas Turbine II","kind":"generator","tier":4,"voltageOutputWhenEnabled":2048,"efficiencyPercent":60,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java","recipeMaps":[74],"labels":["Турбогазовая турбина II","Turbo Gas Turbine II"]}
+{"id":1119,"enum":"GAS_TURBINE_IV","status":"source-derived","enumLine":646,"registrationLine":9122,"class":"gregtech/common/tileentities/generators/MTEGasTurbine.java","internalName":"basicgenerator.gasturbine.tier.05","name":"Turbo Gas Turbine III","kind":"generator","tier":5,"voltageOutputWhenEnabled":8192,"efficiencyPercent":50,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java","recipeMaps":[74],"labels":["Турбогазовая турбина III","Turbo Gas Turbine III"]}
+{"id":1120,"enum":"STEAM_TURBINE_LV","status":"source-derived","enumLine":647,"registrationLine":9128,"class":"gregtech/common/tileentities/generators/MTESteamTurbine.java","internalName":"basicgenerator.steamturbine.tier.01","name":"Basic Steam Turbine","kind":"generator","tier":1,"voltageOutputWhenEnabled":32,"steamTankMB":24000,"steamMBPerOperation":7,"steamFuelValueEUPerOperation":3,"steamEfficiencyTooltipPercent":85,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java"}
+{"id":1121,"enum":"STEAM_TURBINE_MV","status":"source-derived","enumLine":648,"registrationLine":9131,"class":"gregtech/common/tileentities/generators/MTESteamTurbine.java","internalName":"basicgenerator.steamturbine.tier.02","name":"Advanced Steam Turbine","kind":"generator","tier":2,"voltageOutputWhenEnabled":128,"steamTankMB":48000,"steamMBPerOperation":8,"steamFuelValueEUPerOperation":3,"steamEfficiencyTooltipPercent":75,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java"}
+{"id":1122,"enum":"STEAM_TURBINE_HV","status":"source-derived","enumLine":649,"registrationLine":9134,"class":"gregtech/common/tileentities/generators/MTESteamTurbine.java","internalName":"basicgenerator.steamturbine.tier.03","name":"Turbo Steam Turbine","kind":"generator","tier":3,"voltageOutputWhenEnabled":512,"steamTankMB":72000,"steamMBPerOperation":9,"steamFuelValueEUPerOperation":3,"steamEfficiencyTooltipPercent":66,"generatorBase":"gregtech/api/metatileentity/implementations/MTEBasicGenerator.java"}
+{"id":1123,"enum":"MAGIC_ENERGY_CONVERTER_LV","status":"registration-source","enumLine":650,"registrationLine":9178,"class":"gregtech/common/tileentities/generators/MTEMagicEnergyConverter.java","internalName":"basicgenerator.magicenergyconverter.tier.01","name":"Novice Magic Energy Converter","recipeMaps":[92],"labels":["Преобразователь магической энергии для новичков","Novice Magic Energy Converter"]}
+{"id":1124,"enum":"MAGIC_ENERGY_CONVERTER_MV","status":"registration-source","enumLine":651,"registrationLine":9184,"class":"gregtech/common/tileentities/generators/MTEMagicEnergyConverter.java","internalName":"basicgenerator.magicenergyconverter.tier.02","name":"Adept Magic Energy Converter","recipeMaps":[92],"labels":["Преобразователь магической энергии для адептов","Adept Magic Energy Converter"]}
+{"id":1125,"enum":"MAGIC_ENERGY_CONVERTER_HV","status":"registration-source","enumLine":652,"registrationLine":9190,"class":"gregtech/common/tileentities/generators/MTEMagicEnergyConverter.java","internalName":"basicgenerator.magicenergyconverter.tier.03","name":"Master Magic Energy Converter","recipeMaps":[92],"labels":["Преобразователь магической энергии для мастеров","Master Magic Energy Converter"]}
+{"id":1126,"enum":"DISTILLATION_TOWER_CONTROLLER","status":"source-derived","enumLine":653,"registrationLine":447,"class":"gregtech/common/tileentities/machines/multi/MTEDistillationTower.java","internalName":"multimachine.distillationtower","name":"Distillation Tower","tooltipLine":146,"recipeMaps":[43],"labels":["Ректификационная колонна","Distillation Tower"],"kind":"multiblock","tooltipVariableDimensionsArgs":[3,3,3,12,3,3],"notes":"Raw beginVariableStructureBlock arguments; refer to tooltip and builder for orientation and variable height."}
+{"id":1127,"enum":"MAGIC_ENERGY_ABSORBER_LV","status":"registration-source","enumLine":654,"registrationLine":9199,"class":"gregtech/common/tileentities/generators/MTEMagicalEnergyAbsorber.java","internalName":"basicgenerator.magicenergyabsorber.tier.01","name":"Novice Magic Energy Absorber"}
+{"id":1128,"enum":"MAGIC_ENERGY_ABSORBER_MV","status":"registration-source","enumLine":655,"registrationLine":9205,"class":"gregtech/common/tileentities/generators/MTEMagicalEnergyAbsorber.java","internalName":"basicgenerator.magicenergyabsorber.tier.02","name":"Adept Magic Energy Absorber"}
+{"id":1129,"enum":"MAGIC_ENERGY_ABSORBER_HV","status":"registration-source","enumLine":656,"registrationLine":9211,"class":"gregtech/common/tileentities/generators/MTEMagicalEnergyAbsorber.java","internalName":"basicgenerator.magicenergyabsorber.tier.03","name":"Master Magic Energy Absorber"}
+{"id":1130,"enum":"MAGIC_ENERGY_ABSORBER_EV","status":"registration-source","enumLine":657,"registrationLine":9217,"class":"gregtech/common/tileentities/generators/MTEMagicalEnergyAbsorber.java","internalName":"basicgenerator.magicenergyabsorber.tier.04","name":"Grandmaster Magic Energy Absorber"}
+{"id":1131,"enum":"LARGE_STEAM_TURBINE_CONTROLLER","status":"registration-source","enumLine":658,"registrationLine":458,"class":"gregtech/common/tileentities/machines/multi/MTELargeTurbineSteamLegacy.java","internalName":"multimachine.largeturbine","name":"Large Steam Turbine"}
+{"id":1132,"enum":"INTEGRATED_ORE_FACTORY_CONTROLLER","status":"registration-source","enumLine":659,"registrationLine":452,"class":"gregtech/common/tileentities/machines/multi/MTEIntegratedOreFactoryLegacy.java","internalName":"multimachine.oreprocessor","name":"Integrated Ore Factory"}
+null
+null
+{"id":1135,"enum":"MONSTER_REPELLATOR_LuV","status":"registration-source","enumLine":660,"registrationLine":1923,"class":"gregtech/common/tileentities/machines/basic/MTEMonsterRepellent.java","internalName":"basicmachine.mobrep.tier.06","name":"Elite Monster Repellator"}
+{"id":1136,"enum":"MONSTER_REPELLATOR_ZPM","status":"registration-source","enumLine":661,"registrationLine":1929,"class":"gregtech/common/tileentities/machines/basic/MTEMonsterRepellent.java","internalName":"basicmachine.mobrep.tier.07","name":"Elite Monster Repellator II"}
+{"id":1137,"enum":"MONSTER_REPELLATOR_UV","status":"registration-source","enumLine":662,"registrationLine":1935,"class":"gregtech/common/tileentities/machines/basic/MTEMonsterRepellent.java","internalName":"basicmachine.mobrep.tier.08","name":"Ultimate Monster Banisher"}
+null
+null
+{"id":1140,"enum":"PUMP_LV","status":"registration-source","enumLine":663,"registrationLine":1881,"class":"gregtech/common/tileentities/machines/basic/MTEPump.java","internalName":"basicmachine.pump.tier.01","name":"Basic Pump"}
+{"id":1141,"enum":"PUMP_MV","status":"registration-source","enumLine":664,"registrationLine":1882,"class":"gregtech/common/tileentities/machines/basic/MTEPump.java","internalName":"basicmachine.pump.tier.02","name":"Good Pump"}
+{"id":1142,"enum":"PUMP_HV","status":"registration-source","enumLine":665,"registrationLine":1883,"class":"gregtech/common/tileentities/machines/basic/MTEPump.java","internalName":"basicmachine.pump.tier.03","name":"Advanced Pump"}
+null
+null
+{"id":1145,"enum":"TELEPORTER","status":"registration-source","enumLine":666,"registrationLine":1888,"class":"gregtech/common/tileentities/machines/basic/MTETeleporter.java","internalName":"basicmachine.teleporter","name":"Teleporter"}
+{"id":1146,"enum":"MONSTER_REPELLATOR_LV","status":"registration-source","enumLine":667,"registrationLine":1893,"class":"gregtech/common/tileentities/machines/basic/MTEMonsterRepellent.java","internalName":"basicmachine.mobrep.tier.01","name":"Basic Monster Repellator"}
+{"id":1147,"enum":"MONSTER_REPELLATOR_MV","status":"registration-source","enumLine":668,"registrationLine":1899,"class":"gregtech/common/tileentities/machines/basic/MTEMonsterRepellent.java","internalName":"basicmachine.mobrep.tier.02","name":"Advanced Monster Repellator"}
+{"id":1148,"enum":"MONSTER_REPELLATOR_HV","status":"registration-source","enumLine":669,"registrationLine":1905,"class":"gregtech/common/tileentities/machines/basic/MTEMonsterRepellent.java","internalName":"basicmachine.mobrep.tier.03","name":"Advanced Monster Repellator II"}
+{"id":1149,"enum":"MONSTER_REPELLATOR_EV","status":"registration-source","enumLine":670,"registrationLine":1911,"class":"gregtech/common/tileentities/machines/basic/MTEMonsterRepellent.java","internalName":"basicmachine.mobrep.tier.04","name":"Advanced Monster Repellator III"}
+{"id":1150,"enum":"MONSTER_REPELLATOR_IV","status":"registration-source","enumLine":671,"registrationLine":1917,"class":"gregtech/common/tileentities/machines/basic/MTEMonsterRepellent.java","internalName":"basicmachine.mobrep.tier.05","name":"Advanced Monster Repellator IV"}
+{"id":1151,"enum":"LARGE_GAS_TURBINE_CONTROLLER","status":"registration-source","enumLine":672,"registrationLine":463,"class":"gregtech/common/tileentities/machines/multi/MTELargeTurbineGasLegacy.java","internalName":"multimachine.largegasturbine","name":"Large Gas Turbine","recipeMaps":[74],"labels":["Большая газовая турбина","Large Gas Turbine"]}
+{"id":1152,"enum":"LARGE_HP_STEAM_TURBINE_CONTROLLER","status":"registration-source","enumLine":673,"registrationLine":468,"class":"gregtech/common/tileentities/machines/multi/MTELargeTurbineHPSteamLegacy.java","internalName":"multimachine.largehpturbine","name":"Large HP Steam Turbine"}
+{"id":1153,"enum":"LARGE_PLASMA_TURBINE_CONTROLLER","status":"registration-source","enumLine":674,"registrationLine":479,"class":"gregtech/common/tileentities/machines/multi/MTELargeTurbinePlasmaLegacy.java","internalName":"multimachine.largeplasmaturbine","name":"Large Plasma Turbine","recipeMaps":[123],"labels":["Большая плазменная турбина","Large Plasma Turbine"]}
+{"id":1154,"enum":"LARGE_HEAT_EXCHANGER_CONTROLLER","status":"registration-source","enumLine":675,"registrationLine":484,"class":"gregtech/common/tileentities/machines/multi/MTEHeatExchanger.java","internalName":"multimachine.heatexchanger","name":"Large Heat Exchanger"}
+{"id":1155,"enum":"CHARCOAL_PILE_IGNITER_CONTROLLER","status":"registration-source","enumLine":676,"registrationLine":489,"class":"gregtech/common/tileentities/machines/multi/MTECharcoalPit.java","internalName":"multimachine.charcoalpile","name":"Charcoal Pile Igniter"}
+null
+{"id":1157,"enum":"MULTIBLOCK_PUMP_MKI_CONTROLLER","status":"registration-source","enumLine":677,"registrationLine":496,"class":"gregtech/common/tileentities/machines/multi/MTEOilDrill1.java","internalName":"multimachine.oildrill1","name":"Fluid Drilling Rig"}
+{"id":1158,"enum":"ORE_DRILL_MKI_CONTROLLER","status":"registration-source","enumLine":678,"registrationLine":524,"class":"gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant1.java","internalName":"multimachine.oredrill1","name":"Ore Drilling Plant"}
+{"id":1159,"enum":"PYROLYSE_OVEN_CONTROLLER","status":"registration-source","enumLine":679,"registrationLine":537,"class":"gregtech/common/tileentities/machines/multi/MTEPyrolyseOvenLegacy.java","internalName":"multimachine.pyro","name":"Pyrolyse Oven","recipeMaps":[136],"labels":["Пиролизная печь","Pyrolyse Oven"]}
+{"id":1160,"enum":"OIL_CRACKER_CONTROLLER","status":"source-derived","enumLine":680,"registrationLine":540,"class":"gregtech/common/tileentities/machines/multi/MTEOilCracker.java","internalName":"multimachine.cracker","name":"Oil Cracking Unit","kind":"multiblock","tooltipDimensionsXYZ":[5,3,3],"tooltipStructureLine":148,"tooltipLine":134,"recipeMaps":[38],"labels":["Установка крекинга нефти","Oil Cracking Unit"]}
+{"id":1161,"enum":"MICROWAVE_ENERGY_TRANSMITTER_HV","status":"registration-source","enumLine":681,"registrationLine":2043,"class":"gregtech/common/tileentities/machines/basic/MTEMicrowaveEnergyTransmitter.java","internalName":"basicmachine.microtransmitter.03","name":"HV Microwave Energy Transmitter"}
+{"id":1162,"enum":"MICROWAVE_ENERGY_TRANSMITTER_EV","status":"registration-source","enumLine":682,"registrationLine":2049,"class":"gregtech/common/tileentities/machines/basic/MTEMicrowaveEnergyTransmitter.java","internalName":"basicmachine.microtransmitter.04","name":"EV Microwave Energy Transmitter"}
+{"id":1163,"enum":"MICROWAVE_ENERGY_TRANSMITTER_IV","status":"registration-source","enumLine":683,"registrationLine":2055,"class":"gregtech/common/tileentities/machines/basic/MTEMicrowaveEnergyTransmitter.java","internalName":"basicmachine.microtransmitter.05","name":"IV Microwave Energy Transmitter"}
+{"id":1164,"enum":"MICROWAVE_ENERGY_TRANSMITTER_LuV","status":"registration-source","enumLine":684,"registrationLine":2061,"class":"gregtech/common/tileentities/machines/basic/MTEMicrowaveEnergyTransmitter.java","internalName":"basicmachine.microtransmitter.06","name":"LuV Microwave Energy Transmitter"}
+{"id":1165,"enum":"MICROWAVE_ENERGY_TRANSMITTER_ZPM","status":"registration-source","enumLine":685,"registrationLine":2067,"class":"gregtech/common/tileentities/machines/basic/MTEMicrowaveEnergyTransmitter.java","internalName":"basicmachine.microtransmitter.07","name":"ZPM Microwave Energy Transmitter"}
+{"id":1166,"enum":"MICROWAVE_ENERGY_TRANSMITTER_UV","status":"registration-source","enumLine":686,"registrationLine":2073,"class":"gregtech/common/tileentities/machines/basic/MTEMicrowaveEnergyTransmitter.java","internalName":"basicmachine.microtransmitter.08","name":"UV Microwave Energy Transmitter"}
+null
+null
+{"id":1169,"enum":"LCR_CONTROLLER","status":"registration-source","enumLine":687,"registrationLine":564,"class":"gregtech/common/tileentities/machines/multi/MTELargeChemicalReactor.java","internalName":"multimachine.chemicalreactor","name":"Large Chemical Reactor","recipeMaps":[85],"labels":["Большой химический реактор","Large Chemical Reactor"]}
+{"id":1170,"enum":"ASSEMBLING_LINE_CONTROLLER","status":"registration-source","enumLine":688,"registrationLine":547,"class":"gregtech/common/tileentities/machines/multi/MTEAssemblyLine.java","internalName":"multimachine.assemblyline","name":"Assembly Line","recipeMaps":[56],"labels":["Сборочная линия","Assembly Line"]}
+{"id":1171,"enum":"COMBUSTION_ENGINE_CONTROLLER","status":"registration-source","enumLine":689,"registrationLine":550,"class":"gregtech/common/tileentities/machines/multi/MTEDieselEngineLegacy.java","internalName":"multimachine.dieselengine","name":"Large Combustion Engine","recipeMaps":[42],"labels":["Большой двигатель сгорания","Large Combustion Engine"]}
+{"id":1172,"enum":"CLEANROOM_CONTROLLER","status":"registration-source","enumLine":690,"registrationLine":560,"class":"gregtech/common/tileentities/machines/multi/MTECleanroom.java","internalName":"multimachine.cleanroom","name":"Cleanroom Controller"}
+{"id":1173,"enum":"ADVANCED_SEISMIC_PROSPECTOR_EV","status":"registration-source","enumLine":691,"registrationLine":2032,"class":"gregtech/common/tileentities/machines/basic/MTEAdvSeismicProspector.java","internalName":"basicmachine.seismicprospector.04","name":"Advanced Seismic Prospector EV"}
+{"id":1174,"enum":"LIGHTNING_ROD_HV","status":"registration-source","enumLine":692,"registrationLine":9044,"class":"gregtech/common/tileentities/generators/MTELightningRod.java","internalName":"basicgenerator.lightningrod.03","name":"Lightning Rod"}
+{"id":1175,"enum":"LIGHTNING_ROD_EV","status":"registration-source","enumLine":693,"registrationLine":9047,"class":"gregtech/common/tileentities/generators/MTELightningRod.java","internalName":"basicgenerator.lightningrod.04","name":"Lightning Rod II"}
+{"id":1176,"enum":"LIGHTNING_ROD_IV","status":"registration-source","enumLine":694,"registrationLine":9050,"class":"gregtech/common/tileentities/generators/MTELightningRod.java","internalName":"basicgenerator.lightningrod.05","name":"Lightning Rod III"}
+{"id":1177,"enum":"ORE_DRILL_MKII_CONTROLLER","status":"registration-source","enumLine":695,"registrationLine":527,"class":"gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant2.java","internalName":"multimachine.oredrill2","name":"Ore Drilling Plant II"}
+{"id":1178,"enum":"ORE_DRILL_MKIII_CONTROLLER","status":"registration-source","enumLine":696,"registrationLine":530,"class":"gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant3.java","internalName":"multimachine.oredrill3","name":"Ore Drilling Plant III"}
+{"id":1179,"enum":"ORE_DRILL_MKIV_CONTROLLER","status":"registration-source","enumLine":697,"registrationLine":533,"class":"gregtech/common/tileentities/machines/multi/MTEOreDrillingPlant4.java","internalName":"multimachine.oredrill4","name":"Ore Drilling Plant IV"}
+{"id":1180,"enum":"CIRCUIT_ASSEMBLER_LV","status":"source-derived","enumLine":698,"kind":"basic-machine","name":"Basic Circuit Assembler","internalName":"basicmachine.circuitassembler.tier.01","registrationLine":8716,"class":"gregtech/api/metatileentity/implementations/MTEBasicMachineWithRecipe.java","tier":1,"voltageIn":32,"energyBufferEU":2048,"itemInputSlots":6,"itemOutputSlots":1,"fluidInput":true,"fluidOutput":false,"fluidTankCapacityMB":16000,"inputAmpRule":"floor(2*currentEUt/voltageIn)+1 (Java integer division)","recipeMap":"circuitAssemblerRecipes","baseMachineAmperageOverride":null,"machineEUtMultiplierOverride":null,"deprecated":false,"recipeMaps":[34],"labels":["Базовый сборщик электросхем","Basic Circuit Assembler"]}
+{"id":1181,"enum":"CIRCUIT_ASSEMBLER_MV","status":"source-derived","enumLine":699,"kind":"basic-machine","name":"Advanced Circuit Assembler","internalName":"basicmachine.circuitassembler.tier.02","registrationLine":8729,"class":"gregtech/api/metatileentity/implementations/MTEBasicMachineWithRecipe.java","tier":2,"voltageIn":128,"energyBufferEU":8192,"itemInputSlots":6,"itemOutputSlots":1,"fluidInput":true,"fluidOutput":false,"fluidTankCapacityMB":32000,"inputAmpRule":"floor(2*currentEUt/voltageIn)+1 (Java integer division)","recipeMap":"circuitAssemblerRecipes","baseMachineAmperageOverride":null,"machineEUtMultiplierOverride":null,"deprecated":false,"recipeMaps":[34],"labels":["Продвинутый сборщик электросхем","Advanced Circuit Assembler"]}
+{"id":1182,"enum":"CIRCUIT_ASSEMBLER_HV","status":"source-derived","enumLine":700,"kind":"basic-machine","name":"Advanced Circuit Assembler II","internalName":"basicmachine.circuitassembler.tier.03","registrationLine":8742,"class":"gregtech/api/metatileentity/implementations/MTEBasicMachineWithRecipe.java","tier":3,"voltageIn":512,"energyBufferEU":32768,"itemInputSlots":6,"itemOutputSlots":1,"fluidInput":true,"fluidOutput":false,"fluidTankCapacityMB":64000,"inputAmpRule":"floor(2*currentEUt/voltageIn)+1 (Java integer division)","recipeMap":"circuitAssemblerRecipes","baseMachineAmperageOverride":null,"machineEUtMultiplierOverride":null,"deprecated":false,"recipeMaps":[34],"labels":["Продвинутый сборщик электросхем II","Advanced Circuit Assembler II"]}
+{"id":1183,"enum":"CIRCUIT_ASSEMBLER_EV","status":"source-derived","enumLine":701,"kind":"basic-machine","name":"Advanced Circuit Assembler III","internalName":"basicmachine.circuitassembler.tier.04","registrationLine":8755,"class":"gregtech/api/metatileentity/implementations/MTEBasicMachineWithRecipe.java","tier":4,"voltageIn":2048,"energyBufferEU":131072,"itemInputSlots":6,"itemOutputSlots":1,"fluidInput":true,"fluidOutput":false,"fluidTankCapacityMB":128000,"inputAmpRule":"floor(2*currentEUt/voltageIn)+1 (Java integer division)","recipeMap":"circuitAssemblerRecipes","baseMachineAmperageOverride":null,"machineEUtMultiplierOverride":null,"deprecated":false,"recipeMaps":[34],"labels":["Продвинутый сборщик электросхем III","Advanced Circuit Assembler III"]}
+{"id":1184,"enum":"CIRCUIT_ASSEMBLER_IV","status":"source-derived","enumLine":702,"kind":"basic-machine","name":"Advanced Circuit Assembler IV","internalName":"basicmachine.circuitassembler.tier.05","registrationLine":8768,"class":"gregtech/api/metatileentity/implementations/MTEBasicMachineWithRecipe.java","tier":5,"voltageIn":8192,"energyBufferEU":524288,"itemInputSlots":6,"itemOutputSlots":1,"fluidInput":true,"fluidOutput":false,"fluidTankCapacityMB":256000,"inputAmpRule":"floor(2*currentEUt/voltageIn)+1 (Java integer division)","recipeMap":"circuitAssemblerRecipes","baseMachineAmperageOverride":null,"machineEUtMultiplierOverride":null,"deprecated":false,"recipeMaps":[34],"labels":["Продвинутый сборщик электросхем IV","Advanced Circuit Assembler IV"]}
+{"id":1185,"enum":"CIRCUIT_ASSEMBLER_LuV","status":"source-derived","enumLine":703,"kind":"basic-machine","name":"Elite Circuit Assembler","internalName":"basicmachine.circuitassembler.tier.06","registrationLine":8781,"class":"gregtech/api/metatileentity/implementations/MTEBasicMachineWithRecipe.java","tier":6,"voltageIn":32768,"energyBufferEU":2097152,"itemInputSlots":6,"itemOutputSlots":1,"fluidInput":true,"fluidOutput":false,"fluidTankCapacityMB":256000,"inputAmpRule":"floor(2*currentEUt/voltageIn)+1 (Java integer division)","recipeMap":"circuitAssemblerRecipes","baseMachineAmperageOverride":null,"machineEUtMultiplierOverride":null,"deprecated":false,"recipeMaps":[34],"labels":["Продвинутый сборщик электросхем V","Elite Circuit Assembler"]}
+{"id":1186,"enum":"CIRCUIT_ASSEMBLER_ZPM","status":"source-derived","enumLine":704,"kind":"basic-machine","name":"Elite Circuit Assembler II","internalName":"basicmachine.circuitassembler.tier.07","registrationLine":8794,"class":"gregtech/api/metatileentity/implementations/MTEBasicMachineWithRecipe.java","tier":7,"voltageIn":131072,"energyBufferEU":8388608,"itemInputSlots":6,"itemOutputSlots":1,"fluidInput":true,"fluidOutput":false,"fluidTankCapacityMB":256000,"inputAmpRule":"floor(2*currentEUt/voltageIn)+1 (Java integer division)","recipeMap":"circuitAssemblerRecipes","baseMachineAmperageOverride":null,"machineEUtMultiplierOverride":null,"deprecated":false,"recipeMaps":[34],"labels":["Продвинутый сборщик электросхем VI","Elite Circuit Assembler II"]}
+{"id":1187,"enum":"CIRCUIT_ASSEMBLER_UV","status":"source-derived","enumLine":705,"kind":"basic-machine","name":"Ultimate Circuit Architect","internalName":"basicmachine.circuitassembler.tier.08","registrationLine":8807,"class":"gregtech/api/metatileentity/implementations/MTEBasicMachineWithRecipe.java","tier":8,"voltageIn":524288,"energyBufferEU":33554432,"itemInputSlots":6,"itemOutputSlots":1,"fluidInput":true,"fluidOutput":false,"fluidTankCapacityMB":256000,"inputAmpRule":"floor(2*currentEUt/voltageIn)+1 (Java integer division)","recipeMap":"circuitAssemblerRecipes","baseMachineAmperageOverride":null,"machineEUtMultiplierOverride":null,"deprecated":false,"recipeMaps":[34],"labels":["Продвинутый сборщик электросхем VII","Ultimate Circuit Architect"]}
+{"id":1188,"enum":"NAQUADAH_REACTOR_ZPM","status":"registration-source","enumLine":706,"registrationLine":9161,"class":"gregtech/common/tileentities/generators/MTENaquadahReactor.java","recipeMaps":[76],"internalName":"basicgenerator.naquadah.tier.07","labels":["Наквадаховый реактор Mk-IV","Naquadah Reactor Mk-IV"]}
+{"id":1189,"enum":"NAQUADAH_REACTOR_UV","status":"registration-source","enumLine":707,"registrationLine":9168,"class":"gregtech/common/tileentities/generators/MTENaquadahReactor.java","recipeMaps":[52],"internalName":"basicgenerator.naquadah.tier.08","labels":["Наквадаховый реактор Mk-V","Naquadah Reactor Mk-V"]}
+{"id":1190,"enum":"NAQUADAH_REACTOR_EV","status":"registration-source","enumLine":708,"registrationLine":9140,"class":"gregtech/common/tileentities/generators/MTENaquadahReactor.java","recipeMaps":[149],"internalName":"basicgenerator.naquadah.tier.04","labels":["Наквадаховый реактор Mk-I","Naquadah Reactor Mk-I"]}
+{"id":1191,"enum":"NAQUADAH_REACTOR_IV","status":"registration-source","enumLine":709,"registrationLine":9147,"class":"gregtech/common/tileentities/generators/MTENaquadahReactor.java","recipeMaps":[86],"internalName":"basicgenerator.naquadah.tier.05","labels":["Наквадаховый реактор Mk-II","Naquadah Reactor Mk-II"]}
+{"id":1192,"enum":"NAQUADAH_REACTOR_LuV","status":"registration-source","enumLine":710,"registrationLine":9154,"class":"gregtech/common/tileentities/generators/MTENaquadahReactor.java","recipeMaps":[66],"internalName":"basicgenerator.naquadah.tier.06","labels":["Наквадаховый реактор Mk-III","Naquadah Reactor Mk-III"]}
+{"id":1193,"enum":"FUSION_CONTROLLER_MKI","status":"registration-source","enumLine":711,"registrationLine":433,"class":"gregtech/common/tileentities/machines/multi/MTEFusionComputer1.java","internalName":"fusioncomputer.tier.06","name":"Fusion Control Computer Mark I","recipeMaps":[73],"labels":["Компьютер термоядерного реактора Mk-I","Fusion Control Computer Mk-I"]}
+{"id":1194,"enum":"FUSION_CONTROLLER_MKII","status":"registration-source","enumLine":712,"registrationLine":436,"class":"gregtech/common/tileentities/machines/multi/MTEFusionComputer2.java","internalName":"fusioncomputer.tier.07","name":"Fusion Control Computer Mark II","recipeMaps":[73],"labels":["Компьютер термоядерного реактора Mk-II","Fusion Control Computer Mk-II"]}
+{"id":1195,"enum":"FUSION_CONTROLLER_MKIII","status":"registration-source","enumLine":713,"registrationLine":441,"class":"gregtech/common/tileentities/machines/multi/MTEFusionComputer3.java","internalName":"fusioncomputer.tier.08","name":"Fusion Control Computer Mark III","recipeMaps":[73],"labels":["Компьютер термоядерного реактора Mk-III","Fusion Control Computer Mk-III"]}
+{"id":1196,"enum":"PLASMA_GENERATOR_EV","status":"registration-source","enumLine":714,"registrationLine":9226,"class":"gregtech/common/tileentities/generators/MTEPlasmaGenerator.java","internalName":"basicgenerator.plasmagenerator.tier.05","name":"Plasma Generator Mark I","recipeMaps":[123],"labels":["Плазма генератор Mk-I","Plasma Generator Mk-I"]}
+{"id":1197,"enum":"PLASMA_GENERATOR_IV","status":"registration-source","enumLine":715,"registrationLine":9232,"class":"gregtech/common/tileentities/generators/MTEPlasmaGenerator.java","internalName":"basicgenerator.plasmagenerator.tier.06","name":"Plasma Generator Mark II","recipeMaps":[123],"labels":["Плазма генератор Mk-II","Plasma Generator Mk-II"]}
+{"id":1198,"enum":"PLASMA_GENERATOR_LuV","status":"registration-source","enumLine":716,"registrationLine":9238,"class":"gregtech/common/tileentities/generators/MTEPlasmaGenerator.java","internalName":"basicgenerator.plasmagenerator.tier.07","name":"Plasma Generator Mark III","recipeMaps":[123],"labels":["Плазма генератор Mk-III","Plasma Generator Mk-III"]}
+null
+{"id":1200,"status":"source-derived","kind":"wire","material":"Cobalt","size":1,"voltage":32,"tierName":"LV","amperage":2,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1201,"status":"source-derived","kind":"wire","material":"Cobalt","size":2,"voltage":32,"tierName":"LV","amperage":4,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1202,"status":"source-derived","kind":"wire","material":"Cobalt","size":4,"voltage":32,"tierName":"LV","amperage":8,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1203,"status":"source-derived","kind":"wire","material":"Cobalt","size":8,"voltage":32,"tierName":"LV","amperage":16,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1204,"status":"source-derived","kind":"wire","material":"Cobalt","size":12,"voltage":32,"tierName":"LV","amperage":24,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1205,"status":"source-derived","kind":"wire","material":"Cobalt","size":16,"voltage":32,"tierName":"LV","amperage":32,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1206,"status":"source-derived","kind":"cable","material":"Cobalt","size":1,"voltage":32,"tierName":"LV","amperage":2,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1207,"status":"source-derived","kind":"cable","material":"Cobalt","size":2,"voltage":32,"tierName":"LV","amperage":4,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1208,"status":"source-derived","kind":"cable","material":"Cobalt","size":4,"voltage":32,"tierName":"LV","amperage":8,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1209,"status":"source-derived","kind":"cable","material":"Cobalt","size":8,"voltage":32,"tierName":"LV","amperage":16,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1210,"status":"source-derived","kind":"cable","material":"Cobalt","size":12,"voltage":32,"tierName":"LV","amperage":24,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1211,"status":"source-derived","kind":"cable","material":"Cobalt","size":16,"voltage":32,"tierName":"LV","amperage":32,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":80,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":1220,"status":"source-derived","kind":"wire","material":"Lead","size":1,"voltage":32,"tierName":"LV","amperage":2,"lossEUPerAmpPerBlock":4,"canShock":true,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1221,"status":"source-derived","kind":"wire","material":"Lead","size":2,"voltage":32,"tierName":"LV","amperage":4,"lossEUPerAmpPerBlock":4,"canShock":true,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1222,"status":"source-derived","kind":"wire","material":"Lead","size":4,"voltage":32,"tierName":"LV","amperage":8,"lossEUPerAmpPerBlock":4,"canShock":true,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1223,"status":"source-derived","kind":"wire","material":"Lead","size":8,"voltage":32,"tierName":"LV","amperage":16,"lossEUPerAmpPerBlock":4,"canShock":true,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1224,"status":"source-derived","kind":"wire","material":"Lead","size":12,"voltage":32,"tierName":"LV","amperage":24,"lossEUPerAmpPerBlock":4,"canShock":true,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1225,"status":"source-derived","kind":"wire","material":"Lead","size":16,"voltage":32,"tierName":"LV","amperage":32,"lossEUPerAmpPerBlock":4,"canShock":true,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1226,"status":"source-derived","kind":"cable","material":"Lead","size":1,"voltage":32,"tierName":"LV","amperage":2,"lossEUPerAmpPerBlock":2,"canShock":false,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1227,"status":"source-derived","kind":"cable","material":"Lead","size":2,"voltage":32,"tierName":"LV","amperage":4,"lossEUPerAmpPerBlock":2,"canShock":false,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1228,"status":"source-derived","kind":"cable","material":"Lead","size":4,"voltage":32,"tierName":"LV","amperage":8,"lossEUPerAmpPerBlock":2,"canShock":false,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1229,"status":"source-derived","kind":"cable","material":"Lead","size":8,"voltage":32,"tierName":"LV","amperage":16,"lossEUPerAmpPerBlock":2,"canShock":false,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1230,"status":"source-derived","kind":"cable","material":"Lead","size":12,"voltage":32,"tierName":"LV","amperage":24,"lossEUPerAmpPerBlock":2,"canShock":false,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1231,"status":"source-derived","kind":"cable","material":"Lead","size":16,"voltage":32,"tierName":"LV","amperage":32,"lossEUPerAmpPerBlock":2,"canShock":false,"pipeRegistrationLine":88,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":1240,"status":"source-derived","kind":"wire","material":"Tin","size":1,"voltage":32,"tierName":"LV","amperage":1,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1241,"status":"source-derived","kind":"wire","material":"Tin","size":2,"voltage":32,"tierName":"LV","amperage":2,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1242,"status":"source-derived","kind":"wire","material":"Tin","size":4,"voltage":32,"tierName":"LV","amperage":4,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1243,"status":"source-derived","kind":"wire","material":"Tin","size":8,"voltage":32,"tierName":"LV","amperage":8,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1244,"status":"source-derived","kind":"wire","material":"Tin","size":12,"voltage":32,"tierName":"LV","amperage":12,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1245,"status":"source-derived","kind":"wire","material":"Tin","size":16,"voltage":32,"tierName":"LV","amperage":16,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1246,"status":"source-derived","kind":"cable","material":"Tin","size":1,"voltage":32,"tierName":"LV","amperage":1,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1247,"status":"source-derived","kind":"cable","material":"Tin","size":2,"voltage":32,"tierName":"LV","amperage":2,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1248,"status":"source-derived","kind":"cable","material":"Tin","size":4,"voltage":32,"tierName":"LV","amperage":4,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1249,"status":"source-derived","kind":"cable","material":"Tin","size":8,"voltage":32,"tierName":"LV","amperage":8,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1250,"status":"source-derived","kind":"cable","material":"Tin","size":12,"voltage":32,"tierName":"LV","amperage":12,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1251,"status":"source-derived","kind":"cable","material":"Tin","size":16,"voltage":32,"tierName":"LV","amperage":16,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":96,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":1260,"status":"source-derived","kind":"wire","material":"Zinc","size":1,"voltage":32,"tierName":"LV","amperage":1,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1261,"status":"source-derived","kind":"wire","material":"Zinc","size":2,"voltage":32,"tierName":"LV","amperage":2,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1262,"status":"source-derived","kind":"wire","material":"Zinc","size":4,"voltage":32,"tierName":"LV","amperage":4,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1263,"status":"source-derived","kind":"wire","material":"Zinc","size":8,"voltage":32,"tierName":"LV","amperage":8,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1264,"status":"source-derived","kind":"wire","material":"Zinc","size":12,"voltage":32,"tierName":"LV","amperage":12,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1265,"status":"source-derived","kind":"wire","material":"Zinc","size":16,"voltage":32,"tierName":"LV","amperage":16,"lossEUPerAmpPerBlock":2,"canShock":true,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1266,"status":"source-derived","kind":"cable","material":"Zinc","size":1,"voltage":32,"tierName":"LV","amperage":1,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1267,"status":"source-derived","kind":"cable","material":"Zinc","size":2,"voltage":32,"tierName":"LV","amperage":2,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1268,"status":"source-derived","kind":"cable","material":"Zinc","size":4,"voltage":32,"tierName":"LV","amperage":4,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1269,"status":"source-derived","kind":"cable","material":"Zinc","size":8,"voltage":32,"tierName":"LV","amperage":8,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1270,"status":"source-derived","kind":"cable","material":"Zinc","size":12,"voltage":32,"tierName":"LV","amperage":12,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":1271,"status":"source-derived","kind":"cable","material":"Zinc","size":16,"voltage":32,"tierName":"LV","amperage":16,"lossEUPerAmpPerBlock":1,"canShock":false,"pipeRegistrationLine":104,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+null
+null
+null
+null
+null
+null
+null
+null

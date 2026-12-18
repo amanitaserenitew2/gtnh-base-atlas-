@@ -1,0 +1,256 @@
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":2600,"status":"source-derived","kind":"wire","material":"Ichorium","size":1,"voltage":2097152,"tierName":"UHV","amperage":12,"lossEUPerAmpPerBlock":8,"canShock":false,"pipeRegistrationLine":552,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2601,"status":"source-derived","kind":"wire","material":"Ichorium","size":2,"voltage":2097152,"tierName":"UHV","amperage":24,"lossEUPerAmpPerBlock":8,"canShock":false,"pipeRegistrationLine":552,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2602,"status":"source-derived","kind":"wire","material":"Ichorium","size":4,"voltage":2097152,"tierName":"UHV","amperage":48,"lossEUPerAmpPerBlock":8,"canShock":false,"pipeRegistrationLine":552,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2603,"status":"source-derived","kind":"wire","material":"Ichorium","size":8,"voltage":2097152,"tierName":"UHV","amperage":96,"lossEUPerAmpPerBlock":8,"canShock":false,"pipeRegistrationLine":552,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2604,"status":"source-derived","kind":"wire","material":"Ichorium","size":12,"voltage":2097152,"tierName":"UHV","amperage":144,"lossEUPerAmpPerBlock":8,"canShock":false,"pipeRegistrationLine":552,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2605,"status":"source-derived","kind":"wire","material":"Ichorium","size":16,"voltage":2097152,"tierName":"UHV","amperage":192,"lossEUPerAmpPerBlock":8,"canShock":false,"pipeRegistrationLine":552,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2606,"status":"source-derived","kind":"wire","material":"SpaceTime","size":1,"voltage":2147483640,"tierName":"MAX","amperage":1000000,"lossEUPerAmpPerBlock":0,"canShock":false,"pipeRegistrationLine":561,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2607,"status":"source-derived","kind":"wire","material":"SpaceTime","size":2,"voltage":2147483640,"tierName":"MAX","amperage":2000000,"lossEUPerAmpPerBlock":0,"canShock":false,"pipeRegistrationLine":561,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2608,"status":"source-derived","kind":"wire","material":"SpaceTime","size":4,"voltage":2147483640,"tierName":"MAX","amperage":4000000,"lossEUPerAmpPerBlock":0,"canShock":false,"pipeRegistrationLine":561,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2609,"status":"source-derived","kind":"wire","material":"SpaceTime","size":8,"voltage":2147483640,"tierName":"MAX","amperage":8000000,"lossEUPerAmpPerBlock":0,"canShock":false,"pipeRegistrationLine":561,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2610,"status":"source-derived","kind":"wire","material":"SpaceTime","size":12,"voltage":2147483640,"tierName":"MAX","amperage":12000000,"lossEUPerAmpPerBlock":0,"canShock":false,"pipeRegistrationLine":561,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+{"id":2611,"status":"source-derived","kind":"wire","material":"SpaceTime","size":16,"voltage":2147483640,"tierName":"MAX","amperage":16000000,"lossEUPerAmpPerBlock":0,"canShock":false,"pipeRegistrationLine":561,"class":"gregtech/api/metatileentity/implementations/MTECable.java"}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":2700,"enum":"LONG_DISTANCE_PIPELINE_FLUID","status":"registration-source","enumLine":721,"registrationLine":8290,"class":"gregtech/common/tileentities/machines/long_distance/MTELongDistancePipelineFluid.java","internalName":"long.distance.pipeline.fluid","name":"Long Distance Fluid Pipeline"}
+{"id":2701,"enum":"LONG_DISTANCE_PIPELINE_ITEM","status":"registration-source","enumLine":722,"registrationLine":8296,"class":"gregtech/common/tileentities/machines/long_distance/MTELongDistancePipelineItem.java","internalName":"long.distance.pipeline.item","name":"Long Distance Item Pipeline"}
+null
+null
+null
+null
+null
+null
+null
+null
+{"id":2710,"enum":"OUTPUT_BUS_ME","status":"registration-source","enumLine":723,"registrationLine":8305,"class":"gregtech/common/tileentities/machines/outputme/MTEHatchOutputBusME.java","internalName":"hatch.output_bus.me","name":"Output Bus (ME)"}
+{"id":2711,"enum":"INPUT_BUS_ME_ADVANCED","status":"registration-source","enumLine":724,"registrationLine":8311,"class":"gregtech/common/tileentities/machines/MTEHatchInputBusME.java"}
+{"id":2712,"enum":"INPUT_HATCH_ME_ADVANCED","status":"registration-source","enumLine":725,"registrationLine":8320,"class":"gregtech/common/tileentities/machines/MTEHatchInputME.java","internalName":"hatch.output.me","name":"Output Hatch (ME)"}
+{"id":2713,"enum":"OUTPUT_HATCH_ME","status":"registration-source","enumLine":726,"registrationLine":8326,"class":"gregtech/common/tileentities/machines/outputme/MTEHatchOutputME.java","internalName":"hatch.output.me","name":"Output Hatch (ME)"}
+{"id":2714,"enum":"CRAFTING_INPUT_ME","status":"registration-source","enumLine":727,"registrationLine":8329,"class":"gregtech/common/tileentities/machines/MTEHatchCraftingInputME.java","internalName":"hatch.crafting_input.me","name":"Crafting Input Buffer (ME)"}
+{"id":2715,"enum":"CRAFTING_INPUT_ME_BUS","status":"registration-source","enumLine":728,"registrationLine":8335,"class":"gregtech/common/tileentities/machines/MTEHatchCraftingInputME.java","internalName":"hatch.crafting_input.me.item_only","name":"Crafting Input Bus (ME)"}
+{"id":2716,"enum":"CRAFTING_INPUT_SLAVE","status":"registration-source","enumLine":729,"registrationLine":8341,"class":"gregtech/common/tileentities/machines/MTEHatchCraftingInputSlave.java","internalName":"hatch.crafting_input.proxy","name":"Crafting Input Proxy"}
+{"id":2717,"enum":"INPUT_HATCH_ME","status":"registration-source","enumLine":730,"registrationLine":8317,"class":"gregtech/common/tileentities/machines/MTEHatchInputME.java"}
+{"id":2718,"enum":"INPUT_BUS_ME","status":"registration-source","enumLine":731,"registrationLine":8308,"class":"gregtech/common/tileentities/machines/MTEHatchInputBusME.java"}
+{"id":2719,"enum":"INPUT_BUS_PATTERN_PROVIDER_IV","status":"registration-source","enumLine":732,"registrationLine":8346,"class":"gregtech/common/tileentities/machines/MTEHatchPatternProvider.java","internalName":"hatch.pattern_provider.crafting.tier.05"}
+{"id":2720,"enum":"INPUT_BUS_PATTERN_PROVIDER_LuV","status":"registration-source","enumLine":733,"registrationLine":8352,"class":"gregtech/common/tileentities/machines/MTEHatchPatternProvider.java","internalName":"hatch.pattern_provider.crafting.tier.06"}
+{"id":2721,"enum":"INPUT_BUS_PATTERN_PROVIDER_ZPM","status":"registration-source","enumLine":734,"registrationLine":8358,"class":"gregtech/common/tileentities/machines/MTEHatchPatternProvider.java","internalName":"hatch.pattern_provider.crafting.tier.07"}
+{"id":2722,"enum":"INPUT_BUS_PATTERN_PROVIDER_UV","status":"registration-source","enumLine":735,"registrationLine":8364,"class":"gregtech/common/tileentities/machines/MTEHatchPatternProvider.java","internalName":"hatch.pattern_provider.crafting.tier.08"}
+{"id":2723,"enum":"INPUT_BUS_PATTERN_PROVIDER_UHV","status":"registration-source","enumLine":736,"registrationLine":8370,"class":"gregtech/common/tileentities/machines/MTEHatchPatternProvider.java","internalName":"hatch.pattern_provider.crafting.tier.09"}
+null
+null
+null
+null
+null
+{"id":2729,"enum":"SOLAR_PANEL_ULV","status":"registration-source","enumLine":737,"registrationLine":9056,"class":"gregtech/common/tileentities/generators/MTESolarGenerator.java","internalName":"basicgenerator.solarpanel.00","name":"1-volt Solar Panel"}
+{"id":2730,"enum":"LARGE_FLUID_EXTRACTOR","status":"registration-source","enumLine":738,"registrationLine":654,"class":"gregtech/common/tileentities/machines/multi/MTELargeFluidExtractor.java","internalName":"multimachine.fluidextractor","name":"Large Fluid Extractor","recipeMaps":[64],"labels":["Большой жидкостный экстрактор","Large Fluid Extractor"]}
+{"id":2731,"enum":"MATTER_MANIPULATOR_UPLINK","status":"enum-only","enumLine":739}
+{"id":2732,"enum":"HATCH_MATTER_MANIPULATOR_UPLINK_ME","status":"enum-only","enumLine":740}
+{"id":2733,"enum":"SOLAR_PANEL_LV","status":"registration-source","enumLine":741,"registrationLine":9059,"class":"gregtech/common/tileentities/generators/MTESolarGenerator.java","internalName":"basicgenerator.solarpanel.01","name":"Basic Solar Panel"}
+{"id":2734,"enum":"SOLAR_PANEL_MV","status":"registration-source","enumLine":742,"registrationLine":9062,"class":"gregtech/common/tileentities/generators/MTESolarGenerator.java","internalName":"basicgenerator.solarpanel.02","name":"Advanced Solar Panel"}
+{"id":2735,"enum":"SOLAR_PANEL_HV","status":"registration-source","enumLine":743,"registrationLine":9065,"class":"gregtech/common/tileentities/generators/MTESolarGenerator.java","internalName":"basicgenerator.solarpanel.03","name":"Advanced Solar Panel II"}
+{"id":2736,"enum":"SOLAR_PANEL_EV","status":"registration-source","enumLine":744,"registrationLine":9068,"class":"gregtech/common/tileentities/generators/MTESolarGenerator.java","internalName":"basicgenerator.solarpanel.04","name":"Advanced Solar Panel III"}
+{"id":2737,"enum":"SOLAR_PANEL_IV","status":"registration-source","enumLine":745,"registrationLine":9071,"class":"gregtech/common/tileentities/generators/MTESolarGenerator.java","internalName":"basicgenerator.solarpanel.05","name":"Advanced Solar Panel IV"}
+{"id":2738,"enum":"SOLAR_PANEL_LuV","status":"registration-source","enumLine":746,"registrationLine":9074,"class":"gregtech/common/tileentities/generators/MTESolarGenerator.java","internalName":"basicgenerator.solarpanel.06","name":"Elite Solar Panel"}
+{"id":2739,"enum":"SOLAR_PANEL_ZPM","status":"registration-source","enumLine":747,"registrationLine":9077,"class":"gregtech/common/tileentities/generators/MTESolarGenerator.java","internalName":"basicgenerator.solarpanel.07","name":"Elite Solar Panel II"}
+{"id":2740,"enum":"SOLAR_PANEL_UV","status":"registration-source","enumLine":748,"registrationLine":9080,"class":"gregtech/common/tileentities/generators/MTESolarGenerator.java","internalName":"basicgenerator.solarpanel.08","name":"Ultimate Solar Panel"}
+{"id":2741,"enum":"VENDING_MACHINE_CONTROLLER","status":"enum-only","enumLine":749}
+{"id":2742,"enum":"VENDING_MACHINE_UPLINK_ME","status":"enum-only","enumLine":750}
+{"id":2743,"enum":"HATCH_OUTPUT_BUS_COMPRESSED_1","status":"registration-source","enumLine":751,"registrationLine":8109,"class":"gregtech/api/metatileentity/implementations/MTEHatchOutputBusCompressed.java","internalName":"hatch.comp-output-bus.tier.00"}
+{"id":2744,"enum":"HATCH_OUTPUT_BUS_COMPRESSED_2","status":"registration-source","enumLine":752,"registrationLine":8117,"class":"gregtech/api/metatileentity/implementations/MTEHatchOutputBusCompressed.java","internalName":"hatch.comp-output-bus.tier.01"}
+{"id":2745,"enum":"HATCH_OUTPUT_BUS_COMPRESSED_3","status":"registration-source","enumLine":753,"registrationLine":8125,"class":"gregtech/api/metatileentity/implementations/MTEHatchOutputBusCompressed.java","internalName":"hatch.comp-output-bus.tier.02"}
+{"id":2746,"enum":"HATCH_OUTPUT_BUS_COMPRESSED_4","status":"registration-source","enumLine":754,"registrationLine":8133,"class":"gregtech/api/metatileentity/implementations/MTEHatchOutputBusCompressed.java","internalName":"hatch.comp-output-bus.tier.03"}
+{"id":2747,"enum":"HATCH_OUTPUT_BUS_QUANTUM_1","status":"registration-source","enumLine":755,"registrationLine":8141,"class":"gregtech/api/metatileentity/implementations/MTEHatchOutputBusCompressed.java","internalName":"hatch.quantum-output-bus.tier.00","name":"Quantum Output Bus (UEV)"}
+{"id":2748,"enum":"HATCH_OUTPUT_BUS_QUANTUM_2","status":"registration-source","enumLine":756,"registrationLine":8149,"class":"gregtech/api/metatileentity/implementations/MTEHatchOutputBusCompressed.java","internalName":"hatch.quantum-output-bus.tier.01","name":"Quantum Output Bus (UIV)"}
+{"id":2749,"enum":"HATCH_OUTPUT_BUS_QUANTUM_3","status":"registration-source","enumLine":757,"registrationLine":8157,"class":"gregtech/api/metatileentity/implementations/MTEHatchOutputBusCompressed.java","internalName":"hatch.quantum-output-bus.tier.02","name":"Quantum Output Bus (UMV)"}
+{"id":2750,"enum":"HATCH_OUTPUT_BUS_QUANTUM_4","status":"registration-source","enumLine":758,"registrationLine":8165,"class":"gregtech/api/metatileentity/implementations/MTEHatchOutputBusCompressed.java","internalName":"hatch.quantum-output-bus.tier.03","name":"Quantum Output Bus (UXV)"}
+{"id":2751,"enum":"HATCH_INPUT_BUS_COMPRESSED_1","status":"registration-source","enumLine":759,"registrationLine":8173,"class":"gregtech/api/metatileentity/implementations/MTEHatchInputBusCompressed.java","internalName":"hatch.comp-input-bus.tier.00"}
+{"id":2752,"enum":"HATCH_INPUT_BUS_COMPRESSED_2","status":"registration-source","enumLine":760,"registrationLine":8181,"class":"gregtech/api/metatileentity/implementations/MTEHatchInputBusCompressed.java","internalName":"hatch.comp-input-bus.tier.01"}
+{"id":2753,"enum":"HATCH_INPUT_BUS_COMPRESSED_3","status":"registration-source","enumLine":761,"registrationLine":8189,"class":"gregtech/api/metatileentity/implementations/MTEHatchInputBusCompressed.java","internalName":"hatch.comp-input-bus.tier.02"}
+{"id":2754,"enum":"HATCH_INPUT_BUS_COMPRESSED_4","status":"registration-source","enumLine":762,"registrationLine":8197,"class":"gregtech/api/metatileentity/implementations/MTEHatchInputBusCompressed.java","internalName":"hatch.comp-input-bus.tier.03"}
+{"id":2755,"enum":"HATCH_INPUT_BUS_QUANTUM_1","status":"registration-source","enumLine":763,"registrationLine":8205,"class":"gregtech/api/metatileentity/implementations/MTEHatchInputBusCompressed.java","internalName":"hatch.quantum-input-bus.tier.00","name":"Quantum Input Bus (UEV)"}
+{"id":2756,"enum":"HATCH_INPUT_BUS_QUANTUM_2","status":"registration-source","enumLine":764,"registrationLine":8213,"class":"gregtech/api/metatileentity/implementations/MTEHatchInputBusCompressed.java","internalName":"hatch.quantum-input-bus.tier.01","name":"Quantum Input Bus (UIV)"}
+{"id":2757,"enum":"HATCH_INPUT_BUS_QUANTUM_3","status":"registration-source","enumLine":765,"registrationLine":8221,"class":"gregtech/api/metatileentity/implementations/MTEHatchInputBusCompressed.java","internalName":"hatch.quantum-input-bus.tier.02","name":"Quantum Input Bus (UMV)"}
+{"id":2758,"enum":"HATCH_INPUT_BUS_QUANTUM_4","status":"registration-source","enumLine":766,"registrationLine":8229,"class":"gregtech/api/metatileentity/implementations/MTEHatchInputBusCompressed.java","internalName":"hatch.quantum-input-bus.tier.03","name":"Quantum Input Bus (UXV)"}
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
+null
