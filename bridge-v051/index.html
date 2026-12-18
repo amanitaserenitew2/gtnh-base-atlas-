@@ -1,0 +1,842 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Atlas Bridge · Цепочки GTNH</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f7;color:#162e40;font:15px/1.5 system-ui,sans-serif}
+header{background:#102e40;color:#fff;padding:19px max(5%,(100% - 1300px)/2);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{background:#85ead1;color:#102e40;padding:4px 9px;border-radius:6px;letter-spacing:-.08em;font-weight:900}header b{font-size:20px;letter-spacing:-.4px}header small{color:#afcddc}header span:last-child{margin-left:auto;color:#99eedb;font-size:13px}
+main{width:90%;max-width:1300px;margin:26px auto;display:grid;grid-template-columns:minmax(275px,29%) minmax(0,1fr);gap:26px}
+button,input,select{font:inherit;border:1px solid #c8d6dd;border-radius:7px;color:inherit;background:white;padding:8px 12px;max-width:100%}button,summary,select{cursor:pointer}button:hover,summary:hover{color:#007667;border-color:#058676}button:disabled{opacity:.55;cursor:default}
+button.on{color:white;background:#09695e;border-color:#09695e}label,h3{font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#466172}aside input{margin:8px 0;width:100%;padding:12px}
+#results{max-height:68vh;overflow:auto;scrollbar-width:thin;padding-right:4px}#results button{border:0;display:block;width:100%;text-align:left;margin:3px 0;padding:9px 12px;overflow-wrap:anywhere}
+#results button small{display:block;color:#63778a}#results .on small{color:#c6eee7}
+small,.muted{color:#526a78;font-size:13px;overflow-wrap:anywhere}h1{font-size:clamp(23px,3vw,34px);line-height:1.15;letter-spacing:-.7px;margin:6px 0 7px;overflow-wrap:anywhere}
+h2{font-size:18px;margin:0;overflow-wrap:anywhere}h3{margin:0 0 6px}p{margin:6px 0}
+#bar,.row,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:15px 0}
+#bar select{flex:1;min-width:145px}nav{justify-content:space-between}
+article{background:white;border:1px solid #dce5eb;border-radius:13px;padding:20px;margin-bottom:15px}
+.chip{display:inline-block;font-size:12px;padding:3px 7px;background:#e7f2f6;border-radius:5px;color:#294a63}
+.warn{color:#894817;background:#fff2d6;padding:7px 10px;border-radius:6px;margin:7px 0;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:15px 0}.grid>div{min-width:0}
+.pick{display:block;text-align:left;width:100%;padding:7px 10px;border:0;margin:3px 0;overflow-wrap:anywhere;background:#eff4f7}
+.grid>div+div .pick{background:#e5f7f0;color:#155843}.pick b{float:right;padding-left:9px}.pick small{display:block;font-size:12px}
+details{margin-top:7px;font-size:13px;color:#496578;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;max-height:230px;overflow:auto}#err{color:#982f19}
+@media(max-width:750px){main{grid-template-columns:minmax(0,1fr);gap:15px;margin-top:16px}#results{max-height:165px}.grid{grid-template-columns:1fr}article{padding:14px}header span:last-child{margin:0}#bar select{flex:1 1 100%}h1{font-size:24px}}
+</style>
+<header><span class="logo">AB</span><b>Atlas Bridge</b><small>GTNH 2.9.2　 /　 GregTech</small><span>Тест · 0.5.1 · сверяй с NEI</span></header>
+<main><aside>
+<label for="language">Названия · поиск сразу по двум языкам</label>
+<select id="language"><option value="0">Русский · RU</option><option value="1">English · EN</option></select>
+<details id="machines" class="box"><summary>Поиск машин и карт</summary><input type="search" placeholder="Electrolyzer, электролизёр, ID…" id="machineQ"><div id="machineList"></div></details>
+<label for="query">Предметы, блоки и жидкости</label><input id="query" type="search" placeholder="Название, ID, @мета или #номер" autocomplete="off">
+<p class="muted" id="count">Загрузка каталога…</p><div id="results"></div>
+<details><summary>Как читать результаты</summary>Поиск по названию или ID, например oxygen, minecraft:wool@15 или #4362. Номер после # в каталоге действует только в этой сборке базы. В планировщике сначала нажми на название, затем выбери роль материала. В заголовке рецепта # обозначает индекс внутри карты. Звёздочка означает любой вариант метаданных. Для NBT показан хеш. Карта указывает возможные механизмы без гарантии запуска. Базовые секунды рассчитаны при 20 тиках/с.</details>
+</aside><section>
+<style>
+details.box{padding:10px 12px;background:white;border-radius:8px;margin:9px 0;border:1px solid #dce5eb}
+.box summary{font-weight:650;color:#0b665a}
+.box input{width:100%;margin:7px 0}
+#language{width:100%;margin:5px 0;font-size:14px}
+#machineList{max-height:300px;overflow:auto}
+.mach{padding:8px 0;border-bottom:1px solid #dde5e8;overflow-wrap:anywhere}
+.ingredient,.craftgrid details{padding:8px;background:#e8f4f0;color:#19443e;border-radius:6px;overflow-wrap:anywhere;font-size:13px;margin:0}
+.craftgrid{display:grid;gap:4px;margin:10px 0}
+#craftRows article{border:1px solid #dae3e8;margin:8px 0}
+#craftTools select{margin:4px 0}
+#cards article small{overflow-wrap:anywhere}
+@media(max-width:750px){#results{max-height:126px} input,select,#language,#planner input,#planner select{font-size:16px}main{margin-top:8px}#craftRows article{padding:7px}.ingredient{padding:5px}}
+</style>
+<details class="box"><summary>Верстак и печь · данные клиента</summary>
+<p>Выбери один или два файла survey-*.json.gz из клиента GTNH 2.9.2. Чтение происходит в браузере. Этот браузер запомнит снимки на устройстве, если доступно хранилище. На сайт файлы не отправляются.</p>
+<input id="local" type="file" accept=".gz,application/gzip" multiple>
+<button id="forget" class="minor">Забыть местные снимки и перезагрузить</button><div id="message" role="status">Снимки пока не подключены. Можно пользоваться справочником и планировщиком GregTech.</div>
+<div id="craftTools" hidden>
+<p>Это шаблоны зарегистрированных рецептов. Особые правила, остатки в сетке и динамический выход требуют сверки с NEI. Числа рядом со стеком отражают исходный count.</p>
+<select id="sourceLanguage" aria-label="Снимок"></select>
+<select id="craftKind" aria-label="Тип рецепта"><option value="">Все виды</option><option value="shaped">По форме</option><option value="shapeless">Без формы</option><option value="smelting">Печь</option></select>
+<input type="search" id="craftQ" placeholder="Поиск по входу или выходу · RU / EN / ID">
+<div id="craftRows"></div></div></details>
+
+<style>
+[hidden]{display:none!important}
+#switch{display:flex;padding:5px;border-radius:12px;background:#dfe8ec;gap:4px;margin-bottom:20px}
+#switch button{flex:1;background:transparent;border:0;font-weight:650;color:#476174}
+#switch button.on{background:white;color:#0b665a;box-shadow:0 2px 6px #2342}
+#planner h1{font-size:26px;margin:0 0 7px}#planner label{display:block;letter-spacing:.5px}
+#planner input,#planner select{font-size:14px;min-width:0;width:100%;margin-top:5px;font-weight:450}
+#planner .form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#planner .bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#planner .row{margin:8px 0}
+#planner h2,#planner h3,#planner div,#planner button{overflow-wrap:anywhere}
+#planner .stock{display:grid;grid-template-columns:minmax(0,1fr) 142px 103px 34px;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #e8edef}
+#planner .stock button{padding:7px}
+#choice{padding:12px 16px;background:#d9efe8;border-radius:10px;margin-bottom:15px}
+#choice button,.route,.minor{font-size:13px;padding:6px 10px}
+#planner .goal{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:12px;margin:8px 0 20px;align-items:center}
+#go{font-weight:650;padding:11px 22px}
+#planner .route{display:flex;gap:8px;justify-content:space-between;align-items:center;width:100%;margin:5px 0;text-align:left}
+#planner .route span{white-space:nowrap}#planner .route.on{background:#0b5d57}
+#planner .stage{border-left:3px solid #72bbaa;padding:5px 0 5px 14px;margin:12px 0}
+#planner .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.facts div{background:#e8f4f0;border-radius:8px;padding:12px;color:#0d534d}
+.facts strong{font-size:19px;display:block;letter-spacing:-.4px}
+#planner .warning{background:#fff5da;padding:10px;border-radius:8px}
+#planner .plain{background:none;color:#086456;text-decoration:underline;text-underline-offset:3px;border:0;padding:3px 0;font-weight:600;text-align:left}
+#planner .foot{font-size:13px;margin:8px 0;color:#526a78}
+@media(max-width:930px){#planner .stock{grid-template-columns:minmax(0,1fr) 100px 36px}#planner .stock>div{grid-column:1/-1}.facts strong{font-size:15px}}
+@media(max-width:520px){#planner .form{grid-template-columns:1fr}#planner article{padding:12px}#planner .goal{grid-template-columns:minmax(0,1fr) 94px}#planner .facts{gap:4px}.facts div{padding:7px}#planner .route{display:block}#planner .route span{display:block;white-space:normal}}
+</style>
+<div id="switch"><button id="openBook">Справочник</button><button id="openPlan" class="on">Цепочки и расчёт</button></div>
+<div id="err" role="alert"></div>
+<div id="planner">
+<h1>План производства</h1>
+<p class="muted">Выбери материал в поиске, назначь цель и укажи, что есть на складе. Все примеры можно менять.</p>
+<div class="row"><small>Примеры</small><button class="minor" data-sample="bronze">Steam · бронза</button><button class="minor" data-sample="lv">LV</button><button class="minor" data-sample="mv">MV</button><button class="minor" data-sample="al">Алюминий</button><button class="minor" data-sample="mg">Магний</button><button class="minor" data-sample="thread">Нить</button><button class="minor" data-sample="lime">Известь</button></div>
+<div id="choice"></div>
+<article>
+<div class="goal"><div><h3>Цель</h3><h2 id="goal"></h2></div><label id="qtyLabel">Количество<input type="number" value="4" id="qty" min="1" max="1000000" step="1"></label></div>
+<div id="others"></div><div class="bar"><h3>Сырьё и склад</h3><button class="minor" id="clearStock">Очистить</button></div>
+<div id="store"></div>
+<div class="foot">«Сырьё» доступно без ограничения. «В наличии» задаёт точный запас. Инструменты и схемы показываются отдельно. При закрытии страницы выбранные запасы сбрасываются.</div>
+<details id="settings"><summary>Питание, температура и глубина поиска</summary>
+<div class="form" style="margin-top:12px">
+<label>Режим<select id="profile"><option value="0">База · без разгона</option><option value="-1">Steam · бронзовые</option><option value="32">LV · 32 В, 1 А</option><option value="128">MV · 128 В, 1 А</option><option value="512">HV · 512 В, 1 А</option><option value="2048">EV · 2 048 В, 1 А</option><option value="8192">IV · 8 192 В, 1 А</option></select></label>
+<label>Предел EU/t на шаг<input id="maxEU" type="number" min="1" placeholder="Без ограничения"></label>
+<label>Доступный нагрев, K<input id="maxHeat" type="number" min="0" placeholder="Без ограничения"></label>
+<label>Глубина поиска<select id="depth"><option value="1">Один этап</option><option value="3">До 3 этапов</option><option value="6" selected>До 6 этапов</option><option value="9">До 9 этапов</option></select></label>
+</div>
+<p class="foot">Steam учитывает только бронзовую плавильню сплавов и кузнечный молот. В режиме с напряжением все шаги должны подходить под одну расчётную модель на 1 А. Поддержаны дробитель, центрифуга, электролизёр, компрессор и экстрактор. В этом режиме многоблочные машины исключены. В базовом режиме предел EU/t фильтрует мощность, но не проверяет напряжение.</p>
+</details>
+<div class="bar" style="margin-top:14px"><select id="sort" aria-label="Сортировка" style="width:auto;margin:0"><option value="energy">Меньше энергии</option><option value="time">Меньше времени</option></select><button id="go" class="on">Найти цепочки</button></div>
+<div class="foot" id="scenario"></div><div id="except"></div>
+</article>
+<div id="answer" aria-live="polite"></div>
+</div>
+
+<div id="book" hidden><div id="head"></div>
+<div id="bar"><button id="uses">Применение</button><button id="gets">Получение</button><select id="map" aria-label="Карта рецептов"></select></div>
+<nav><button id="prev">← Назад</button><small id="range"></small><button id="next">Далее →</button></nav>
+<div id="cards"></div>
+</div></section></main>
+<script>
+'use strict';
+const INLINE=/*INLINE*/null,B=/*BLOCK*/512,$=id=>document.getElementById(id),size=6,cache=new Map();
+const esc=x=>String(x).replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
+const plain=x=>x.replace(/§./g,''),normal=x=>plain(x).toLowerCase().replace(/ё/g,'е').trim();
+const num=x=>x.toLocaleString('ru-RU',{maximumFractionDigits:4});
+function error(e){$('err').textContent='Не удалось прочитать данные. Нужен современный браузер с поддержкой gzip. '+e.message}
+window.addEventListener('unhandledrejection',e=>error(e.reason));
+async function load(key){
+ if(cache.has(key))return cache.get(key);
+ const promise=(async()=>{
+ let bytes;
+ if(INLINE)bytes=Uint8Array.from(atob(INLINE[key]),c=>c.charCodeAt(0));
+ else{const response=await fetch(key+'.txt');if(!response.ok)throw Error(key);bytes=Uint8Array.from(atob(await response.text()),c=>c.charCodeAt(0))}
+ if(bytes[0]===31&&bytes[1]===139)return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+ return JSON.parse(new TextDecoder().decode(bytes));
+ })();
+ if(cache.size>35)cache.delete(cache.keys().next().value);
+ cache.set(key,promise);return promise;
+}
+const part=(t,i)=>load(t+'/'+Math.floor((i-1)/B)).then(x=>x[(i-1)%B]);
+let db,maps,conditions,keys,selected,mode=0,page=0,all=[[],[]],hits=[],epoch=0,paint=0,limit=60;
+const wild=new Map();
+const describe=a=>{let [n,id,m,f,tag,w]=db[a];return (id||'ID не определён')+(f?' · мБ':'@'+(w?'*':m))+(tag?' · NBT':'')+' · #'+a};
+const title=a=>esc(human(a)),mapname=p=>esc(lex.cards[p]?.[prefer]||lex.cards[p]?.[0]||maps[p][0]);
+function search(){
+ let x=normal($('query').value),list=[],exact=[];
+ for(let a=1;a<db.length;a++){
+ if(x.startsWith('#')?'#'+a!==x:!keys[a].includes(x))continue;
+ (x&&(normal(db[a][0])===x||pair(a).some(n=>n&&normal(n)===x))?exact:list).push(a)}
+ list=exact.concat(list);$('count').textContent='Найдено '+num(list.length)+' из '+num(db.length-1);
+ $('results').innerHTML=list.slice(0,limit).map(a=>'<button data-id="'+a+'" class="'+(a===selected?'on':'')+'">'+title(a)+'<small>'+esc(describe(a))+'</small></button>').join('')+(limit<list.length?'<button id="more">Показать ещё</button>':'');
+ if($('more'))$('more').onclick=()=>{limit+=60;search()};
+}
+async function select(a,dir){
+ let token=++epoch;++paint;selected=a;choice();search();$('cards').textContent='Загрузка…';
+ const [n,id,m,f,tag,w]=db[a], rec=await record('i',a);
+ let uses=rec[0],wc=[];
+ if(id&&!f&&!w)for(const other of wild.get(id)||[]){
+ const v=await record('i',other);if(v[2]===rec[2])wc.push(...v[0])}
+ if(token!==epoch)return;
+ all=[[...new Set(uses.concat(wc))].sort((a,b)=>a-b),rec[1]];
+ $('head').innerHTML='<small>'+(f?'Жидкость':'Предмет')+'　/　'+esc(describe(a))+'</small><h1>'+title(a)+'</h1><p class="muted">'+variants(pair(a))+'</p>'+ (id?'<details><summary>Идентификатор и источник</summary><pre>'+esc(stable(f?'fluid':'item',id,m,rec[2]))+'</pre>Исходная подпись · '+esc(n)+'<br>'+(localNames.has(a)?'Есть локальный снимок':lex.labels[a]?'Подпись из ресурсов GT':'Подпись из выгрузки или ID')+(byStable.get(keyOf(a))?.block&&!tag?'<br>Блок · '+esc(byStable.get(keyOf(a)).block):'')+'</details>':'')+(tag?'<details><summary>Хеш NBT</summary>'+esc(rec[2])+'</details>':'')+(wc.length?'<small>В применении учтены входы с любой метаданной.</small>':'')+(!id?'<div class="warn">Неизвестный предмет. Автоподбор отключён.</div>':'');
+ tab(dir??(all[0].length?0:1));
+}
+function tab(d){
+ mode=d;page=0;['uses','gets'].forEach((k,i)=>{$(k).className=i===d?'on':'';$(k).textContent=(i?'Получение':'Применение')+' · '+num(all[i].length)});
+ let opts='<option value="0">Все карты</option>';
+ for(let p=1;p<maps.length;p++){
+ let [, , ,lo,hi]=maps[p];if(!lo)continue;
+ let count=all[d].filter(r=>lo<=r&&r<=hi).length;
+ if(count)opts+='<option value="'+p+'">'+mapname(p)+' ('+count+')</option>'}
+ $('map').innerHTML=opts;filter();
+}
+function filter(){
+ let p=+$('map').value;page=0;hits=all[mode].filter(r=>!p||maps[p][3]<=r&&r<=maps[p][4]);show();
+}
+function slot([role,no,ch,opts]){
+ const unique=new Map();for(let x of opts)if(x)unique.set(x.join('/'),x);
+ const buttons=[...unique.values()].map(([a,n,tool])=>'<button class="pick" data-id="'+a+'" data-dir="'+(role%2?0:1)+'"><b>'+(tool?'сохранить':num(n)+(db[a][3]?' мБ':' шт.'))+'</b>'+title(a)+'<small>#'+a+(db[a][5]?' · любая мета':'')+(db[a][4]?' · NBT':'')+(tool?' · не расходуется, count='+n:'')+(ch===10000?'':' · '+(role%2?'шанс ':'шанс расхода ')+num(ch/100)+'%')+'</small></button>');
+ return buttons.length>1?'<details><summary>Один из '+buttons.length+' вариантов · слот '+no+'</summary>'+buttons.join('')+'</details>':buttons.join('')||'<span>Нет данных</span>';
+}
+function card(r,id){
+ if(addons.has(id))return extraCard(r,id);
+ let [p,power,ticks,flags,issues,c,slots,ids,cat]=r,[key,machines]=maps[p],cond=conditions[c];
+ let heat=cond.metadata?.find(x=>x.key?.includes('identifier=coil_heat'))?.value;
+ let warnings=['неизвестный ID','нерасшифрованное условие','проверить мощность или время','проверить количество','механизм неизвестен','различия снимков','не найден в NEI','нет входа или выхода'].filter((_,i)=>issues&(1<<i));
+ if(!(flags&1))warnings.push('отключён');if(flags&2)warnings.push('скрыт');if(flags&4)warnings.push('справочная запись');
+ const why=reasons[0][+reasons[1][id]];
+ const explanation={review:'нужна проверка',conditions:cond.metadata.length?'особые условия карты':cond.nbtSensitive?'требуется сравнение NBT':cond.specialItems?'специальный предмет':'особый параметр',random_only:'нет гарантированного выхода',unavailable_variant:'нет конкретного варианта входа',ambiguous_output:'неоднозначный выход',no_consumption:'нет расходуемого входа',input_probability:'случайный расход входа'};
+ if(why!=='included')warnings.unshift('Вне расчёта · '+explanation[why]);
+ let idx=ids.map(x=>'#'+x[0]).join(', ');
+ let chips=[num(power)+' EU/t',num(ticks)+' т. · '+num(ticks/20)+' с'];
+ if(why==='included')chips.push('В графе');
+ if(heat!=null)chips.push(heat+' K');
+ if(ids.some(x=>x[1]==='matched'))chips.push('Сверено с NEI в пробе');
+ return '<article><h2>'+mapname(p)+' <small>'+esc(idx)+'</small></h2><small>'+esc(key)+' · R'+id+'</small>'+
+ (warnings.length?'<div class="warn">'+esc(warnings.join(' · '))+'</div>':'')+
+ '<div class="row">'+chips.map(x=>'<span class="chip">'+esc(x)+'</span>').join('')+'</div><div class="grid">'+
+ [0,1].map(d=>'<div><h3>'+(d?'Выход':'Вход')+'</h3>'+(slots.filter(s=>s[0]%2===d).map(slot).join('')||'—')+'</div>').join('')+'</div>'+
+ '<details><summary>Механизмы карты · '+machines.length+'</summary>'+machines.map(m=>machineLabel(...m)).join('<br>')+'</details>'+
+ '<details><summary>Условия и категория</summary><pre>'+esc(JSON.stringify({category:cat,...cond},null,2))+'</pre></details></article>';
+}
+let lex,reasons,prefer=0,localNames=new Map(),reports=new Map(),mainCount=0,craftLimit=15;
+const stable=(kind,id,m,tag)=>JSON.stringify(['ab1',kind,id,m,tag]);
+const keyOf=a=>stable(db[a][3]?'fluid':'item',db[a][1],db[a][2],tagIndex[a]||null);
+function pair(a){return localNames.get(a)||lex.labels[a]||[]}
+function human(a){
+ const p=pair(a);return plain(p[prefer]||db[a][0]||p[1-prefer]||'?')
+}
+function variants(p){return p?Array.from(new Set(p.filter(Boolean).map(plain))).map(esc).join(' · '):''}
+function machineLabel(mid,key){return (variants(machineNames(mid))||esc(key))+' <small>#'+esc(mid)+' · '+esc(key)+'</small>'}
+function indexNames(){
+ keys=db.map((r,a)=>a?normal([r[0],describe(a),byStable.get(keyOf(a))?.block,...pair(a)].join(' ')):'')
+}
+function machineSearch(){
+ const q=normal($('machineQ').value),matches=[];
+ for(const [mid,key] of new Map(maps.slice(1).flatMap(m=>m[1]))){
+  const cards=maps.slice(1).map((m,i)=>[m,i+1]).filter(([m])=>m[1].some(v=>v[0]===mid));
+  const terms=[mid,key,...(machineNames(mid)||[]),...cards.flatMap(([m,i])=>[m[0],...lex.cards[i]||[]])];
+  if(q&&!normal(terms.join(' ')).includes(q))continue;
+  const a=machineItems.get(+mid);
+  matches.push('<div class="mach">'+machineLabel(mid,key)+'<br>'+cards.map(([m,i])=>'<small>'+mapname(i)+' · '+esc(m[0])+'</small>').join('<br>')+
+   (a?'<br><button class="minor" data-id="'+a+'" data-dir="1">Открыть предмет</button>':'')+'</div>');
+ }
+ $('machineList').innerHTML='<small>Механизмов · '+matches.length+' · показано до 40</small>'+matches.slice(0,40).join('')
+}
+const machineItems=new Map();
+const machineNames=mid=>localNames.get(machineItems.get(+mid))||lex.machine[mid];
+function validateFile(o){
+ const check=v=>{if(!v)throw Error('Неверная структура или версия выгрузки')};
+ const int=Number.isSafeInteger,arr=Array.isArray,tag=h=>h===null||typeof h==='string'&&/^[a-f0-9]{64}$/.test(h);
+ check(o&&[5,51].includes(o.schema)&&o.gt==='5.09.54.277'&&['ru_RU','en_US'].includes(o.locale));
+ check(arr(o.materials)&&o.materials.length<=300000&&arr(o.recipes)&&o.recipes.length===o.written&&o.seen>=o.written&&int(o.seen));
+ if(o.schema===51)validate51(o,check);
+ const distinct=new Set();
+ for(const x of o.materials){
+  check(arr(x)&&x.length===6);
+  const [k,r,m,h,n,b]=x;
+  check((k==='item'&&Number.isSafeInteger(m)&&r?.includes?.(":")||k==='fluid'&&m===null)&&typeof r==='string'&&r.length&&r.length<1024&&tag(h)&&(n===null||typeof n==='string'&&n.length<=4096)&&(b===null||typeof b==='string'&&b.includes(':')));
+  check(!h||n===null);
+  const id=stable(k,r,m,h);check(!distinct.has(id));distinct.add(id);
+ }
+ const ref=x=>check(arr(x)&&x.length===2&&int(x[0])&&o.materials[x[0]]?.[0]==='item'&&int(x[1]));
+ const seen=new Set();
+ for(const row of o.recipes){
+  check(arr(row)&&row.length===8);
+  const [kind,i,c,w,h,mirror,slots,out]=row;
+  const unique=(kind==='smelting'?'f':'c')+i;
+  check(['shaped','shapeless','smelting'].includes(kind)&&int(i)&&i>=0&&typeof c==='string'&&!seen.has(unique));seen.add(unique);
+  check(arr(slots)&&slots.length>0&&slots.length<=256&&slots.some(Boolean));
+  check(kind==='shaped'?int(w)&&int(h)&&w>0&&h>0&&w*h===slots.length&&typeof mirror==='boolean':w===null&&h===null&&mirror===null);
+  for(const slot of slots)if(slot!==null){check(arr(slot)&&slot.length);slot.forEach(ref)}
+  ref(out)
+ }
+ return o
+}
+let byStable=new Map();
+function mergeReports(files){
+ const next=new Map(reports);
+ for(const f of files){validateFile(f);next.set(f.locale,f)}
+ if(next.size===2&&!compatible(...next.values()))throw Error('Рецепты двух снимков различаются. Выбери пару из одной сборки.');
+ const names=new Map(),materialInfo=new Map();
+ for(const [locale,o] of next){
+  const side=locale==='ru_RU'?0:1;
+  for(const [k,id,m,h,n,b] of o.materials){
+   const key=stable(k,id,m,h);
+   const detail=materialInfo.get(key)||{labels:[],block:null};
+   if(n&&n!==id&&m!==32767&&!/^(item|tile|fluid)\.|\.name$/.test(n))detail.labels[side]=n;
+   if(b&&detail.block&&b!==detail.block)throw Error('Конфликт ID блока');
+   if(b)detail.block=b;
+   materialInfo.set(key,detail)
+  }
+ }
+ joinData(next);
+ for(let a=1;a<db.length;a++){
+  if(db[a][5]||!db[a][1])continue;
+  const v=materialInfo.get(keyOf(a));if(!v)continue;
+  const p=[...(lex.labels[a]||[])];v.labels.forEach((s,i)=>p[i]=s);
+  if(p.length)names.set(a,p)
+ }
+ byStable=materialInfo;localNames=names;reports=next;indexNames();search()
+}
+function craftBrowse(){
+ const o=reports.get($('sourceLanguage').value)||reports.values().next().value;
+ if(!o)return;
+ const q=normal($('craftQ').value),kind=$('craftKind').value;
+ const strings=o.materials.map(([k,r,m,h,n,b])=>normal([r+'@'+m,n,b,h,...byStable.get(stable(k,r,m,h)).labels].join(' ')));
+ const fmt=([a,n])=>{
+  const [k,r,m,h,name,b]=o.materials[a],d=byStable.get(stable(k,r,m,h));
+  return '<div class="ingredient">'+esc(plain(d.labels[prefer]||name||r))+' × '+n+'<br><small>'+esc(r)+'@'+(m===32767?'*':m)+(b?' · блок '+esc(b):'')+(h?' · NBT '+h:'')+'</small></div>'
+ };
+ const result=[];
+ for(const row of o.recipes){
+  const [family,i,c,w,h,mirror,slots,out]=row;
+  if(kind&&family!==kind)continue;
+  if(q&&!strings[out[0]].includes(q)&&!slots.some(g=>g&&g.some(x=>strings[x[0]].includes(q))))continue;
+  result.push(row)
+ }
+ const diagnostics=Object.entries(o.diagnostics||{}).filter(([k])=>k.startsWith('unsupported/')||k.startsWith('error/'));
+ $('craftRows').innerHTML=(diagnostics.length?'<details><summary>Не выгруженные классы и ошибки</summary>'+diagnostics.map(([k,n])=>esc(k)+' · '+esc(String(n))).join('<br>')+'</details>':'')+'<p>Совпадений · '+num(result.length)+'</p>'+result.slice(0,craftLimit).map(([family,i,c,w,h,mirror,slots,out])=>{
+  const type=family==='smelting'?'Печь':w?'Верстак '+w+' × '+h+(mirror?' · зеркало разрешено':' · без зеркала'):'Верстак · без формы';
+  return '<article><b>'+type+' #'+i+'</b><small> · '+esc(c)+'</small><div class="craftgrid" style="grid-template-columns:repeat('+Math.min(w||1,9)+',minmax(0,1fr))">'+slots.map(g=>!g?'<div class="ingredient">—</div>':g.length===1?fmt(g[0]):'<details><summary>Один из '+g.length+'</summary>'+g.map(fmt).join('')+'</details>').join('')+'</div><h3>Заявленный выход</h3>'+fmt(out)+'</article>'
+ }).join('')+(result.length>craftLimit?'<button id="moreCraft">Ещё 15</button>':'');
+ if($('moreCraft'))$('moreCraft').onclick=()=>{craftLimit+=15;craftBrowse()}
+}
+async function readFile(file){
+ if(file.size>48000000)throw Error('Файл слишком большой');
+ const reader=file.stream().pipeThrough(new DecompressionStream('gzip')).getReader();
+ let parts=[],n=0;
+ for(;;){const x=await reader.read();if(x.done)break;n+=x.value.length;if(n>180000000){await reader.cancel();throw Error('Превышен размер данных')}parts.push(x.value)}
+ return validateFile(JSON.parse(await new Blob(parts).text()))
+}
+function setupExtra(){
+ mainCount=db.length;baseMaps=maps.length;
+ $('forget').onclick=async()=>{try{await localData(null);location.reload()}catch(e){$('message').textContent='Хранилище недоступно'}};
+ for(let a=1;a<db.length;a++)if(db[a][1]==='gregtech:gt.blockmachines'&&!db[a][4])machineItems.set(db[a][2],a);
+ $('language').onchange=async()=>{prefer=+$('language').value;await refreshLabels()};
+ $('machineQ').oninput=machineSearch;
+ $('machines').ontoggle=()=>{if($('machines').open)machineSearch()};
+ $('craftQ').oninput=$('craftKind').onchange=$('sourceLanguage').onchange=()=>{craftLimit=15;craftBrowse()};
+ $('local').onchange=async e=>{
+  const files=Array.from(e.target.files);if(!files.length)return;
+  try{
+   if(files.length>2)throw Error('Выбери один или два файла');
+   $('message').textContent='Читаю локальную выгрузку…';
+   const docs=[];for(const f of files)docs.push(await readFile(f));
+   if(new Set(docs.map(x=>x.locale)).size!==docs.length)throw Error('Выбери один снимок на каждый язык');
+   await attach(docs,'В памяти');
+   try{await localData([...reports.values()]);$('message').textContent+=' · сохранено на устройстве'}
+   catch(e){$('message').textContent+=' · хранилище недоступно, только до закрытия страницы'}
+  }catch(err){$('message').textContent='Импорт остановлен. '+err.message}
+  e.target.value=''
+ }
+}
+async function refreshLabels(){
+ if(selected)await select(selected,mode);
+ if($('machines').open)machineSearch();
+ const keep=lastPlan;drawInputs();lastPlan=keep;if(keep)describePlans(shown);
+ craftBrowse()
+}
+
+let tagIndex={},baseMaps=0,addons=new Map(),edges=new Map(),active,extension=[],blocks=new Set();
+const firstExtra=1000000;
+function validate51(o,check){
+ const item=a=>Number.isSafeInteger(a)&&o.materials[a]?.[0]==='item';
+ check(Array.isArray(o.blocks)&&o.blocks.every(x=>typeof x==='string'&&x.includes(':')));
+ check(Array.isArray(o.policy)&&o.policy.length===o.written&&o.policy.every(x=>['fuel','static','custom','copy','unknown'].includes(x)));
+ const seen=new Set();check(Array.isArray(o.effects));
+ for(const v of o.effects){
+  check(Array.isArray(v)&&item(v[0])&&!seen.has(v[0]));seen.add(v[0]);
+  check(v[1]==='return'?v.length===4&&item(v[2])&&typeof v[3]==='boolean':v.length===2&&['nbt','wildcard','complex','damage','plain','unknown'].includes(v[1]));
+ }
+}
+function compatible(x,y){
+ // Compare semantics after resolving local indices. Locale and registry iteration order may differ.
+ if(x.schema!==y.schema||x.seen!==y.seen||x.written!==y.written)return false;
+ function signatures(o){
+  const k=o.materials.map(([t,r,m,h])=>stable(t,r,m,h));
+  const effect=new Map((o.effects||[]).map(([a,e,b,l])=>[a,[e,k[b],l]]));
+  return o.recipes.map(([type,i,c,w,h,m,slots,[a,n]],j)=>JSON.stringify([type,c,w,h,m,o.policy?.[j],slots.map(g=>g&&g.map(([a,n])=>JSON.stringify([k[a],n,effect.get(a)])).sort()),k[a],n])).sort()
+ }
+ const a=signatures(x),b=signatures(y);return a.every((r,i)=>r===b[i])
+}
+function joinData(next){
+ const ids=new Map(),newTags={},added=[],links=new Map(),extra=new Map(),local=[],blockList=new Set();
+ for(let a=1;a<mainCount;a++){
+  const [,r,m,f,t]=db[a];if(r&&(!t||tagIndex[a]))ids.set(keyOf(a),a)
+ }
+ for(const o of next.values()){
+  for(const id of o.blocks||[])blockList.add(id);
+  for(const [t,r,m,h,n,b] of o.materials){
+   const key=stable(t,r,m,h);
+   if(b)blockList.add(b);
+   if(ids.has(key))continue;
+   const a=mainCount+added.length;
+   ids.set(key,a);if(h)newTags[a]=h;
+   added.push([n||r,r,m,+(t==='fluid'),+!!h,+(m===32767)])
+  }
+ }
+ const o=next.get('ru_RU')||next.get('en_US');
+ const lut=o.materials.map(([t,r,m,h])=>ids.get(stable(t,r,m,h)));
+ const fx=new Map((o.effects||[]).map(v=>[v[0],v]));
+ const concrete=a=>{const x=o.materials[a];return x[2]>=0&&x[2]<32767&&!x[3]};
+ const tables=[['Верстак',[]],['Обычная печь',[]]];
+ const exact={shaped:['net.minecraft.item.crafting.ShapedRecipes','net.minecraftforge.oredict.ShapedOreRecipe'],shapeless:['net.minecraft.item.crafting.ShapelessRecipes','net.minecraftforge.oredict.ShapelessOreRecipe']};
+ function check(row,j){
+  const [type,,c,w,h,,inputs,[out,n]]=row;
+  if(type==='smelting')return 'Не определены топливо и время печи';
+  if(o.schema!==51)return 'Старый снимок без проверки остатков';
+  if(!exact[type].includes(c)||o.policy[j]!=='static')return 'Особые правила или копирование NBT';
+  if(w>3||h>3||inputs.length>9||inputs.some(g=>!g&&type!=='shaped'))return 'Особая сетка';
+  if(!concrete(out)||n<1)return 'Неоднозначный выход или NBT';
+  for(const g of inputs)if(g)for(const [a,q] of g){
+   const [,e,b]=fx.get(a)||[];
+   if(!concrete(a)||q!==1)return 'Мета *, NBT или нестандартное количество';
+   if(e==='return'&&concrete(b)&&b!==a)continue;
+   if(e!=='plain')return 'Инструмент, износ или неясный остаток';
+  }
+  return ''
+ }
+ let rid=firstExtra;
+ for(const [z,table] of tables.entries()){
+  const start=rid,pid=baseMaps+z;
+  for(const [j,row] of o.recipes.entries()){
+   const [type,index,cls,w,h,mirror,slots,[out,n]]=row;
+   if((type==='smelting')!==!!z)continue;
+   const why=check(row,j),inputs=[],target=lut[out];
+   function add(a,d){if(!links.has(a))links.set(a,[new Set(),new Set()]);links.get(a)[d].add(rid)}
+   add(target,1);
+   for(const g of slots)inputs.push(g&&g.map(([a,q])=>{
+    add(lut[a],0);const [,e,b,left]=fx.get(a)||[];
+    return [lut[a],q,0,e==='return'?lut[b]:null,left,e]
+   }));
+   extra.set(rid,[pid,{why,cls,index,w,h,mirror,inputs,target,n}]);
+   if(!why)local.push([rid,pid,inputs.filter(Boolean),target,n]);
+   rid++
+  }
+  table.push(rid-start,start,rid-1)
+ }
+ // Commit only after validation. A changed snapshot invalidates local numeric IDs.
+ db.length=mainCount;for(const x of added)db.push(x);
+ for(const a of Object.keys(tagIndex))if(+a>=mainCount)delete tagIndex[a];
+ Object.assign(tagIndex,newTags);
+ maps.length=baseMaps;maps.push(...tables);blocks=blockList;edges=links;addons=extra;extension=local;active=o;
+ wild.clear();machineItems.clear();
+ db.forEach((v,a)=>{
+  if(!a)return;
+  if(v[5]){if(!wild.has(v[1]))wild.set(v[1],[]);wild.get(v[1]).push(a)}
+  if(v[1]==='gregtech:gt.blockmachines'&&!v[4])machineItems.set(v[2],a)
+ });
+ if(selected>=mainCount)selected=33234;
+ if(goal>=mainCount){goal=4796;$('qty').value=1}
+ for(const a of storage.keys())if(a>=mainCount)storage.delete(a);
+ engine=null;lastPlan=null;session++;pins.clear();additional.clear();
+}
+function graphWithCraft(g){
+ if(!extension.length)return g;
+ const rows=g.rows.slice(),groups=g.groups.slice();
+ for(const [rid,pid,slots,target,n] of extension){
+  const gs=slots.map(opts=>groups.push([...new Map(opts.map(v=>[v[0],v.slice(0,4)])).values()])-1);
+  rows.push([rid,pid,0,0,0,gs,[[target,n,10000]],'manual'])
+ }
+ return {...g,rows,groups}
+}
+async function record(t,i){
+ if(t==='r')return addons.get(i)||part(t,i);
+ const [uses,gets,tag]=i>=mainCount?[[],[],tagIndex[i]||null]:await part(t,i);
+ if(!edges.has(i))return [uses,gets,tag];
+ const [u,g]=edges.get(i);return [uses.concat([...u]),gets.concat([...g]),tag]
+}
+function extraCard([p,x],id){
+ const summary=x.why?'Вне расчёта · '+x.why:'В графе · ручное время неизвестно';
+ return '<article><h2>'+mapname(p)+' #'+x.index+'</h2><small>R'+id+' · '+esc(x.cls)+'</small><p>'+summary+'</p>'+
+ (x.w?x.w+' × '+x.h+(x.mirror?' · зеркало разрешено':' · без зеркала'):'')+
+ '<div class="craftgrid" style="grid-template-columns:repeat('+Math.min(x.w||1,9)+',minmax(0,1fr))">'+x.inputs.map((g,i)=>'<div>'+(g?slot([0,i+1,10000,g])+g.map(([a,,,b,left,e])=>b?'<small>'+display(a)+' → '+display(b)+(left?' · может покинуть сетку':' · в сетке')+'</small>':e&&e!=='plain'?'<small>'+esc(e)+'</small>':'').join(''):'—')+'</div>').join('')+'</div><h3>Выход</h3>'+slot([1,0,10000,[[x.target,x.n,0]]])+'</article>'
+}
+function localData(value){
+ return new Promise((resolve,reject)=>{
+  const req=indexedDB.open('atlasbridge-051',1);
+  req.onupgradeneeded=()=>req.result.createObjectStore('snapshots');
+  req.onerror=()=>reject(req.error);
+  req.onsuccess=()=>{
+   const db=req.result,t=db.transaction('snapshots',value===undefined?'readonly':'readwrite'),s=t.objectStore('snapshots');
+   const r=value===undefined?s.get('pair'):value===null?s.delete('pair'):s.put(value,'pair');
+   t.oncomplete=()=>{db.close();resolve(r.result)};
+   t.onabort=()=>{db.close();reject(t.error)}
+  }
+ })
+}
+async function attach(docs,status){
+ if(docs.some(x=>x.materials.some(v=>v[3]))&&!Object.keys(tagIndex).length)tagIndex=await load('tags');
+ mergeReports(docs);
+ $('message').textContent=status+' · '+[...reports].map(([l,x])=>l+' · '+x.written+' из '+x.seen).join(' / ')+' · доступны для расчёта '+extension.length+' · только справочник '+(addons.size-extension.length)+' · ID блоков '+blocks.size;
+ $('craftTools').hidden=false;
+ $('sourceLanguage').innerHTML=[...reports.keys()].map(l=>'<option>'+l+'</option>').join('');
+ await refreshLabels()
+}
+async function restore(){
+ try{
+  if(/*BUILTIN*/false)await attach(await load('extension'),'Встроенная база');
+  else if(typeof indexedDB!=='undefined'){
+   const docs=await localData();if(docs?.length)await attach(docs,'Восстановлено в браузере')
+  }
+ }catch(e){$('message').textContent='Дополнение не загружено. '+e.message}
+}
+
+// All quantities and EU are integers. Never round an unsafe intermediate.
+function createEngine(graph,catalog) {
+ const {rows,groups,basic,points}=graph, producers=new Map(),length=catalog.length;
+ function add(map,key,val){if(!map.has(key))map.set(key,[]);map.get(key).push(val)}
+ for(let j=0;j<rows.length;j++){
+  const out=new Set();
+  for(const [a,q,c] of rows[j][6])if(c===10000)out.add(a);
+  for(const a of out)add(producers,a,j)
+ }
+ function options(j,profile,max,heat){
+  const [id,pid,p,t,k]=rows[j];
+  if(rows[j][7]==='manual')return [0,0,0,0];
+  if(k>heat)return null;
+  if(profile===-1){
+   // MTEBasicMachineBronze + SteamOverclockDescriber(BRONZE,1,2), 5.09.54.277.
+   const model=pid===19?118:pid===75?112:null;
+   const gs=rows[j][5],out=rows[j][6];
+   if(!model||p>30||k||out.length!==1||catalog[out[0][0]][3]||gs.length>(pid===19?2:1))return null;
+   if(gs.some(g=>groups[g].some(([a])=>catalog[a][3])))return null;
+   return [0,t*2,0,model,p*2]
+  }
+  let actual=[p,t,0,0];
+  if(profile){
+   const model=basic[pid]?.[profile],pt=points[p+'/'+t+'/'+profile];
+   if(!model||!pt||p>profile)return null;
+   actual=[...pt,model]
+  }
+  return actual[0]<=max?actual:null;
+ }
+ function solve(s){
+  const guard=(ok,why)=>{if(!ok)throw new RangeError(why)};
+  const integer=x=>Number.isSafeInteger(x)&&x>=0;
+  const exact=x=>{guard(integer(x),'переполнение');return x};
+  const valid=a=>Number.isSafeInteger(a)&&catalog[a]&&catalog[a][1]&&!catalog[a][5];
+  const {goal,qty,storage,profile=0,max=Number.MAX_SAFE_INTEGER,heat=Number.MAX_SAFE_INTEGER,depth=6,budget=96}=s;
+  guard(valid(goal)&&integer(qty)&&qty>0&&qty<=1000000,'Укажи цель и целое количество от 1 до 1 000 000.');
+  guard(integer(max)&&max>0&&integer(heat)&&integer(depth)&&depth>0&&depth<=12&&integer(budget)&&budget<=256,'Проверь пределы расчёта.');
+  const targets=new Map([[goal,qty]]),pins=s.pins||new Map();
+  for(const [a,n] of s.additional||[]){
+   guard(valid(a)&&integer(n)&&n>0&&n<=1000000,'Проверь дополнительную цель.');
+   targets.set(a,exact((targets.get(a)||0)+n))
+  }
+  const eligible=(a,j)=>!pins.has(a)||rows[j][0]===pins.get(a);
+  const excluded=s.excluded||new Set();
+  const raw=new Set(),init=new Map(),dist=new Uint8Array(length).fill(255);
+  for(const [a,n] of storage){
+   guard(valid(a)&&(n===null||integer(n)),'Проверь запасы. Нужен конкретный вариант и целое количество.');
+   if(n===null)raw.add(a);else init.set(a,n);
+   if(n===null||n>0)dist[a]=0;
+  }
+  for(const a of targets.keys())guard(!raw.has(a),'Цель уже отмечена как неограниченное сырьё. Убери её из сырья или укажи конечный запас.');
+  const dgroup=new Uint8Array(groups.length).fill(255),drecipe=new Uint8Array(rows.length).fill(255);
+  // Optimistic availability ignores stock quantities. A full branch simulation checks them.
+  for(let level=1;level<=depth;level++){
+   for(let g=0;g<groups.length;g++){
+    if(dgroup[g]!==255)continue;
+    for(const [a,q,tool] of groups[g])if(tool||dist[a]<level){dgroup[g]=tool?0:dist[a];break}
+   }
+   let more=false;
+   for(let j=0;j<rows.length;j++){
+    if(drecipe[j]!==255)continue;
+    const r=rows[j];
+    let ok=true;for(const g of r[5])if(dgroup[g]>=level){ok=false;break}
+    if(!ok||s.allowedMaps&&!s.allowedMaps.has(r[1])||excluded.has(r[1])||!options(j,profile,max,heat))continue;
+    drecipe[j]=level;
+    for(const [a,q,c] of r[6])if(c===10000&&eligible(a,j)&&dist[a]===255){dist[a]=level;more=true}
+   }
+   if(!more)break;
+  }
+  // A diagnostic trail, never a partial bill of materials. Follow one short route per missing target.
+  function trace(a,left,path){
+   const head={a,inputs:[]};
+   if(raw.has(a))return {...head,why:'сырьё'};
+   if(path.includes(a))return {...head,why:'цикл'};
+   if(!left)return {...head,why:'предел глубины'};
+   const all=producers.get(a)||[];
+   if(!all.length)return {...head,why:'нет гарантированного рецепта в графе'};
+   const choices=all.filter(j=>eligible(a,j)&&(!s.allowedMaps||s.allowedMaps.has(rows[j][1]))&&!excluded.has(rows[j][1])&&options(j,profile,max,heat));
+   if(!choices.length)return {...head,why:'ограничения машин, режима или рецепта'};
+   const row=rows[choices.sort((a,b)=>drecipe[a]-drecipe[b]||rows[a][5].length-rows[b][5].length)[0]];
+   head.rid=row[0];
+   for(const g of row[5]){
+    if(groups[g].some(([x,q,tool])=>tool||raw.has(x)))continue;
+    const x=groups[g].reduce((x,y)=>dist[x[0]]<=dist[y[0]]?x:y)[0];
+    head.inputs.push(trace(x,left-1,[...path,a]));
+    if(head.inputs.length===2)break
+   }
+   if(!head.inputs.length)head.why='проверь количество на складе и лимиты';
+   return head
+  }
+  const rejected={},signatures=new Set(),plans=[],queue=[[]];
+  let tries=0,truncated=false;
+  const byGoal=producers.get(goal)||[], available=byGoal.filter(j=>eligible(goal,j)&&(!s.allowedMaps||s.allowedMaps.has(rows[j][1]))&&!excluded.has(rows[j][1])&&options(j,profile,max,heat));
+  function run(choices){
+   let pos=0,steam=0,steamPeak=0,energy=0,ticks=0,peak=0,calls=0;
+   const roots=[],used=new Map(),initialLeft=new Map(init);
+   const stock=new Map(init),feed=new Map(),tools=new Map(),steps=[],prefix=[];
+   const plus=(map,a,n)=>map.set(a,exact((map.get(a)||0)+n));
+   function pick(opts){
+    if(!opts.length)throw 'нет доступного варианта';
+    if(opts.length===1)return opts[0];
+    const idx=choices[pos]??0;
+    if(pos>=choices.length){
+     // Bound both the frontier and the total work. Explore more than the first parent.
+     for(let k=1;k<opts.length;k++){
+      if(queue.length+tries>=budget){truncated=true;break}
+      queue.push([...prefix,k]);
+     }
+    }
+    prefix.push(idx);pos++;return opts[idx]
+   }
+   function need(a,n,path){
+    const node={a,n,children:[]};
+    if(++calls>512||steps.length>=96)throw 'предел размера';
+    let take=Math.min(stock.get(a)||0,n);
+    if(take){
+     const u=Math.min(initialLeft.get(a)||0,take);
+     if(u){plus(used,a,u);initialLeft.set(a,initialLeft.get(a)-u)}
+     node.stock=u;node.surplus=take-u;stock.set(a,stock.get(a)-take);n-=take}
+    if(!n)return node;
+    if(raw.has(a)){plus(feed,a,n);node.feed=n;return node}
+    if(path.includes(a))throw 'цикл';
+    if(path.length>=depth)throw 'глубина';
+    let candidates=(producers.get(a)||[]).filter(j=>eligible(a,j)&&drecipe[j]+path.length<=depth);
+    if(!candidates.length)throw 'не хватает сырья или запасов · #'+a;
+    const j=pick(candidates.sort((x,y)=>drecipe[x]-drecipe[y]||rows[x][2]*rows[x][3]-rows[y][2]*rows[y][3]));
+    node.variants=candidates.map(j=>rows[j][0]);
+    const [rid,pid,base,baseT,k,gs,outs]=rows[j];
+    const [eu,t,oc,model,rate=0]=options(j,profile,max,heat);
+    let per=0;
+    for(const [x,q,c] of outs)if(x===a&&c===10000)per=exact(per+q);
+    const runs=Number((BigInt(n)+BigInt(per)-1n)/BigInt(per));
+    const consume=new Map(),presence=new Map(),produce=new Map(),returns=new Map(),chance=[];
+    for(const g of gs){
+     const choices=groups[g].filter(([x,q,tool])=>tool||dist[x]+path.length<depth);
+     const priority=([x,q,tool])=>tool||stock.get(x)>=q*runs?-1:dist[x];
+     const [x,q,tool,back]=pick(choices.sort((a,b)=>priority(a)-priority(b)));
+     if(back)plus(returns,back,runs);
+     if(tool)plus(presence,x,Math.max(1,q));else plus(consume,x,exact(q*runs))
+    }
+    if(!consume.size)throw 'нет расходуемых входов';
+    for(const [x,q] of consume){node.children.push(need(x,q,path.concat(a)))}
+    for(const [x,q] of presence)tools.set(x,Math.max(tools.get(x)||0,q));
+    for(const [x,q] of returns){plus(stock,x,q);plus(produce,x,q)}
+    for(const [x,q,c] of outs){
+     const total=exact(q*runs);
+     if(c===10000){plus(produce,x,total);plus(stock,x,total)}
+     else if(c>0)chance.push([x,total,c,exact(total*c)/10000]);
+    }
+    stock.set(a,exact(stock.get(a)-n));
+    let duration=exact(runs*t),cost=exact(eu*duration);
+    energy=exact(energy+cost);ticks=exact(ticks+duration);peak=Math.max(peak,eu);
+    const liters=exact(rate*duration);steam=exact(steam+liters);steamPeak=Math.max(steamPeak,rate);
+    node.step=steps.length;node.rid=rid;node.runs=runs;
+    steps.push({rate,liters,manual:rows[j][7]==='manual',target:a,returns,rid,pid,base,baseT,k,eu,t,oc,model,runs,consume,presence,produce,chance,duration,cost});return node;
+   }
+   for(const [a,n] of targets)roots.push(need(a,n,[]));
+   if(steps.length>96)throw 'предел размера';
+   for(const [a,n] of stock)if(!n)stock.delete(a);
+   const id=JSON.stringify(steps.map(x=>[x.rid,x.runs,[...x.consume],[...x.presence]]));
+   if(!signatures.has(id)){
+    signatures.add(id);plans.push({steam,steamPeak,roots,used,manual:steps.some(x=>x.manual),steps,energy,ticks,peak,tools,feed,stock})
+   }
+  }
+  while(queue.length&&tries<budget&&plans.length<12){
+   tries++;
+   try{run(queue.shift())}
+   catch(e){
+    if(typeof e!=='string'&&!(e instanceof RangeError))throw e;
+    const kind=String(e.message||e);rejected[kind]=(rejected[kind]||0)+1;
+   }
+  }
+  if(queue.length)truncated=true;
+  const fuel=x=>profile===-1?x.steam:x.energy;
+  plans.sort((a,b)=>s.sort==='time'?a.ticks-b.ticks||fuel(a)-fuel(b):fuel(a)-fuel(b)||a.ticks-b.ticks);
+  return {plans,tries,truncated,rejected,missing:plans.length?[]:[...targets].filter(([a,n])=>(init.get(a)||0)<n).slice(0,6).map(([a])=>trace(a,Math.min(depth,4),[])),producers:byGoal.length,compatible:available.length,
+   hints:available.slice().sort((x,y)=>rows[x][5].length-rows[y][5].length||rows[x][2]-rows[y][2]).slice(0,6).map(j=>rows[j])}
+ }
+ return {solve,groups,producers,rows};
+}
+
+const pins=new Map(),additional=new Map();
+function branch(node){
+ const bits=[fmt(node.a,node.n)];
+ if(node.stock)bits.push('со склада '+num(node.stock));
+ if(node.surplus)bits.push('из предыдущих шагов '+num(node.surplus));
+ if(node.feed)bits.push('сырьё '+num(node.feed));
+ if(!node.rid)return '<div>'+bits.join(' · ')+'</div>';
+ const opts=node.variants.slice(0,12).map(r=>'<button class="minor" data-pin="'+node.a+'" data-recipe="'+r+'">R'+r+(r===node.rid?' ✓':'')+'</button>').join(' ');
+ return '<details open style="margin:5px 0 5px 8px;padding-left:8px;border-left:2px solid #c2ddd3"><summary>'+bits.join(' · ')+' · шаг '+(node.step+1)+' × '+node.runs+' · R'+node.rid+'</summary>'+(node.variants.length>1?'Закрепить рецепт для всех ветвей · '+opts:'')+node.children.map(branch).join('')+'</details>'
+}
+const excluded=new Set();
+let engine,goal=3840,storage=new Map(),session=0,lastPlan,shown=0,inPlan=true;
+const examples={
+ bronze:[7289,2,[4993,5299],-1,3],lv:[4796,4,[8464],32,3],mv:[4796,3,[32196],128,3],
+ al:[3840,4,[27802,27805],0,6],mg:[4796,1,[33234],128,1],
+ thread:[21617,5,[21740],0,1],lime:[24220,1,[23022],0,1]
+};
+const unit=a=>db[a][3]?'мБ':'шт.';
+const display=a=>title(a)+' <small>#'+a+(db[a][4]?' · NBT':'')+'</small>';
+const fmt=(a,n)=>display(a)+' × <b>'+num(n)+' '+unit(a)+'</b>';
+const list=m=>[...m].map(([a,n])=>fmt(a,n)).join('<br>')||'—';
+function modeSwitch(plan){
+ inPlan=plan;$('planner').hidden=!plan;$('book').hidden=plan;
+ $('openPlan').className=plan?'on':'';$('openBook').className=plan?'':'on';
+ if(plan){choice();if(!engine&&!$('go').disabled)calculate()}
+}
+function choice(){
+ if(!selected)return;
+ const ok=db[selected][1]&&!db[selected][5];
+ $('choice').innerHTML='<div class="bar"><div><small>Выбрано в поиске</small><br><b>'+display(selected)+'</b></div>'+
+ (ok?'<div class="row"><button data-assign="goal">Сделать целью</button><button data-assign="also">+ Ещё цель</button><button data-assign="feed">+ Сырьё</button><button data-assign="stock">+ На склад</button></div>':'<small>Выбери конкретный вариант с ID.</small>')+'</div>';
+}
+function scenario(){
+ $('except').innerHTML=excluded.size?'<p class="foot">Исключённые карты · нажми, чтобы вернуть</p>'+[...excluded].map(pid=>'<button class="minor" data-return="'+pid+'">'+mapname(pid)+' ×</button>').join(' '):'';
+ for(const [a,r] of pins)$('except').innerHTML+='<button class="minor" data-unpin="'+a+'">'+display(a)+' · R'+r+' ×</button>';
+ const v=+$('profile').value;
+ $('scenario').textContent=(v===-1?'Steam · бронза':v?'Модель 1 А · '+v+' В · 5 типов машин':'Базовые рецепты')+' · глубина '+$('depth').value+($('maxEU').value?' · до '+$('maxEU').value+' EU/t':'')+($('maxHeat').value?' · до '+$('maxHeat').value+' K':'');
+}
+function invalidate(){
+ session++;lastPlan=null;$('go').disabled=false;scenario();
+ $('answer').innerHTML='<p class="muted">Параметры изменены. Нажми «Найти цепочки».</p>';
+}
+function drawInputs(){
+ $('goal').innerHTML=display(goal)+' · '+unit(goal);
+ $('others').innerHTML=[...additional].map(([a,n])=>'<div class="row">'+display(a)+'<input type="number" min="1" max="1000000" aria-label="Количество" style="width:92px" data-extra="'+a+'" value="'+n+'"><button data-remove="'+a+'">×</button></div>').join('');
+ $('store').innerHTML=[...storage].map(([a,n])=>'<div class="stock"><div>'+display(a)+' · '+unit(a)+'</div>'+
+ '<select aria-label="Режим запаса '+a+'" data-quantity="'+a+'"><option value="inf" '+(n===null?'selected':'')+'>Сырьё</option><option value="stock" '+(n!==null?'selected':'')+'>В наличии</option></select>'+
+ '<input aria-label="Количество '+a+'" type="number" min="0" step="1" data-stock="'+a+'" '+(n===null?'disabled placeholder="∞"':'value="'+(Number.isFinite(n)?n:'')+'"')+'>'+
+ '<button aria-label="Удалить '+a+'" data-drop="'+a+'">×</button></div>').join('')||'<p class="muted">Добавь сырьё из поиска или нажми «Найти цепочки», чтобы получить подсказки.</p>';
+ invalidate();
+}
+function sample(key){
+ const [a,n,ids,profile,depth]=examples[key];excluded.clear();pins.clear();additional.clear();goal=a;storage=new Map(ids.map(x=>[x,null]));
+ $('qty').value=n;$('profile').value=profile;$('depth').value=depth;
+ $('maxEU').value='';$('maxHeat').value='';$('sort').value='energy';drawInputs();
+}
+function describePlans(index){
+ shown=index;const report=lastPlan;
+ const r=report.plans[index],v=+$('profile').value;
+ let html='<div class="bar"><h2>Маршруты · '+report.plans.length+'</h2><small>'+report.tries+' попыток</small></div>';
+ if(report.truncated)html+='<p class="warn">Достигнут предел перебора. Сравнение охватывает найденные варианты.</p>';
+ if(!r){
+  let why=!report.producers?'В проверенной части графа нет гарантированного выхода для этой цели.':!report.compatible?'Маршруты отсеяны ограничениями. Проверь выбранные карты, режим питания и нагрев.':'Для заданного склада и глубины подходящий путь не найден.';
+  html+='<p class="warning">'+why+'</p>';
+  const trail=t=>'<div style="padding-left:12px">'+display(t.a)+(t.rid?' · R'+t.rid:'')+(t.why?' · '+esc(t.why):'')+t.inputs.map(trail).join('')+'</div>';
+  if(report.missing.length)html+='<details open><summary>Где проверить цепочку · пример ветви для каждой цели</summary>'+report.missing.map(trail).join('')+'</details>';
+  for(const a of [goal,...additional.keys()]){
+   const why=new Set([...(edges.get(a)?.[1]||[])].map(id=>addons.get(id)[1].why).filter(Boolean));
+   if(why.size)html+='<p>'+display(a)+' · '+esc([...why].join(' · '))+'</p>'
+  }
+  if(report.hints.length){
+   html+='<p>Возможные входы прямых рецептов. Нажатие добавит выбранный материал как сырьё без ограничения.</p>';
+   for(const [rid,p,eu,t,k,gs] of report.hints)html+='<article><b>'+mapname(p)+' · R'+rid+'</b> · '+num(eu)+' EU/t'+(k?' · '+num(k)+' K':'')+gs.map(g=>{
+     const items=engine.groups[g].filter(x=>!x[2]);
+     if(!items.length)return '';
+     return '<div class="row">'+(items.length>1?'Один из '+items.length+' · ':'')+items.slice(0,5).map(([a,n])=>'<button class="minor" data-add="'+a+'">'+fmt(a,n)+'</button>').join('')+'</div>'
+   }).join('')+'</article>';
+  }
+ }else{
+  html+='<p class="foot">Сравниваются только найденные пути. Время дано при 20 тиках/с, шаги идут последовательно. Возможность запуска на твоей базе не проверена.</p>';
+  html+=report.plans.map((p,i)=>'<button data-route="'+i+'" class="route '+(i===index?'on':'')+'"><div>'+(i+1)+'. '+(p.steps.length?p.steps.slice(0,3).map(s=>mapname(s.pid)).join(' → ')+(p.steps.length>3?' и ещё '+(p.steps.length-3):''):'Из запаса')+'</div><span>'+(v===-1?num(p.steam)+' мБ пара':num(p.energy)+' EU')+' · '+num(p.ticks/20)+' с'+(p.manual?' + вручную':'')+'</span></button>').join('');
+  const used=r.used;
+  html+='<details open><summary>Дерево потребностей</summary>'+r.roots.map(branch).join('')+'</details>';
+  if(r.manual)html+='<p class="warn">Время указано только для машин. Ручной крафт посчитан в операциях.</p>';
+  html+='<article style="margin-top:14px"><h2>'+r.roots.map(t=>fmt(t.a,t.n)).join(' + ')+'</h2><div class="facts"><div><small>'+(v===-1?'Пар, мБ':'Энергия, EU')+'</small><strong>'+num(v===-1?r.steam:r.energy)+'</strong></div><div><small>Время, с</small><strong>'+num(r.ticks/20)+'</strong></div><div><small>Пик, '+(v===-1?'мБ/т':'EU/t')+'</small><strong>'+num(v===-1?r.steamPeak:r.peak)+'</strong></div></div>'+
+  '<div class="grid"><div><h3>Нужно сырья</h3>'+list(r.feed)+'</div><div><h3>Со склада</h3>'+list(used)+'</div><div><h3>Нужно в наличии · остаётся</h3>'+list(r.tools)+'</div><div><h3>Остатки и побочные продукты</h3>'+list(r.stock)+'</div></div>';
+  if(v===-1)html+='<p class="warn">Бронзовые машины · непрерывная подача пара. Паузы для выпуска пара и прогрев котла не учтены.</p>';
+  if(v>0)html+='<p class="warn">Расчётный режим '+v+' В, 1 А. Использован OverclockCalculator, без проверки конкретной машины в игре.</p>';
+  html+=r.steps.map((s,i)=>'<div class="stage"><div class="bar"><button class="plain" data-read="'+s.rid+'" data-mat="'+s.target+'">'+(i+1)+'. '+mapname(s.pid)+' · R'+s.rid+'</button><b>'+num(s.runs)+(s.manual?' вручную':' × '+num(s.t)+' т.')+'</b></div>'+
+    (s.rate?'<small>'+num(s.rate)+' мБ/т · '+num(s.liters)+' мБ пара · '+num(s.duration/20)+' с</small>':s.manual?'<small>Верстак · длительность неизвестна</small>':'<small>'+num(s.eu)+' EU/t · '+num(s.duration/20)+' с · '+num(s.cost)+' EU'+(s.k?' · '+num(s.k)+' K':'')+'</small>')+
+    (s.model?'<p class="foot">Модель #'+s.model+' · разгонов '+s.oc+' · базовые '+num(s.base)+' EU/t и '+num(s.baseT)+' т.</p>':'')+
+    '<div class="grid"><div><h3>Расход</h3>'+list(s.consume)+(s.presence.size?'<p>Сохранить · '+list(s.presence)+'</p>':'')+'</div><div><h3>Гарантированный выход</h3>'+list(s.produce)+'</div></div>'+
+    '<button class="minor" data-exclude="'+s.pid+'">Исключить карту</button>'+
+    s.chance.map(([a,q,c,mean])=>'<p class="foot">Бонус · '+display(a)+' · '+num(c/100)+'% за цикл · в среднем '+num(mean)+' '+unit(a)+' за все циклы. В баланс не включён.</p>').join('')+'</div>').join('')+'</article>';
+ }
+ if(Object.keys(report.rejected).length)html+='<details><summary>Отброшенные ветви</summary>'+Object.entries(report.rejected).map(([k,n])=>esc(k)+' · '+n).join('<br>')+'</details>';
+ $('answer').innerHTML=html;
+}
+async function calculate(){
+ const id=++session;$('answer').textContent='Ищу подходящие пути…';$('go').disabled=true;
+ try{
+  if(!engine){const graph=await load('graph');if(id!==session)return;engine=createEngine(graphWithCraft(graph),db)}
+  if(id!==session)return;
+  const bound=k=>$(k).value===''?Number.MAX_SAFE_INTEGER:+$(k).value;
+  lastPlan=engine.solve({goal,additional,pins,qty:+$('qty').value,storage,excluded,profile:+$('profile').value,max:bound('maxEU'),heat:bound('maxHeat'),depth:+$('depth').value,sort:$('sort').value});
+  describePlans(0)
+ }catch(e){if(id===session)$('answer').textContent='Расчёт остановлен. '+e.message}
+ finally{if(id===session)$('go').disabled=false}
+}
+function connect(){
+ $('openBook').onclick=()=>modeSwitch(false);$('openPlan').onclick=()=>modeSwitch(true);
+ $('go').onclick=calculate;$('clearStock').onclick=()=>{storage.clear();drawInputs()};
+ for(const k of ['qty','profile','maxEU','maxHeat','depth'])$(k).oninput=invalidate;
+ $('sort').onchange=calculate;
+ $('store').onchange=e=>{let a=e.target.dataset.quantity;if(a){storage.set(+a,e.target.value==='inf'?null:1);drawInputs()}};
+ $('store').oninput=e=>{let a=e.target.dataset.stock;if(a){storage.set(+a,e.target.value===''?NaN:+e.target.value);invalidate()}};
+ $('others').oninput=e=>{if(e.target.dataset.extra){additional.set(+e.target.dataset.extra,+e.target.value);invalidate()}};
+ $('planner').onclick=async e=>{
+   const b=e.target.closest('button');if(!b)return;
+   const d=b.dataset;
+   if(d.sample){sample(d.sample);$('query').value=plain(db[goal][0]);await select(goal,1);await calculate()}
+   if(d.exclude){excluded.add(+d.exclude);scenario();await calculate()}
+   if(d.return){excluded.delete(+d.return);scenario();await calculate()}
+   if(d.pin){pins.set(+d.pin,+d.recipe);scenario();await calculate()}
+   if(d.unpin){pins.delete(+d.unpin);scenario();await calculate()}
+   if(d.remove){additional.delete(+d.remove);drawInputs()}
+   if(d.assign){
+    if(d.assign==='goal'){pins.clear();goal=selected;additional.delete(goal);storage.delete(goal);$('qty').value=1}
+    else if(d.assign==='also'){
+     if(selected===goal)$('qty').value=+$('qty').value+1;
+     else additional.set(selected,(additional.get(selected)||0)+1);
+     if(storage.get(selected)===null)storage.delete(selected)
+    }
+    else storage.set(selected,d.assign==='feed'?null:storage.get(selected)??1);
+    drawInputs()
+   }
+   if(d.add){storage.set(+d.add,null);drawInputs();await calculate()}
+   if(d.drop){storage.delete(+d.drop);drawInputs()}
+   if(d.route!==undefined&&lastPlan)describePlans(+d.route);
+   if(d.read){
+    const target=+d.mat,rid=+d.read;modeSwitch(false);$('query').value='#'+target;
+    await select(target,1);$('map').value=String((await record('r',rid))[0]);filter();
+    page=Math.max(0,Math.floor(hits.indexOf(rid)/size));await show();
+    $('head').scrollIntoView({block:'start'})
+   }
+ };
+}
+
+async function show(){
+ const token=++paint,start=page*size,items=hits.slice(start,start+size);
+ $('range').textContent=hits.length?(start+1)+'–'+(start+items.length)+' из '+num(hits.length):'Нет записей';
+ $('prev').disabled=!start;$('next').disabled=start+size>=hits.length;
+ const rows=await Promise.all(items.map(r=>record('r',r)));
+ if(token===paint)$('cards').innerHTML=rows.map((r,i)=>card(r,items[i])).join('')||'<p>В этом направлении рецептов нет.</p>';
+}
+(async()=>{
+ [db,maps,conditions,lex,reasons]=await Promise.all(['catalog','maps','conditions','names','reasons'].map(load));
+ db.forEach((r,a)=>{if(a&&r[5]){if(!wild.has(r[1]))wild.set(r[1],[]);wild.get(r[1]).push(a)}});
+ setupExtra();indexNames();
+ $('query').oninput=()=>{limit=60;search();$('results').scrollTop=0};
+ $('query').onkeydown=e=>{if(e.key==='Enter')$('results').querySelector('[data-id]')?.click()};
+ document.addEventListener('click',async e=>{let b=e.target.closest('[data-id]');if(!b)return;
+ if(b.dataset.dir){modeSwitch(false);$('query').value='#'+b.dataset.id;$('head').scrollIntoView({block:'start'})}
+ await select(+b.dataset.id,b.dataset.dir?+b.dataset.dir:undefined);
+ if(b.dataset.rid&&selected===+b.dataset.id){
+ const r=+b.dataset.rid;$('map').value=String((await record('r',r))[0]);filter();
+ page=Math.max(0,Math.floor(hits.indexOf(r)/size));await show()
+ }});
+ $('uses').onclick=()=>tab(0);$('gets').onclick=()=>tab(1);$('map').onchange=filter;
+ $('next').onclick=()=>{page++;show()};$('prev').onclick=()=>{page--;show()};
+ connect();sample('al');modeSwitch(false);await restore();
+ $('query').value='Магнезиевая пыль';await select(33234,0);choice();
+ $('map').value='48';filter();
+})().catch(error);
+</script></html>
