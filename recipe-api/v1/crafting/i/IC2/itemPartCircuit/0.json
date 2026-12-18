@@ -1,0 +1,107 @@
+{
+  "id": "i:IC2:itemPartCircuit:0",
+  "name": "Electronic Circuit",
+  "dataset": "2.9.2-v7-r07a69d535c26",
+  "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3AIC2%3AitemPartCircuit%3A0&view=recipes",
+  "scope": "selected recipe facts, not all producers",
+  "recipes": [
+    {
+      "recipeId": "r~TtwNP2uGOgegD7c9C68-PA==",
+      "type": "Crafting (Shaped)",
+      "machine": "i:minecraft:crafting_table:0",
+      "machineName": "Crafting Table",
+      "itemGrid": [
+        3,
+        3
+      ],
+      "shapeless": false,
+      "inputs": [
+        {
+          "id": "i:gregtech:gt.metaitem.01:32716",
+          "name": "Resistor",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.metaitem.02:18305",
+          "name": "Steel Casing",
+          "kind": "item",
+          "slot": 1,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.metaitem.01:32716",
+          "name": "Resistor",
+          "kind": "item",
+          "slot": 2,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.metaitem.01:32700",
+          "name": "Vacuum Tube",
+          "kind": "item",
+          "slot": 3,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.metaitem.03:32100",
+          "name": "Circuit Board",
+          "kind": "item",
+          "slot": 4,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.metaitem.01:32700",
+          "name": "Vacuum Tube",
+          "kind": "item",
+          "slot": 5,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.blockmachines:2006",
+          "name": "1x Red Alloy Cable",
+          "kind": "item",
+          "slot": 6,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.blockmachines:2006",
+          "name": "1x Red Alloy Cable",
+          "kind": "item",
+          "slot": 7,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.blockmachines:2006",
+          "name": "1x Red Alloy Cable",
+          "kind": "item",
+          "slot": 8,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "i:IC2:itemPartCircuit:0",
+          "name": "Electronic Circuit",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Agregtech%3Agt.metaitem.03%3A32305&view=recipes",
+      "sourceSelection": "i:gregtech:gt.metaitem.03:32305",
+      "sourceExportSha256": "ac073bebb19acf2e4610ebc10bb2f446aa30fbd65be848b76ac8067b20920a2d"
+    }
+  ]
+}

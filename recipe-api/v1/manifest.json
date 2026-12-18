@@ -20,7 +20,13 @@
     "repository": "DaCurse/gtnh-recipe-browser",
     "commit": "3786e46526a14ba255f2865c01366b18af6c484e",
     "manifest": "public/data/2.9.2-v7-r07a69d535c26/pack-manifest.json",
-    "status": "reference only; not merged or validated against local client"
+    "status": "addressable upstream browser; selected factual examples only, not merged or validated against local client",
+    "guide": "crafting/README.md",
+    "example": "crafting/i/gregtech/gt.blockmachines/371.json"
   },
-  "example": {"recipeId":59742,"materialId":33234,"nei":"electrolyzer #6 matched by user"}
+  "example": {
+    "recipeId": 59742,
+    "materialId": 33234,
+    "nei": "electrolyzer #6 matched by user"
+  }
 }

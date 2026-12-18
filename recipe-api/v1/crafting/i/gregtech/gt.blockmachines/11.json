@@ -1,0 +1,83 @@
+{
+  "id": "i:gregtech:gt.blockmachines:11",
+  "name": "LV Machine Hull",
+  "dataset": "2.9.2-v7-r07a69d535c26",
+  "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Agregtech%3Agt.blockmachines%3A11&view=recipes",
+  "scope": "selected recipe facts, not all producers",
+  "recipes": [
+    {
+      "recipeId": "r~LbbSwDmiMkKunfOb1iiSjg==",
+      "type": "Crafting (Shaped)",
+      "machine": "i:minecraft:crafting_table:0",
+      "machineName": "Crafting Table",
+      "itemGrid": [
+        3,
+        3
+      ],
+      "shapeless": false,
+      "inputs": [
+        {
+          "id": "i:gregtech:gt.metaitem.01:17304",
+          "name": "Cast Iron Plate",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.metaitem.01:17305",
+          "name": "Steel Plate",
+          "kind": "item",
+          "slot": 1,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.metaitem.01:17304",
+          "name": "Cast Iron Plate",
+          "kind": "item",
+          "slot": 2,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.blockmachines:1246",
+          "name": "1x Tin Cable",
+          "kind": "item",
+          "slot": 3,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.blockcasings:1",
+          "name": "LV Machine Casing",
+          "kind": "item",
+          "slot": 4,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.blockmachines:1246",
+          "name": "1x Tin Cable",
+          "kind": "item",
+          "slot": 5,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "i:gregtech:gt.blockmachines:11",
+          "name": "LV Machine Hull",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Agregtech%3Agt.blockmachines%3A11&view=recipes",
+      "sourceSelection": "i:gregtech:gt.blockmachines:11",
+      "sourceExportSha256": "3c75d6b3010bd5da1c7e568350271b9303b6b3cfbaf5704e8b2c7e6da0f831b0"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "i:minecraft:glass:0",
+  "name": "Glass",
+  "dataset": "2.9.2-v7-r07a69d535c26",
+  "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Aminecraft%3Aglass%3A0&view=recipes",
+  "scope": "selected recipe facts, not all producers",
+  "recipes": [
+    {
+      "recipeId": "r~qPpan-ryMxidQbh0GnjM-w==",
+      "type": "Alloy Smelter",
+      "machine": "i:gregtech:gt.blockmachines:201",
+      "machineName": "Basic Alloy Smelter",
+      "itemGrid": [
+        2,
+        1
+      ],
+      "shapeless": true,
+      "inputs": [
+        {
+          "id": "i:gregtech:gt.metaitem.01:2890",
+          "name": "Glass Dust",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.metaitem.01:32308",
+          "name": "Mold (Block)",
+          "kind": "item",
+          "slot": 1,
+          "amount": 0,
+          "chance": 1,
+          "presenceOnly": true
+        }
+      ],
+      "outputs": [
+        {
+          "id": "i:minecraft:glass:0",
+          "name": "Glass",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Aminecraft%3Aglass%3A0&view=recipes",
+      "sourceSelection": "i:minecraft:glass:0",
+      "sourceExportSha256": "d0e1e3ff1aa2e7f30551b7d975737a82678e6cf6caba121945faaa116d726226",
+      "duration": "10 s",
+      "euPerTickExact": "15 EU/t",
+      "euExact": "3,000 EU",
+      "voltage": "LV",
+      "metadata": [],
+      "specialValue": 0,
+      "circuitConflicts": 2
+    },
+    {
+      "recipeId": "r~6eEcuvgcMBKLvjzLUWv6dQ==",
+      "type": "Arc Furnace",
+      "machine": "i:gregtech:gt.blockmachines:652",
+      "machineName": "Advanced Arc Furnace",
+      "itemGrid": [
+        2,
+        1
+      ],
+      "shapeless": true,
+      "inputs": [
+        {
+          "id": "i:minecraft:sand:0",
+          "name": "Sand",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.integrated_circuit:1",
+          "name": "Programmed Circuit 1",
+          "kind": "item",
+          "slot": 1,
+          "amount": 0,
+          "chance": 1,
+          "presenceOnly": true
+        }
+      ],
+      "outputs": [
+        {
+          "id": "i:minecraft:glass:0",
+          "name": "Glass",
+          "kind": "item",
+          "slot": 0,
+          "amount": 2,
+          "chance": 1
+        }
+      ],
+      "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Aminecraft%3Aglass%3A0&view=recipes",
+      "sourceSelection": "i:minecraft:glass:0",
+      "sourceExportSha256": "d0e1e3ff1aa2e7f30551b7d975737a82678e6cf6caba121945faaa116d726226",
+      "duration": "1.25 s",
+      "euPerTickExact": "120 EU/t",
+      "euExact": "3,000 EU",
+      "voltage": "MV",
+      "metadata": [],
+      "specialValue": 0,
+      "circuitConflicts": 0
+    }
+  ]
+}

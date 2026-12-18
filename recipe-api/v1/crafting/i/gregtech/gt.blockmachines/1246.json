@@ -1,0 +1,51 @@
+{
+  "id": "i:gregtech:gt.blockmachines:1246",
+  "name": "1x Tin Cable",
+  "dataset": "2.9.2-v7-r07a69d535c26",
+  "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Agregtech%3Agt.blockmachines%3A1246&view=recipes",
+  "scope": "selected recipe facts, not all producers",
+  "recipes": [
+    {
+      "recipeId": "r~Nq52Su0TOCeeXDkft4em7g==",
+      "type": "Crafting (Shapeless)",
+      "machine": "i:minecraft:crafting_table:0",
+      "machineName": "Crafting Table",
+      "itemGrid": [
+        3,
+        3
+      ],
+      "shapeless": true,
+      "inputs": [
+        {
+          "id": "i:gregtech:gt.blockmachines:1240",
+          "name": "1x Tin Wire",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.metaitem.01:17880",
+          "name": "Rubber Sheet",
+          "kind": "item",
+          "slot": 1,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "i:gregtech:gt.blockmachines:1246",
+          "name": "1x Tin Cable",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Agregtech%3Agt.blockmachines%3A1246&view=recipes",
+      "sourceSelection": "i:gregtech:gt.blockmachines:1246",
+      "sourceExportSha256": "04bc3be6ba73968d227622a36169e6795d1ab43ed0c44596750667de9789459f"
+    }
+  ]
+}

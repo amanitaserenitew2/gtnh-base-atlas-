@@ -1,0 +1,146 @@
+{
+  "id": "i:gregtech:gt.blockmachines:1420",
+  "name": "1x Gold Wire",
+  "dataset": "2.9.2-v7-r07a69d535c26",
+  "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Agregtech%3Agt.blockmachines%3A1420&view=recipes",
+  "scope": "selected recipe facts, not all producers",
+  "recipes": [
+    {
+      "recipeId": "r~zuLC8P0oMwGTs_h7hv_X9Q==",
+      "type": "Crafting (Shaped)",
+      "machine": "i:minecraft:crafting_table:0",
+      "machineName": "Crafting Table",
+      "itemGrid": [
+        3,
+        3
+      ],
+      "shapeless": false,
+      "inputs": [
+        {
+          "id": "o:plateGold",
+          "name": "Ore dictionary: plateGold",
+          "kind": "oreDict",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1,
+          "alternatives": [
+            {
+              "id": "i:IC2:itemPlates:3",
+              "name": "Gold Plate"
+            },
+            {
+              "id": "i:gregtech:gt.metaitem.01:17086",
+              "name": "Gold Plate"
+            }
+          ]
+        },
+        {
+          "id": "o:craftingToolWireCutter",
+          "name": "Ore dictionary: craftingToolWireCutter",
+          "kind": "oreDict",
+          "slot": 1,
+          "amount": 1,
+          "chance": 1,
+          "alternatives": [
+            {
+              "id": "i:gregtech:gt.metatool.01:192",
+              "name": "Pocket Multitool (Wire Cutter)"
+            },
+            {
+              "id": "i:IC2:itemToolCutter:0",
+              "name": "Cutter"
+            },
+            {
+              "id": "i:ggfab:gt.ggfab.d1:3",
+              "name": "Single Use Wire Cutter"
+            },
+            {
+              "id": "i:gregtech:gt.metatool.01:196",
+              "name": "Wire Cutter (LV)"
+            },
+            {
+              "id": "i:gregtech:gt.metatool.01:198",
+              "name": "Wire Cutter (MV)"
+            },
+            {
+              "id": "i:miscutils:gt.plusplus.metatool.01:7934",
+              "name": "Automatic Snips"
+            },
+            {
+              "id": "i:gregtech:gt.metatool.01:200",
+              "name": "Wire Cutter (HV)"
+            },
+            {
+              "id": "i:gregtech:gt.metatool.01:26",
+              "name": "Wire Cutter"
+            }
+          ],
+          "toolRemainder": "not specified by the export; do not assume consumption or unlimited durability"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "i:gregtech:gt.blockmachines:1420",
+          "name": "1x Gold Wire",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Agregtech%3Agt.blockmachines%3A1420&view=recipes",
+      "sourceSelection": "i:gregtech:gt.blockmachines:1420",
+      "sourceExportSha256": "8fc505ba4b8dbcd01df485bb8f4738ef4cfb4b725bc136f9ab4642fc90385327"
+    },
+    {
+      "recipeId": "r~anGayblNOhy7gTo9HIua-A==",
+      "type": "Wiremill",
+      "machine": "i:gregtech:gt.blockmachines:351",
+      "machineName": "Basic Wiremill",
+      "itemGrid": [
+        2,
+        1
+      ],
+      "shapeless": true,
+      "inputs": [
+        {
+          "id": "i:minecraft:gold_ingot:0",
+          "name": "Gold Ingot",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.integrated_circuit:1",
+          "name": "Programmed Circuit 1",
+          "kind": "item",
+          "slot": 1,
+          "amount": 0,
+          "chance": 1,
+          "presenceOnly": true
+        }
+      ],
+      "outputs": [
+        {
+          "id": "i:gregtech:gt.blockmachines:1420",
+          "name": "1x Gold Wire",
+          "kind": "item",
+          "slot": 0,
+          "amount": 2,
+          "chance": 1
+        }
+      ],
+      "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Agregtech%3Agt.blockmachines%3A1420&view=recipes",
+      "sourceSelection": "i:gregtech:gt.blockmachines:1420",
+      "sourceExportSha256": "8fc505ba4b8dbcd01df485bb8f4738ef4cfb4b725bc136f9ab4642fc90385327",
+      "duration": "5 s",
+      "euPerTickExact": "4 EU/t",
+      "euExact": "400 EU",
+      "voltage": "LV",
+      "metadata": [],
+      "specialValue": 0,
+      "circuitConflicts": 69916
+    }
+  ]
+}

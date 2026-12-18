@@ -1,0 +1,151 @@
+{
+  "id": "i:gregtech:gt.blockmachines:371",
+  "name": "Basic Electrolyzer",
+  "dataset": "2.9.2-v7-r07a69d535c26",
+  "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Agregtech%3Agt.blockmachines%3A371&view=recipes",
+  "scope": "selected recipe facts, not all producers",
+  "recipes": [
+    {
+      "recipeId": "r~rd2QrF19M-KXeaSuYP63bg==",
+      "type": "Crafting (Shaped)",
+      "machine": "i:minecraft:crafting_table:0",
+      "machineName": "Crafting Table",
+      "itemGrid": [
+        3,
+        3
+      ],
+      "shapeless": false,
+      "inputs": [
+        {
+          "id": "i:gregtech:gt.blockmachines:1420",
+          "name": "1x Gold Wire",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:minecraft:glass:0",
+          "name": "Glass",
+          "kind": "item",
+          "slot": 1,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.blockmachines:1420",
+          "name": "1x Gold Wire",
+          "kind": "item",
+          "slot": 2,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.blockmachines:1420",
+          "name": "1x Gold Wire",
+          "kind": "item",
+          "slot": 3,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.blockmachines:11",
+          "name": "LV Machine Hull",
+          "kind": "item",
+          "slot": 4,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "i:gregtech:gt.blockmachines:1420",
+          "name": "1x Gold Wire",
+          "kind": "item",
+          "slot": 5,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "o:circuitBasic",
+          "name": "Ore dictionary: circuitBasic",
+          "kind": "oreDict",
+          "slot": 6,
+          "amount": 1,
+          "chance": 1,
+          "alternatives": [
+            {
+              "id": "i:gregtech:gt.metaitem.03:32305",
+              "name": "Basic Electronic Circuit"
+            },
+            {
+              "id": "i:dreamcraft:CircuitLV:0",
+              "name": "Any LV Circuit"
+            },
+            {
+              "id": "i:gregtech:gt.metaitem.01:32701",
+              "name": "Integrated Logic Circuit"
+            },
+            {
+              "id": "i:IC2:itemPartCircuit:0",
+              "name": "Electronic Circuit"
+            },
+            {
+              "id": "i:gregtech:gt.metaitem.03:32078",
+              "name": "Microprocessor"
+            }
+          ]
+        },
+        {
+          "id": "i:gregtech:gt.blockmachines:1246",
+          "name": "1x Tin Cable",
+          "kind": "item",
+          "slot": 7,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "id": "o:circuitBasic",
+          "name": "Ore dictionary: circuitBasic",
+          "kind": "oreDict",
+          "slot": 8,
+          "amount": 1,
+          "chance": 1,
+          "alternatives": [
+            {
+              "id": "i:gregtech:gt.metaitem.03:32305",
+              "name": "Basic Electronic Circuit"
+            },
+            {
+              "id": "i:dreamcraft:CircuitLV:0",
+              "name": "Any LV Circuit"
+            },
+            {
+              "id": "i:gregtech:gt.metaitem.01:32701",
+              "name": "Integrated Logic Circuit"
+            },
+            {
+              "id": "i:IC2:itemPartCircuit:0",
+              "name": "Electronic Circuit"
+            },
+            {
+              "id": "i:gregtech:gt.metaitem.03:32078",
+              "name": "Microprocessor"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "i:gregtech:gt.blockmachines:371",
+          "name": "Basic Electrolyzer",
+          "kind": "item",
+          "slot": 0,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "source": "https://dacurse.github.io/gtnh-recipe-browser/?version=2.9.2-v7-r07a69d535c26&item=i%3Agregtech%3Agt.blockmachines%3A371&view=recipes",
+      "sourceSelection": "i:gregtech:gt.blockmachines:371",
+      "sourceExportSha256": "eec88bf2246eec747444086352a2fdaaa0673bc6c39fad928eecf5cb9e128502"
+    }
+  ]
+}
